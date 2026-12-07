@@ -9,6 +9,7 @@
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { PLATFORMS as PROTOCOL_PLATFORMS } from '../packages/protocol/src/constants.js';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = join(ROOT, 'docs/qa/mcp-run-list.json');
@@ -20,19 +21,7 @@ const RPC_FLOOR_MS = Math.max(
 const ASK_TIMEOUT_S = 45;
 const ASK_CLIENT_MS = ASK_TIMEOUT_S * 1000 + 60_000 + 30_000;
 
-const PLATFORMS = [
-  'chatgpt',
-  'grok',
-  'grok-x',
-  'copilot',
-  'claude',
-  'qwen',
-  'deepseek',
-  'perplexity',
-  'kimi',
-  'zai',
-  'minimax'
-];
+const PLATFORMS = [...PROTOCOL_PLATFORMS];
 
 const cases = [];
 let n = 0;

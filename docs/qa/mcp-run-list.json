@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-07T10:06:35.605Z",
+  "generatedAt": "2026-12-07T10:07:10.323Z",
   "rpcFloorMs": 190000,
   "platforms": [
     "chatgpt",
@@ -13,9 +13,10 @@
     "perplexity",
     "kimi",
     "zai",
-    "minimax"
+    "minimax",
+    "janitorai"
   ],
-  "caseCount": 393,
+  "caseCount": 428,
   "cases": [
     {
       "id": "001",
@@ -5952,6 +5953,540 @@
     },
     {
       "id": "392",
+      "tool": "platforms_list",
+      "platform": "janitorai",
+      "args": {},
+      "needs": [],
+      "destructive": false,
+      "timeoutMs": 30000
+    },
+    {
+      "id": "393",
+      "tool": "tabs_ensure",
+      "platform": "janitorai",
+      "args": {
+        "platform": "janitorai"
+      },
+      "needs": [],
+      "destructive": false,
+      "timeoutMs": 190000
+    },
+    {
+      "id": "394",
+      "tool": "platforms_status",
+      "platform": "janitorai",
+      "args": {
+        "platform": "janitorai",
+        "ensureTab": false
+      },
+      "needs": [],
+      "destructive": false,
+      "timeoutMs": 190000
+    },
+    {
+      "id": "395",
+      "tool": "platforms_capabilities",
+      "platform": "janitorai",
+      "args": {
+        "platform": "janitorai"
+      },
+      "needs": [],
+      "destructive": false,
+      "timeoutMs": 190000
+    },
+    {
+      "id": "396",
+      "tool": "chats_list",
+      "platform": "janitorai",
+      "args": {
+        "platform": "janitorai",
+        "limit": 10
+      },
+      "needs": [],
+      "destructive": false,
+      "timeoutMs": 190000
+    },
+    {
+      "id": "397",
+      "tool": "chats_create",
+      "platform": "janitorai",
+      "args": {
+        "platform": "janitorai",
+        "title": "[ce-test] runlist janitorai {{ts}}",
+        "text": "[ce-test] runlist janitorai {{ts}}\nrunlistNeedle{{ts}}",
+        "ensureTab": true
+      },
+      "needs": [],
+      "destructive": false,
+      "timeoutMs": 250000,
+      "slot": "chatId"
+    },
+    {
+      "id": "398",
+      "tool": "chats_send",
+      "platform": "janitorai",
+      "args": {
+        "platform": "janitorai",
+        "chatId": "{{chatId}}",
+        "text": "[ce-test] ping runlistNeedle{{ts}}",
+        "ensureTab": true
+      },
+      "needs": [
+        "chatId"
+      ],
+      "destructive": false,
+      "timeoutMs": 250000
+    },
+    {
+      "id": "399",
+      "tool": "chat_ask",
+      "platform": "janitorai",
+      "args": {
+        "platform": "janitorai",
+        "chatId": "{{chatId}}",
+        "prompt": "[ce-test] reply ok runlistNeedle{{ts}}",
+        "timeout_s": 45,
+        "ensureTab": true,
+        "onCaptcha": "stop"
+      },
+      "needs": [
+        "chatId"
+      ],
+      "destructive": false,
+      "timeoutMs": 190000
+    },
+    {
+      "id": "400",
+      "tool": "chats_get",
+      "platform": "janitorai",
+      "args": {
+        "platform": "janitorai",
+        "chatId": "{{chatId}}"
+      },
+      "needs": [
+        "chatId"
+      ],
+      "destructive": false,
+      "timeoutMs": 190000
+    },
+    {
+      "id": "401",
+      "tool": "chat_outline",
+      "platform": "janitorai",
+      "args": {
+        "platform": "janitorai",
+        "chatId": "{{chatId}}"
+      },
+      "needs": [
+        "chatId"
+      ],
+      "destructive": false,
+      "timeoutMs": 190000
+    },
+    {
+      "id": "402",
+      "tool": "chat_read",
+      "platform": "janitorai",
+      "args": {
+        "platform": "janitorai",
+        "chatId": "{{chatId}}",
+        "startTurn": 0,
+        "endTurn": 3,
+        "maxChars": 4000
+      },
+      "needs": [
+        "chatId"
+      ],
+      "destructive": false,
+      "timeoutMs": 190000
+    },
+    {
+      "id": "403",
+      "tool": "chats_export",
+      "platform": "janitorai",
+      "args": {
+        "platform": "janitorai",
+        "chatId": "{{chatId}}",
+        "formats": [
+          "md"
+        ]
+      },
+      "needs": [
+        "chatId"
+      ],
+      "destructive": false,
+      "timeoutMs": 190000
+    },
+    {
+      "id": "404",
+      "tool": "chat_cache_sync",
+      "platform": "janitorai",
+      "args": {
+        "platform": "janitorai",
+        "chatId": "{{chatId}}"
+      },
+      "needs": [
+        "chatId"
+      ],
+      "destructive": false,
+      "timeoutMs": 190000,
+      "slot": "cacheId"
+    },
+    {
+      "id": "405",
+      "tool": "chat_cache_read",
+      "platform": "janitorai",
+      "args": {
+        "cacheId": "{{cacheId}}",
+        "query": "runlistNeedle{{ts}}",
+        "maxChars": 4000
+      },
+      "needs": [
+        "cacheId"
+      ],
+      "destructive": false,
+      "timeoutMs": 30000
+    },
+    {
+      "id": "406",
+      "tool": "chat_cache_append",
+      "platform": "janitorai",
+      "args": {
+        "cacheId": "{{cacheId}}",
+        "turns": [
+          {
+            "role": "user",
+            "text": "append-runlistNeedle{{ts}}"
+          }
+        ]
+      },
+      "needs": [
+        "cacheId"
+      ],
+      "destructive": false,
+      "timeoutMs": 30000
+    },
+    {
+      "id": "407",
+      "tool": "chat_cache_update_block",
+      "platform": "janitorai",
+      "args": {
+        "cacheId": "{{cacheId}}",
+        "turnIndex": 0,
+        "content": "updated-runlistNeedle{{ts}}",
+        "role": "user"
+      },
+      "needs": [
+        "cacheId"
+      ],
+      "destructive": false,
+      "timeoutMs": 30000
+    },
+    {
+      "id": "408",
+      "tool": "chats_search",
+      "platform": "janitorai",
+      "args": {
+        "query": "runlistNeedle{{ts}}",
+        "platform": "janitorai",
+        "limit": 20
+      },
+      "needs": [
+        "chatId"
+      ],
+      "destructive": false,
+      "timeoutMs": 30000
+    },
+    {
+      "id": "409",
+      "tool": "tabs_search",
+      "platform": "janitorai",
+      "args": {
+        "query": "janitorai",
+        "platform": "janitorai",
+        "limit": 20
+      },
+      "needs": [],
+      "destructive": false,
+      "timeoutMs": 30000
+    },
+    {
+      "id": "410",
+      "tool": "jobs_enqueue",
+      "platform": "janitorai",
+      "args": {
+        "kind": "library_ingest",
+        "platform": "janitorai",
+        "chatIds": [
+          "{{chatId}}"
+        ]
+      },
+      "needs": [
+        "chatId"
+      ],
+      "destructive": false,
+      "timeoutMs": 30000,
+      "waitJob": true,
+      "assertBatch": true
+    },
+    {
+      "id": "411",
+      "tool": "jobs_status",
+      "platform": "janitorai",
+      "args": {
+        "job_id": "{{lastJobId}}"
+      },
+      "needs": [
+        "lastJobId"
+      ],
+      "destructive": false,
+      "timeoutMs": 30000
+    },
+    {
+      "id": "412",
+      "tool": "jobs_list",
+      "platform": "janitorai",
+      "args": {
+        "limit": 5
+      },
+      "needs": [],
+      "destructive": false,
+      "timeoutMs": 30000
+    },
+    {
+      "id": "413",
+      "tool": "jobs_enqueue",
+      "platform": "janitorai",
+      "args": {
+        "kind": "export",
+        "platform": "janitorai",
+        "chatId": "{{chatId}}",
+        "formats": [
+          "md"
+        ]
+      },
+      "needs": [
+        "chatId"
+      ],
+      "destructive": false,
+      "timeoutMs": 30000,
+      "waitJob": true,
+      "assertBatch": false
+    },
+    {
+      "id": "414",
+      "tool": "jobs_enqueue",
+      "platform": "janitorai",
+      "args": {
+        "kind": "export_batch",
+        "platform": "janitorai",
+        "chatIds": [
+          "{{chatId}}"
+        ],
+        "formats": [
+          "md"
+        ]
+      },
+      "needs": [
+        "chatId"
+      ],
+      "destructive": false,
+      "timeoutMs": 30000,
+      "waitJob": true,
+      "assertBatch": true
+    },
+    {
+      "id": "415",
+      "tool": "projects_list",
+      "platform": "janitorai",
+      "args": {
+        "platform": "janitorai",
+        "limit": 10
+      },
+      "needs": [],
+      "destructive": false,
+      "timeoutMs": 190000,
+      "softFail": "unsupported"
+    },
+    {
+      "id": "416",
+      "tool": "projects_create",
+      "platform": "janitorai",
+      "args": {
+        "platform": "janitorai",
+        "name": "[ce-test] runlist-proj janitorai {{ts}}"
+      },
+      "needs": [],
+      "destructive": false,
+      "timeoutMs": 190000,
+      "softFail": "unsupported",
+      "slot": "containerId"
+    },
+    {
+      "id": "417",
+      "tool": "projects_chats",
+      "platform": "janitorai",
+      "args": {
+        "platform": "janitorai",
+        "containerId": "{{containerId}}",
+        "limit": 5
+      },
+      "needs": [
+        "containerId"
+      ],
+      "destructive": false,
+      "timeoutMs": 190000,
+      "softFail": "unsupported"
+    },
+    {
+      "id": "418",
+      "tool": "projects_move_chat",
+      "platform": "janitorai",
+      "args": {
+        "platform": "janitorai",
+        "chatId": "{{chatId}}",
+        "containerId": "{{containerId}}"
+      },
+      "needs": [
+        "chatId",
+        "containerId"
+      ],
+      "destructive": false,
+      "timeoutMs": 190000,
+      "softFail": "unsupported"
+    },
+    {
+      "id": "419",
+      "tool": "projects_move_chat",
+      "platform": "janitorai",
+      "args": {
+        "platform": "janitorai",
+        "chatId": "{{chatId}}",
+        "containerId": null
+      },
+      "needs": [
+        "chatId",
+        "containerId"
+      ],
+      "destructive": false,
+      "timeoutMs": 190000,
+      "softFail": "unsupported"
+    },
+    {
+      "id": "420",
+      "tool": "projects_delete",
+      "platform": "janitorai",
+      "args": {
+        "platform": "janitorai",
+        "containerId": "{{containerId}}",
+        "confirm": true
+      },
+      "needs": [
+        "containerId"
+      ],
+      "destructive": true,
+      "timeoutMs": 190000,
+      "softFail": "unsupported"
+    },
+    {
+      "id": "421",
+      "tool": "chats_create",
+      "platform": "janitorai",
+      "args": {
+        "platform": "janitorai",
+        "title": "[ce-test] runlist2 janitorai {{ts}}",
+        "text": "[ce-test] runlist2 janitorai {{ts}}",
+        "ensureTab": true
+      },
+      "needs": [],
+      "destructive": false,
+      "timeoutMs": 250000,
+      "slot": "chatId2"
+    },
+    {
+      "id": "422",
+      "tool": "jobs_enqueue",
+      "platform": "janitorai",
+      "args": {
+        "kind": "delete",
+        "platform": "janitorai",
+        "chatId": "{{chatId2}}",
+        "confirm": true
+      },
+      "needs": [
+        "chatId2"
+      ],
+      "destructive": true,
+      "timeoutMs": 30000,
+      "waitJob": true,
+      "assertBatch": false
+    },
+    {
+      "id": "423",
+      "tool": "chats_delete",
+      "platform": "janitorai",
+      "args": {
+        "platform": "janitorai",
+        "chatId": "{{chatId}}",
+        "confirm": true
+      },
+      "needs": [
+        "chatId"
+      ],
+      "destructive": true,
+      "timeoutMs": 190000
+    },
+    {
+      "id": "424",
+      "tool": "chats_create",
+      "platform": "janitorai",
+      "args": {
+        "platform": "janitorai",
+        "title": "[ce-test] runlist3 janitorai {{ts}}",
+        "text": "[ce-test] runlist3 janitorai {{ts}}",
+        "ensureTab": true
+      },
+      "needs": [],
+      "destructive": false,
+      "timeoutMs": 250000,
+      "slot": "chatId3"
+    },
+    {
+      "id": "425",
+      "tool": "jobs_enqueue",
+      "platform": "janitorai",
+      "args": {
+        "kind": "delete_batch",
+        "platform": "janitorai",
+        "chatIds": [
+          "{{chatId3}}"
+        ],
+        "confirm": true
+      },
+      "needs": [
+        "chatId3"
+      ],
+      "destructive": true,
+      "timeoutMs": 30000,
+      "waitJob": true,
+      "assertBatch": true
+    },
+    {
+      "id": "426",
+      "tool": "chat_cache_delete",
+      "platform": "janitorai",
+      "args": {
+        "cacheId": "{{cacheId}}"
+      },
+      "needs": [
+        "cacheId"
+      ],
+      "destructive": false,
+      "timeoutMs": 30000,
+      "softFail": "missing-slot"
+    },
+    {
+      "id": "427",
       "tool": "jobs_enqueue",
       "platform": "perplexity",
       "args": {
@@ -5970,7 +6505,7 @@
       "waitJob": false
     },
     {
-      "id": "393",
+      "id": "428",
       "tool": "jobs_cancel",
       "platform": "perplexity",
       "args": {
