@@ -24,6 +24,25 @@ describe('export path hardening', () => {
     }
   });
 
+  it('keeps attachments/ nested sidecars and rejects other nests', () => {
+    const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'ce-export-'));
+    try {
+      const { files, dir: outDir } = writeExportFiles(dir, { platform: 'claude', chatId: 'c2' }, [
+        { name: 'chat.md', mime: 'text/markdown', text: '# hi' },
+        { name: 'attachments/note.txt', mime: 'text/plain', text: 'sidecar' },
+        { name: 'evil/nested.bin', mime: 'application/octet-stream', text: 'x' }
+      ]);
+      assert.equal(files.length, 3);
+      const names = files.map((f) => f.name).sort();
+      assert.deepEqual(names, ['attachments/note.txt', 'chat.md', 'nested.bin']);
+      assert.ok(fs.existsSync(path.join(outDir, 'attachments', 'note.txt')));
+      assert.ok(fs.existsSync(path.join(outDir, 'nested.bin')));
+      assert.equal(fs.existsSync(path.join(outDir, 'evil')), false);
+    } finally {
+      fs.rmSync(dir, { recursive: true, force: true });
+    }
+  });
+
   it('reject outDir outside HOME', () => {
     assert.throws(
       () => resolveExportOutDir('/tmp/not-home-chat-export'),

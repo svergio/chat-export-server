@@ -33,8 +33,9 @@ export function writeExportFiles(
 
   const written: WrittenExportFile[] = [];
   for (const file of files || []) {
-    const name = sanitizeFileName(file.name) || 'export.bin';
-    const dest = path.join(dir, name);
+    const rel = sanitizeRelExportPath(file.name) || 'export.bin';
+    const dest = path.join(dir, rel);
+    fs.mkdirSync(path.dirname(dest), { recursive: true, mode: 0o700 });
     if (typeof file.text === 'string') {
       fs.writeFileSync(dest, file.text, 'utf8');
     } else if (typeof file.b64 === 'string') {
@@ -43,7 +44,7 @@ export function writeExportFiles(
       continue;
     }
     const entry: WrittenExportFile = {
-      name,
+      name: rel,
       mime: file.mime,
       path: dest
     };
@@ -63,12 +64,25 @@ function sanitize(s: unknown): string {
   return stripDotSegments(String(s).replace(/[^a-zA-Z0-9._-]+/g, '_').slice(0, 80));
 }
 
-function sanitizeFileName(name: unknown): string {
-  const normalized = String(name || '').replace(/\\/g, '/');
-  const base = path.basename(normalized);
-  let cleaned = stripDotSegments(base.replace(/[^\w.\- ()[\]]+/g, '_').slice(0, 180));
+function sanitizePathSegment(seg: unknown): string {
+  let cleaned = stripDotSegments(String(seg || '').replace(/[^\w.\- ()[\]]+/g, '_').slice(0, 180));
   cleaned = cleaned.replace(/\.\.+/g, '_');
-  return cleaned;
+  return cleaned || '_';
+}
+
+function sanitizeRelExportPath(name: unknown): string {
+  const normalized = String(name || '').replace(/\\/g, '/');
+  const parts = normalized
+    .split('/')
+    .map((p) => p.trim())
+    .filter((p) => p && p !== '.' && p !== '..');
+  if (!parts.length) return 'export.bin';
+  // Only allow a single optional attachments/ prefix for nested sidecars.
+  if (parts.length === 1) return sanitizePathSegment(parts[0]);
+  if (parts.length === 2 && parts[0] === 'attachments') {
+    return path.join('attachments', sanitizePathSegment(parts[1]));
+  }
+  return sanitizePathSegment(parts[parts.length - 1]);
 }
 
 const ALLOWED_HOME_DOT_DIRS = new Set(['.chat-export']);

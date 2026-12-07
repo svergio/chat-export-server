@@ -25,8 +25,13 @@ function object(properties, required, extra) {
 /** @typedef {{ text: string, href: string }} Link */
 /** @typedef {{ title: string, url: string }} Source */
 /**
+ * @typedef {{ id?: string|null, name: string, mime?: string|null, size?: number|null,
+ *   kind?: 'image'|'document'|'text'|'generated', status: 'bytes'|'text'|'name-only',
+ *   relPath?: string|null, path?: string|null }} MessageAttachment
+ */
+/**
  * @typedef {{ role: 'user' | 'assistant' | 'system', roleTag: string, text: string,
- *   links?: Link[], sources?: Source[] }} Message
+ *   links?: Link[], sources?: Source[], attachments?: MessageAttachment[] }} Message
  */
 /**
  * @typedef {{ platform: import('./constants.js').Platform, chatId: string, title: string,
@@ -125,13 +130,27 @@ const defs = {
 
   Link: object({ text: str, href: nonEmpty }, ['text', 'href']),
   Source: object({ title: str, url: nonEmpty }, ['title', 'url']),
+  MessageAttachment: object(
+    {
+      id: { type: ['string', 'null'] },
+      name: nonEmpty,
+      mime: { type: ['string', 'null'] },
+      size: { type: ['integer', 'null'], minimum: 0 },
+      kind: { type: 'string', enum: ['image', 'document', 'text', 'generated'] },
+      status: { type: 'string', enum: ['bytes', 'text', 'name-only'] },
+      relPath: { type: ['string', 'null'] },
+      path: { type: ['string', 'null'] }
+    },
+    ['name', 'status']
+  ),
   Message: object(
     {
       role: { type: 'string', enum: [...ROLES] },
       roleTag: str,
       text: str,
       links: { type: 'array', items: ref('Link') },
-      sources: { type: 'array', items: ref('Source') }
+      sources: { type: 'array', items: ref('Source') },
+      attachments: { type: 'array', items: ref('MessageAttachment') }
     },
     ['role', 'roleTag', 'text']
   ),
