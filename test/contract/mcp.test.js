@@ -297,6 +297,7 @@ describe('MCP contract (mock extension)', () => {
       'projects_list',
       'projects_chats',
       'projects_create',
+      'projects_update',
       'projects_delete',
       'projects_move_chat',
       'chat_cache_sync',

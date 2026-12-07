@@ -64,6 +64,10 @@
       "args": "ContainersCreateArgs",
       "result": "ContainersCreateResult"
     },
+    "containers.update": {
+      "args": "ContainersUpdateArgs",
+      "result": "ContainersUpdateResult"
+    },
     "containers.delete": {
       "args": "ContainersDeleteArgs",
       "result": "ContainersDeleteResult"
@@ -108,6 +112,7 @@
         "containers.list",
         "containers.chats",
         "containers.create",
+        "containers.update",
         "containers.delete",
         "containers.move_chat"
       ]
@@ -1475,6 +1480,29 @@
       "additionalProperties": false
     },
     "ContainersCreateResult": {
+      "$ref": "#/$defs/Container"
+    },
+    "ContainersUpdateArgs": {
+      "type": "object",
+      "properties": {
+        "containerId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "instructions": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "containerId"
+      ],
+      "additionalProperties": false
+    },
+    "ContainersUpdateResult": {
       "$ref": "#/$defs/Container"
     },
     "ContainersDeleteArgs": {

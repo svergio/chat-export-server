@@ -930,6 +930,10 @@ export class ServerCore {
     return this.callOp('containers.create', platform, args || {});
   }
 
+  containersUpdate(platform: string, args?: OpArgs) {
+    return this.callOp('containers.update', platform, args || {});
+  }
+
   containersDelete(platform: string, args?: OpArgs, mcpOpts?: CallOpOptions) {
     return this.callOp('containers.delete', platform, args || {}, mcpOpts || {});
   }
@@ -1326,6 +1330,9 @@ function summarizeArgs(op: string, args: any): Record<string, unknown> {
   if (op === 'containers.list') return { query: args.query, limit: args.limit };
   if (op === 'containers.chats') return { containerId: args.containerId, limit: args.limit };
   if (op === 'containers.create') return { name: args.name };
+  if (op === 'containers.update') {
+    return { containerId: args.containerId, name: args.name, instructions: args.instructions };
+  }
   if (op === 'containers.delete') return { containerId: args.containerId, name: args.name };
   if (op === 'containers.move_chat') {
     return { chatId: args.chatId, containerId: args.containerId };

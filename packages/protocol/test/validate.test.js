@@ -102,12 +102,31 @@ test('container ops are registered', () => {
     'containers.list',
     'containers.chats',
     'containers.create',
+    'containers.update',
     'containers.delete',
     'containers.move_chat'
   ]) {
     assert.ok(OPS.includes(op), op);
   }
   assert.ok(DESTRUCTIVE_OPS.includes('containers.delete'));
+  assert.equal(
+    validateOpResult('containers.update', {
+      platform: 'chatgpt',
+      containerId: 'g-p-1',
+      containerType: 'project',
+      title: 'Updated'
+    }).valid,
+    true
+  );
+  assert.equal(
+    validate('ContainersUpdateArgs', { containerId: 'g-p-1', name: 'New name' }).valid,
+    true
+  );
+  assert.equal(
+    validate('ContainersUpdateArgs', { containerId: 'g-p-1', instructions: 'Be brief' }).valid,
+    true
+  );
+  assert.equal(validate('ContainersUpdateArgs', { name: 'missing id' }).valid, false);
 });
 
 test('rename / ask_selection / side_ask ops are registered', () => {

@@ -57,6 +57,7 @@ function object(properties, required, extra) {
 /** @typedef {{ chatId: string }} ChatsDeleteArgs */
 /** @typedef {{ deleted: true, chatId?: string }} ChatsDeleteResult */
 /** @typedef {{ chatId: string, title: string }} ChatsRenameArgs */
+/** @typedef {{ containerId: string, name?: string, instructions?: string }} ContainersUpdateArgs */
 /**
  * @typedef {{ chatId?: string, selection: string, prompt: string, timeoutMs?: number }} ChatsAskSelectionArgs
  */
@@ -430,6 +431,11 @@ const defs = {
     ['name']
   ),
   ContainersCreateResult: ref('Container'),
+  ContainersUpdateArgs: object(
+    { containerId: nonEmpty, name: nonEmpty, instructions: str },
+    ['containerId']
+  ),
+  ContainersUpdateResult: ref('Container'),
   ContainersDeleteArgs: object(
     { containerId: nonEmpty, name: str, confirm: { const: true } },
     ['containerId', 'confirm']
@@ -550,6 +556,7 @@ export const OP_SCHEMAS = Object.freeze({
   'containers.list': { args: 'ContainersListArgs', result: 'ContainersListResult' },
   'containers.chats': { args: 'ContainersChatsArgs', result: 'ChatsListResult' },
   'containers.create': { args: 'ContainersCreateArgs', result: 'ContainersCreateResult' },
+  'containers.update': { args: 'ContainersUpdateArgs', result: 'ContainersUpdateResult' },
   'containers.delete': { args: 'ContainersDeleteArgs', result: 'ContainersDeleteResult' },
   'containers.move_chat': { args: 'ContainersMoveChatArgs', result: 'ContainersMoveChatResult' }
 });

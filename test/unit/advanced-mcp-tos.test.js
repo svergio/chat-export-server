@@ -16,8 +16,17 @@ describe('advanced MCP ToS gate', () => {
       () => assertAdvancedMcpTos('chats.delete', {}),
       (err) => err.code === ERROR_CODES.BAD_REQUEST
     );
+    assert.throws(
+      () => assertAdvancedMcpTos('containers.update', {}),
+      (err) => err.code === ERROR_CODES.BAD_REQUEST
+    );
     assert.doesNotThrow(() =>
       assertAdvancedMcpTos('chats.create', { advancedMcpTosAcceptedAt: '2026-01-01T00:00:00.000Z' })
+    );
+    assert.doesNotThrow(() =>
+      assertAdvancedMcpTos('containers.update', {
+        advancedMcpTosAcceptedAt: '2026-01-01T00:00:00.000Z'
+      })
     );
     assert.doesNotThrow(() => assertAdvancedMcpTos('chats.list', { advancedMcpTosAcceptedAt: null }));
   });

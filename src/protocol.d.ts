@@ -30,6 +30,7 @@ declare module '@chat-export/protocol' {
     'containers.list',
     'containers.chats',
     'containers.create',
+    'containers.update',
     'containers.delete',
     'containers.move_chat'
   ];

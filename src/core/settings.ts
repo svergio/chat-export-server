@@ -2,7 +2,12 @@ import type { RegisteredBrowser } from '../types.js';
 import { ERROR_CODES, PLATFORMS, ProtocolError, DESTRUCTIVE_OPS } from '@chat-export/protocol';
 
 const CREATE_OPS = new Set(['chats.create', 'chats.send', 'chats.ask_selection', 'chats.side_ask']);
-const PROJECT_OPS = new Set(['containers.create', 'containers.delete', 'containers.move_chat']);
+const PROJECT_OPS = new Set([
+  'containers.create',
+  'containers.update',
+  'containers.delete',
+  'containers.move_chat'
+]);
 
 interface PlatformGate {
   platformsEnabled?: string[];

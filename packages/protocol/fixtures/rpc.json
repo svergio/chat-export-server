@@ -162,6 +162,29 @@
     }
   },
   {
+    "op": "containers.update",
+    "request": {
+      "id": "r10b",
+      "op": "containers.update",
+      "platform": "chatgpt",
+      "args": {
+        "containerId": "g-p-new",
+        "name": "Parebrik Renamed",
+        "instructions": "Keep answers short"
+      }
+    },
+    "response": {
+      "id": "r10b",
+      "ok": true,
+      "data": {
+        "platform": "chatgpt",
+        "containerId": "g-p-new",
+        "containerType": "project",
+        "title": "Parebrik Renamed"
+      }
+    }
+  },
+  {
     "op": "containers.move_chat",
     "request": {
       "id": "r11",

@@ -984,6 +984,29 @@ export function registerTools(server: McpServer, core: ServerCore): void {
   registerDetailedTool(
     server,
     core,
+    'projects_update',
+    {
+      description:
+        'Update a project/folder name and/or custom instructions on the provider UI. Prefer after projects_create/projects_list. Wire op remains containers.update. Requires browsers_bind and allowProjects; provider must implement containers.update.',
+      inputSchema: {
+        platform: Platform,
+        containerId: z.string().min(1).describe('Project/container id from projects_list or projects_create'),
+        name: z.string().min(1).optional().describe('New project/folder display name'),
+        instructions: z.string().optional().describe('New custom instructions for the project')
+      },
+      annotations: annMutateUi
+    },
+    async ({ platform, containerId, name, instructions }) => {
+      const args: ToolArgs = { containerId };
+      if (name !== undefined) args.name = name;
+      if (instructions !== undefined) args.instructions = instructions;
+      return core.containersUpdate(platform, args);
+    }
+  );
+
+  registerDetailedTool(
+    server,
+    core,
     'projects_delete',
     {
       description:

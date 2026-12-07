@@ -4,6 +4,7 @@ import { ERROR_CODES, ProtocolError } from '@chat-export/protocol';
 import {
   assertPlatformEnabled,
   assertDestructiveAllowed,
+  assertProjectsAllowed,
   mergePlatformsList
 } from '../../dist/core/settings.js';
 
@@ -82,5 +83,16 @@ describe('settings gates', () => {
     assert.equal(grok.enabled, false);
     assert.equal(grok.serverEnabled, true);
     assert.equal(grok.browserEnabled, false);
+  });
+
+  it('containers.update respects allowProjects', () => {
+    assert.throws(
+      () => assertProjectsAllowed('containers.update', { allowProjects: false }),
+      (e) => e instanceof ProtocolError && e.code === ERROR_CODES.PROJECTS_DISABLED
+    );
+    assert.doesNotThrow(() =>
+      assertProjectsAllowed('containers.update', { allowProjects: true })
+    );
+    assert.doesNotThrow(() => assertProjectsAllowed('chats.list', { allowProjects: false }));
   });
 });
