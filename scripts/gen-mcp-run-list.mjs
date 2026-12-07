@@ -125,6 +125,19 @@ for (const platform of PLATFORMS) {
     timeoutMs: Math.max(RPC_FLOOR_MS, 250_000)
   });
   add({
+    tool: 'chats_rename',
+    platform,
+    args: {
+      platform,
+      chatId: '{{chatId}}',
+      title: `[ce-test] renamed ${platform} {{ts}}`,
+      ensureTab: true
+    },
+    needs: ['chatId'],
+    destructive: false,
+    timeoutMs: Math.max(RPC_FLOOR_MS, 250_000)
+  });
+  add({
     tool: 'chat_ask',
     platform,
     args: {
