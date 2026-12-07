@@ -789,3 +789,444 @@
 | 381 | chat_cache_delete | minimax | PASS |
 | 382 | jobs_enqueue | perplexity | PASS |
 | 383 | jobs_cancel | perplexity | PASS |
+| 015 | chat_ask | chatgpt | PASS |
+| 016 | chats_get | chatgpt | PASS |
+| 017 | chat_outline | chatgpt | PASS |
+| 018 | chat_read | chatgpt | PASS |
+| 019 | chats_export | chatgpt | PASS |
+| 020 | chat_cache_sync | chatgpt | PASS |
+| 021 | chat_cache_read | chatgpt | PASS |
+| 022 | chat_cache_append | chatgpt | PASS |
+| 023 | chat_cache_update_block | chatgpt | PASS |
+| 024 | chats_search | chatgpt | PASS |
+| 025 | tabs_search | chatgpt | PASS |
+| 026 | jobs_enqueue | chatgpt | PASS |
+| 027 | jobs_status | chatgpt | PASS |
+| 028 | jobs_list | chatgpt | PASS |
+| 029 | jobs_enqueue | chatgpt | PASS |
+| 030 | jobs_enqueue | chatgpt | PASS |
+| 031 | projects_list | chatgpt | PASS |
+| 032 | projects_create | chatgpt | PASS |
+| 033 | projects_update | chatgpt | SKIP(unsupported:HOST_ERROR) |
+| 034 | projects_chats | chatgpt | PASS |
+| 035 | projects_move_chat | chatgpt | PASS |
+| 036 | projects_move_chat | chatgpt | PASS |
+| 037 | projects_delete | chatgpt | PASS |
+| 038 | chats_create | chatgpt | PASS |
+| 039 | jobs_enqueue | chatgpt | PASS |
+| 040 | chats_delete | chatgpt | FAIL(NOT_FOUND:conversation not found: 6b16885d-f85c-83ed-9fc3-a88eaefac475) |
+| 041 | chats_create | chatgpt | PASS |
+| 042 | jobs_enqueue | chatgpt | PASS |
+| 043 | chat_cache_delete | chatgpt | PASS |
+| 044 | platforms_list | grok | PASS |
+| 045 | tabs_ensure | grok | PASS |
+| 046 | platforms_status | grok | PASS |
+| 047 | platforms_capabilities | grok | PASS |
+| 048 | chats_list | grok | PASS |
+| 049 | chats_create | grok | PASS |
+| 050 | chats_send | grok | PASS |
+| 051 | chats_rename | grok | PASS |
+| 052 | chat_ask | grok | PASS |
+| 053 | chats_get | grok | PASS |
+| 054 | chat_outline | grok | PASS |
+| 055 | chat_read | grok | PASS |
+| 056 | chats_export | grok | PASS |
+| 057 | chat_cache_sync | grok | PASS |
+| 058 | chat_cache_read | grok | PASS |
+| 059 | chat_cache_append | grok | PASS |
+| 060 | chat_cache_update_block | grok | PASS |
+| 061 | chats_search | grok | PASS |
+| 062 | tabs_search | grok | PASS |
+| 063 | jobs_enqueue | grok | PASS |
+| 064 | jobs_status | grok | PASS |
+| 065 | jobs_list | grok | PASS |
+| 066 | jobs_enqueue | grok | PASS |
+| 067 | jobs_enqueue | grok | PASS |
+| 068 | projects_list | grok | PASS |
+| 069 | projects_create | grok | SKIP(unsupported:HOST_ERROR) |
+| 070 | projects_update | grok | SKIP(missing slots: containerId) |
+| 071 | projects_chats | grok | SKIP(missing slots: containerId) |
+| 072 | projects_move_chat | grok | SKIP(missing slots: containerId) |
+| 073 | projects_move_chat | grok | SKIP(missing slots: containerId) |
+| 074 | projects_delete | grok | SKIP(missing slots: containerId) |
+| 075 | chats_create | grok | PASS |
+| 076 | jobs_enqueue | grok | PASS |
+| 077 | chats_delete | grok | PASS |
+| 078 | chats_create | grok | PASS |
+| 079 | jobs_enqueue | grok | PASS |
+| 080 | chat_cache_delete | grok | PASS |
+| 081 | platforms_list | grok-x | PASS |
+| 082 | tabs_ensure | grok-x | PASS |
+| 083 | platforms_status | grok-x | PASS |
+| 084 | platforms_capabilities | grok-x | PASS |
+| 085 | chats_list | grok-x | PASS |
+| 086 | chats_create | grok-x | PASS |
+| 087 | chats_send | grok-x | FAIL(TIMEOUT:Grok X reply timeout) |
+| 088 | chats_rename | grok-x | FAIL(HOST_ERROR:Grok X rename unavailable for: 6496027f-c128-466f-ae14-b4830d9fbc1a) |
+| 089 | chat_ask | grok-x | FAIL(TIMEOUT:chat_ask wait timed out) |
+| 090 | chats_get | grok-x | PASS |
+| 091 | chat_outline | grok-x | PASS |
+| 092 | chat_read | grok-x | PASS |
+| 093 | chats_export | grok-x | PASS |
+| 094 | chat_cache_sync | grok-x | PASS |
+| 095 | chat_cache_read | grok-x | PASS |
+| 096 | chat_cache_append | grok-x | PASS |
+| 097 | chat_cache_update_block | grok-x | FAIL(NOT_FOUND:cache block not found at turnIndex 0) |
+| 098 | chats_search | grok-x | PASS |
+| 099 | tabs_search | grok-x | PASS |
+| 100 | jobs_enqueue | grok-x | FAIL(TIMEOUT:job timeout) |
+| 101 | jobs_status | grok-x | PASS |
+| 102 | jobs_list | grok-x | PASS |
+| 103 | jobs_enqueue | grok-x | FAIL(TIMEOUT:job timeout) |
+| 104 | jobs_enqueue | grok-x | FAIL(TIMEOUT:job timeout) |
+| 105 | projects_list | grok-x | PASS |
+| 106 | projects_create | grok-x | SKIP(unsupported:HOST_ERROR) |
+| 107 | projects_update | grok-x | SKIP(missing slots: containerId) |
+| 108 | projects_chats | grok-x | SKIP(missing slots: containerId) |
+| 109 | projects_move_chat | grok-x | SKIP(missing slots: containerId) |
+| 110 | projects_move_chat | grok-x | SKIP(missing slots: containerId) |
+| 111 | projects_delete | grok-x | SKIP(missing slots: containerId) |
+| 112 | chats_create | grok-x | FAIL(TIMEOUT:Grok X new chat timeout) |
+| 113 | jobs_enqueue | grok-x | FAIL(missing slots: chatId2) |
+| 114 | chats_delete | grok-x | FAIL(HOST_ERROR:history row actions button not found) |
+| 115 | chats_create | grok-x | FAIL(TIMEOUT:Grok X new chat timeout) |
+| 116 | jobs_enqueue | grok-x | FAIL(missing slots: chatId3) |
+| 117 | chat_cache_delete | grok-x | PASS |
+| 118 | platforms_list | copilot | PASS |
+| 119 | tabs_ensure | copilot | PASS |
+| 120 | platforms_status | copilot | PASS |
+| 121 | platforms_capabilities | copilot | PASS |
+| 122 | chats_list | copilot | PASS |
+| 123 | chats_create | copilot | FAIL(HOST_ERROR:rename 400 error: failed to parse JSON from request body.
+) |
+| 124 | chats_send | copilot | FAIL(missing slots: chatId) |
+| 125 | chats_rename | copilot | FAIL(missing slots: chatId) |
+| 126 | chat_ask | copilot | FAIL(missing slots: chatId) |
+| 127 | chats_get | copilot | FAIL(missing slots: chatId) |
+| 128 | chat_outline | copilot | FAIL(missing slots: chatId) |
+| 129 | chat_read | copilot | FAIL(missing slots: chatId) |
+| 130 | chats_export | copilot | FAIL(missing slots: chatId) |
+| 131 | chat_cache_sync | copilot | FAIL(missing slots: chatId) |
+| 132 | chat_cache_read | copilot | FAIL(missing slots: cacheId) |
+| 133 | chat_cache_append | copilot | FAIL(missing slots: cacheId) |
+| 134 | chat_cache_update_block | copilot | FAIL(missing slots: cacheId) |
+| 135 | chats_search | copilot | FAIL(missing slots: chatId) |
+| 136 | tabs_search | copilot | PASS |
+| 137 | jobs_enqueue | copilot | FAIL(missing slots: chatId) |
+| 138 | jobs_status | copilot | PASS |
+| 139 | jobs_list | copilot | PASS |
+| 140 | jobs_enqueue | copilot | FAIL(missing slots: chatId) |
+| 141 | jobs_enqueue | copilot | FAIL(missing slots: chatId) |
+| 142 | projects_list | copilot | PASS |
+| 143 | projects_create | copilot | SKIP(unsupported:HOST_ERROR) |
+| 144 | projects_update | copilot | SKIP(missing slots: containerId) |
+| 145 | projects_chats | copilot | SKIP(missing slots: containerId) |
+| 146 | projects_move_chat | copilot | SKIP(missing slots: chatId,containerId) |
+| 147 | projects_move_chat | copilot | SKIP(missing slots: chatId,containerId) |
+| 148 | projects_delete | copilot | SKIP(missing slots: containerId) |
+| 149 | chats_create | copilot | FAIL(HOST_ERROR:rename 400 error: failed to parse JSON from request body.
+) |
+| 150 | jobs_enqueue | copilot | FAIL(missing slots: chatId2) |
+| 151 | chats_delete | copilot | FAIL(missing slots: chatId) |
+| 152 | chats_create | copilot | FAIL(HOST_ERROR:rename 400 error: failed to parse JSON from request body.
+) |
+| 153 | jobs_enqueue | copilot | FAIL(missing slots: chatId3) |
+| 154 | chat_cache_delete | copilot | SKIP(missing slots: cacheId) |
+| 155 | platforms_list | claude | PASS |
+| 156 | tabs_ensure | claude | PASS |
+| 157 | platforms_status | claude | PASS |
+| 158 | platforms_capabilities | claude | PASS |
+| 159 | chats_list | claude | PASS |
+| 160 | chats_create | claude | PASS |
+| 161 | chats_send | claude | PASS |
+| 162 | chats_rename | claude | PASS |
+| 163 | chat_ask | claude | PASS |
+| 164 | chats_get | claude | PASS |
+| 165 | chat_outline | claude | PASS |
+| 166 | chat_read | claude | PASS |
+| 167 | chats_export | claude | PASS |
+| 168 | chat_cache_sync | claude | PASS |
+| 169 | chat_cache_read | claude | PASS |
+| 170 | chat_cache_append | claude | PASS |
+| 171 | chat_cache_update_block | claude | PASS |
+| 172 | chats_search | claude | PASS |
+| 173 | tabs_search | claude | PASS |
+| 174 | jobs_enqueue | claude | PASS |
+| 175 | jobs_status | claude | PASS |
+| 176 | jobs_list | claude | PASS |
+| 177 | jobs_enqueue | claude | PASS |
+| 178 | jobs_enqueue | claude | PASS |
+| 179 | projects_list | claude | PASS |
+| 180 | projects_create | claude | PASS |
+| 181 | projects_update | claude | PASS |
+| 182 | projects_chats | claude | PASS |
+| 183 | projects_move_chat | claude | PASS |
+| 184 | projects_move_chat | claude | SKIP(unsupported:HOST_ERROR) |
+| 185 | projects_delete | claude | PASS |
+| 186 | chats_create | claude | PASS |
+| 187 | jobs_enqueue | claude | PASS |
+| 188 | chats_delete | claude | PASS |
+| 189 | chats_create | claude | PASS |
+| 190 | jobs_enqueue | claude | PASS |
+| 191 | chat_cache_delete | claude | PASS |
+| 192 | platforms_list | qwen | PASS |
+| 193 | tabs_ensure | qwen | PASS |
+| 194 | platforms_status | qwen | PASS |
+| 195 | platforms_capabilities | qwen | PASS |
+| 196 | chats_list | qwen | FAIL(UNAUTHORIZED:401 Unauthorized) |
+| 197 | chats_create | qwen | FAIL(HOST_ERROR:Qwen chatId timeout) |
+| 198 | chats_send | qwen | FAIL(missing slots: chatId) |
+| 199 | chats_rename | qwen | FAIL(missing slots: chatId) |
+| 200 | chat_ask | qwen | FAIL(missing slots: chatId) |
+| 201 | chats_get | qwen | FAIL(missing slots: chatId) |
+| 202 | chat_outline | qwen | FAIL(missing slots: chatId) |
+| 203 | chat_read | qwen | FAIL(missing slots: chatId) |
+| 204 | chats_export | qwen | FAIL(missing slots: chatId) |
+| 205 | chat_cache_sync | qwen | FAIL(missing slots: chatId) |
+| 206 | chat_cache_read | qwen | FAIL(missing slots: cacheId) |
+| 207 | chat_cache_append | qwen | FAIL(missing slots: cacheId) |
+| 208 | chat_cache_update_block | qwen | FAIL(missing slots: cacheId) |
+| 209 | chats_search | qwen | FAIL(missing slots: chatId) |
+| 210 | tabs_search | qwen | PASS |
+| 211 | jobs_enqueue | qwen | FAIL(missing slots: chatId) |
+| 212 | jobs_status | qwen | PASS |
+| 213 | jobs_list | qwen | PASS |
+| 214 | jobs_enqueue | qwen | FAIL(missing slots: chatId) |
+| 215 | jobs_enqueue | qwen | FAIL(missing slots: chatId) |
+| 216 | projects_list | qwen | PASS |
+| 217 | projects_create | qwen | SKIP(unsupported:HOST_ERROR) |
+| 218 | projects_update | qwen | SKIP(missing slots: containerId) |
+| 219 | projects_chats | qwen | SKIP(missing slots: containerId) |
+| 220 | projects_move_chat | qwen | SKIP(missing slots: chatId,containerId) |
+| 221 | projects_move_chat | qwen | SKIP(missing slots: chatId,containerId) |
+| 222 | projects_delete | qwen | SKIP(missing slots: containerId) |
+| 223 | chats_create | qwen | FAIL(HOST_ERROR:Qwen chatId timeout) |
+| 224 | jobs_enqueue | qwen | FAIL(missing slots: chatId2) |
+| 225 | chats_delete | qwen | FAIL(missing slots: chatId) |
+| 226 | chats_create | qwen | FAIL(HOST_ERROR:Qwen chatId timeout) |
+| 227 | jobs_enqueue | qwen | FAIL(missing slots: chatId3) |
+| 228 | chat_cache_delete | qwen | SKIP(missing slots: cacheId) |
+| 229 | platforms_list | deepseek | PASS |
+| 230 | tabs_ensure | deepseek | PASS |
+| 231 | platforms_status | deepseek | PASS |
+| 232 | platforms_capabilities | deepseek | PASS |
+| 233 | chats_list | deepseek | PASS |
+| 234 | chats_create | deepseek | FAIL(HOST_ERROR:composer not found) |
+| 235 | chats_send | deepseek | FAIL(missing slots: chatId) |
+| 236 | chats_rename | deepseek | FAIL(missing slots: chatId) |
+| 237 | chat_ask | deepseek | FAIL(missing slots: chatId) |
+| 238 | chats_get | deepseek | FAIL(missing slots: chatId) |
+| 239 | chat_outline | deepseek | FAIL(missing slots: chatId) |
+| 240 | chat_read | deepseek | FAIL(missing slots: chatId) |
+| 241 | chats_export | deepseek | FAIL(missing slots: chatId) |
+| 242 | chat_cache_sync | deepseek | FAIL(missing slots: chatId) |
+| 243 | chat_cache_read | deepseek | FAIL(missing slots: cacheId) |
+| 244 | chat_cache_append | deepseek | FAIL(missing slots: cacheId) |
+| 245 | chat_cache_update_block | deepseek | FAIL(missing slots: cacheId) |
+| 246 | chats_search | deepseek | FAIL(missing slots: chatId) |
+| 247 | tabs_search | deepseek | PASS |
+| 248 | jobs_enqueue | deepseek | FAIL(missing slots: chatId) |
+| 249 | jobs_status | deepseek | PASS |
+| 250 | jobs_list | deepseek | PASS |
+| 251 | jobs_enqueue | deepseek | FAIL(missing slots: chatId) |
+| 252 | jobs_enqueue | deepseek | FAIL(missing slots: chatId) |
+| 253 | projects_list | deepseek | PASS |
+| 254 | projects_create | deepseek | SKIP(unsupported:HOST_ERROR) |
+| 255 | projects_update | deepseek | SKIP(missing slots: containerId) |
+| 256 | projects_chats | deepseek | SKIP(missing slots: containerId) |
+| 257 | projects_move_chat | deepseek | SKIP(missing slots: chatId,containerId) |
+| 258 | projects_move_chat | deepseek | SKIP(missing slots: chatId,containerId) |
+| 259 | projects_delete | deepseek | SKIP(missing slots: containerId) |
+| 260 | chats_create | deepseek | FAIL(HOST_ERROR:composer not found) |
+| 261 | jobs_enqueue | deepseek | FAIL(missing slots: chatId2) |
+| 262 | chats_delete | deepseek | FAIL(missing slots: chatId) |
+| 263 | chats_create | deepseek | FAIL(HOST_ERROR:DeepSeek reply timeout) |
+| 264 | jobs_enqueue | deepseek | FAIL(missing slots: chatId3) |
+| 265 | chat_cache_delete | deepseek | SKIP(missing slots: cacheId) |
+| 266 | platforms_list | perplexity | PASS |
+| 267 | tabs_ensure | perplexity | PASS |
+| 268 | platforms_status | perplexity | PASS |
+| 269 | platforms_capabilities | perplexity | PASS |
+| 270 | chats_list | perplexity | PASS |
+| 271 | chats_create | perplexity | PASS |
+| 272 | chats_send | perplexity | PASS |
+| 273 | chats_rename | perplexity | FAIL(HOST_ERROR:rename 405 {"detail":"Method Not Allowed"}) |
+| 274 | chat_ask | perplexity | PASS |
+| 275 | chats_get | perplexity | PASS |
+| 276 | chat_outline | perplexity | PASS |
+| 277 | chat_read | perplexity | PASS |
+| 278 | chats_export | perplexity | PASS |
+| 279 | chat_cache_sync | perplexity | PASS |
+| 280 | chat_cache_read | perplexity | PASS |
+| 281 | chat_cache_append | perplexity | PASS |
+| 282 | chat_cache_update_block | perplexity | PASS |
+| 283 | chats_search | perplexity | PASS |
+| 284 | tabs_search | perplexity | PASS |
+| 285 | jobs_enqueue | perplexity | PASS |
+| 286 | jobs_status | perplexity | PASS |
+| 287 | jobs_list | perplexity | PASS |
+| 288 | jobs_enqueue | perplexity | PASS |
+| 289 | jobs_enqueue | perplexity | PASS |
+| 290 | projects_list | perplexity | PASS |
+| 291 | projects_create | perplexity | SKIP(unsupported:HOST_ERROR) |
+| 292 | projects_update | perplexity | SKIP(missing slots: containerId) |
+| 293 | projects_chats | perplexity | SKIP(missing slots: containerId) |
+| 294 | projects_move_chat | perplexity | SKIP(missing slots: containerId) |
+| 295 | projects_move_chat | perplexity | SKIP(missing slots: containerId) |
+| 296 | projects_delete | perplexity | SKIP(missing slots: containerId) |
+| 297 | chats_create | perplexity | PASS |
+| 298 | jobs_enqueue | perplexity | PASS |
+| 299 | chats_delete | perplexity | PASS |
+| 300 | chats_create | perplexity | PASS |
+| 301 | jobs_enqueue | perplexity | PASS |
+| 302 | chat_cache_delete | perplexity | PASS |
+| 303 | platforms_list | kimi | PASS |
+| 304 | tabs_ensure | kimi | PASS |
+| 305 | platforms_status | kimi | PASS |
+| 306 | platforms_capabilities | kimi | PASS |
+| 307 | chats_list | kimi | FAIL(UNAUTHORIZED:list 401) |
+| 308 | chats_create | kimi | PASS |
+| 309 | chats_send | kimi | PASS |
+| 310 | chats_rename | kimi | FAIL(HOST_ERROR:Kimi rename unavailable for: paeba1ea-8a8f-434f-95cb-d7b4daab3831) |
+| 311 | chat_ask | kimi | PASS |
+| 312 | chats_get | kimi | PASS |
+| 313 | chat_outline | kimi | PASS |
+| 314 | chat_read | kimi | PASS |
+| 315 | chats_export | kimi | PASS |
+| 316 | chat_cache_sync | kimi | PASS |
+| 317 | chat_cache_read | kimi | PASS |
+| 318 | chat_cache_append | kimi | PASS |
+| 319 | chat_cache_update_block | kimi | PASS |
+| 320 | chats_search | kimi | PASS |
+| 321 | tabs_search | kimi | PASS |
+| 322 | jobs_enqueue | kimi | PASS |
+| 323 | jobs_status | kimi | PASS |
+| 324 | jobs_list | kimi | PASS |
+| 325 | jobs_enqueue | kimi | PASS |
+| 326 | jobs_enqueue | kimi | PASS |
+| 327 | projects_list | kimi | PASS |
+| 328 | projects_create | kimi | SKIP(unsupported:HOST_ERROR) |
+| 329 | projects_update | kimi | SKIP(missing slots: containerId) |
+| 330 | projects_chats | kimi | SKIP(missing slots: containerId) |
+| 331 | projects_move_chat | kimi | SKIP(missing slots: containerId) |
+| 332 | projects_move_chat | kimi | SKIP(missing slots: containerId) |
+| 333 | projects_delete | kimi | SKIP(missing slots: containerId) |
+| 334 | chats_create | kimi | PASS |
+| 335 | jobs_enqueue | kimi | FAIL(HOST_ERROR:conversation still present after delete: pd255244-ee6e-4907-8449-c3fd1b06c8fb) |
+| 336 | chats_delete | kimi | FAIL(HOST_ERROR:conversation still present after delete: paeba1ea-8a8f-434f-95cb-d7b4daab3831) |
+| 337 | chats_create | kimi | PASS |
+| 338 | jobs_enqueue | kimi | FAIL(ok:0 failed:1 HOST_ERROR) |
+| 339 | chat_cache_delete | kimi | PASS |
+| 340 | platforms_list | zai | PASS |
+| 341 | tabs_ensure | zai | PASS |
+| 342 | platforms_status | zai | PASS |
+| 343 | platforms_capabilities | zai | PASS |
+| 344 | chats_list | zai | PASS |
+| 345 | chats_create | zai | FAIL(HOST_ERROR:Z.ai chatId timeout) |
+| 346 | chats_send | zai | FAIL(missing slots: chatId) |
+| 347 | chats_rename | zai | FAIL(missing slots: chatId) |
+| 348 | chat_ask | zai | FAIL(missing slots: chatId) |
+| 349 | chats_get | zai | FAIL(missing slots: chatId) |
+| 350 | chat_outline | zai | FAIL(missing slots: chatId) |
+| 351 | chat_read | zai | FAIL(missing slots: chatId) |
+| 352 | chats_export | zai | FAIL(missing slots: chatId) |
+| 353 | chat_cache_sync | zai | FAIL(missing slots: chatId) |
+| 354 | chat_cache_read | zai | FAIL(missing slots: cacheId) |
+| 355 | chat_cache_append | zai | FAIL(missing slots: cacheId) |
+| 356 | chat_cache_update_block | zai | FAIL(missing slots: cacheId) |
+| 357 | chats_search | zai | FAIL(missing slots: chatId) |
+| 358 | tabs_search | zai | PASS |
+| 359 | jobs_enqueue | zai | FAIL(missing slots: chatId) |
+| 360 | jobs_status | zai | PASS |
+| 361 | jobs_list | zai | PASS |
+| 362 | jobs_enqueue | zai | FAIL(missing slots: chatId) |
+| 363 | jobs_enqueue | zai | FAIL(missing slots: chatId) |
+| 364 | projects_list | zai | PASS |
+| 365 | projects_create | zai | PASS |
+| 366 | projects_update | zai | PASS |
+| 367 | projects_chats | zai | PASS |
+| 368 | projects_move_chat | zai | SKIP(missing slots: chatId) |
+| 369 | projects_move_chat | zai | SKIP(missing slots: chatId) |
+| 370 | projects_delete | zai | PASS |
+| 371 | chats_create | zai | FAIL(HOST_ERROR:Z.ai chatId timeout) |
+| 372 | jobs_enqueue | zai | FAIL(missing slots: chatId2) |
+| 373 | chats_delete | zai | FAIL(missing slots: chatId) |
+| 374 | chats_create | zai | FAIL(HOST_ERROR:Z.ai chatId timeout) |
+| 375 | jobs_enqueue | zai | FAIL(missing slots: chatId3) |
+| 376 | chat_cache_delete | zai | SKIP(missing slots: cacheId) |
+| 377 | platforms_list | minimax | PASS |
+| 378 | tabs_ensure | minimax | PASS |
+| 379 | platforms_status | minimax | PASS |
+| 380 | platforms_capabilities | minimax | PASS |
+| 381 | chats_list | minimax | PASS |
+| 382 | chats_create | minimax | PASS |
+| 383 | chats_send | minimax | FAIL(HOST_ERROR:MiniMax idle timeout) |
+| 384 | chats_rename | minimax | FAIL(HOST_ERROR:MiniMax rename unavailable for: 471404404224132) |
+| 385 | chat_ask | minimax | FAIL(TIMEOUT:chat_ask wait timed out) |
+| 386 | chats_get | minimax | PASS |
+| 387 | chat_outline | minimax | PASS |
+| 388 | chat_read | minimax | PASS |
+| 389 | chats_export | minimax | PASS |
+| 390 | chat_cache_sync | minimax | PASS |
+| 391 | chat_cache_read | minimax | PASS |
+| 392 | chat_cache_append | minimax | PASS |
+| 393 | chat_cache_update_block | minimax | PASS |
+| 394 | chats_search | minimax | PASS |
+| 395 | tabs_search | minimax | PASS |
+| 396 | jobs_enqueue | minimax | PASS |
+| 397 | jobs_status | minimax | PASS |
+| 398 | jobs_list | minimax | PASS |
+| 399 | jobs_enqueue | minimax | PASS |
+| 400 | jobs_enqueue | minimax | PASS |
+| 401 | projects_list | minimax | PASS |
+| 402 | projects_create | minimax | SKIP(unsupported:HOST_ERROR) |
+| 403 | projects_update | minimax | SKIP(missing slots: containerId) |
+| 404 | projects_chats | minimax | SKIP(missing slots: containerId) |
+| 405 | projects_move_chat | minimax | SKIP(missing slots: containerId) |
+| 406 | projects_move_chat | minimax | SKIP(missing slots: containerId) |
+| 407 | projects_delete | minimax | SKIP(missing slots: containerId) |
+| 408 | chats_create | minimax | PASS |
+| 409 | jobs_enqueue | minimax | PASS |
+| 410 | chats_delete | minimax | PASS |
+| 411 | chats_create | minimax | PASS |
+| 412 | jobs_enqueue | minimax | PASS |
+| 413 | chat_cache_delete | minimax | PASS |
+| 414 | platforms_list | janitorai | PASS |
+| 415 | tabs_ensure | janitorai | PASS |
+| 416 | platforms_status | janitorai | PASS |
+| 417 | platforms_capabilities | janitorai | PASS |
+| 418 | chats_list | janitorai | FAIL(UNAUTHORIZED:list 401) |
+| 419 | chats_create | janitorai | FAIL(HOST_ERROR:composer not found — open a character chat on JanitorAI before create (tabs.ensure alone is not enough)) |
+| 420 | chats_send | janitorai | FAIL(missing slots: chatId) |
+| 421 | chats_rename | janitorai | FAIL(missing slots: chatId) |
+| 422 | chat_ask | janitorai | FAIL(missing slots: chatId) |
+| 423 | chats_get | janitorai | FAIL(missing slots: chatId) |
+| 424 | chat_outline | janitorai | FAIL(missing slots: chatId) |
+| 425 | chat_read | janitorai | FAIL(missing slots: chatId) |
+| 426 | chats_export | janitorai | FAIL(missing slots: chatId) |
+| 427 | chat_cache_sync | janitorai | FAIL(missing slots: chatId) |
+| 428 | chat_cache_read | janitorai | FAIL(missing slots: cacheId) |
+| 429 | chat_cache_append | janitorai | FAIL(missing slots: cacheId) |
+| 430 | chat_cache_update_block | janitorai | FAIL(missing slots: cacheId) |
+| 431 | chats_search | janitorai | FAIL(missing slots: chatId) |
+| 432 | tabs_search | janitorai | PASS |
+| 433 | jobs_enqueue | janitorai | FAIL(missing slots: chatId) |
+| 434 | jobs_status | janitorai | PASS |
+| 435 | jobs_list | janitorai | PASS |
+| 436 | jobs_enqueue | janitorai | FAIL(missing slots: chatId) |
+| 437 | jobs_enqueue | janitorai | FAIL(missing slots: chatId) |
+| 438 | projects_list | janitorai | PASS |
+| 439 | projects_create | janitorai | SKIP(unsupported:HOST_ERROR) |
+| 440 | projects_update | janitorai | SKIP(missing slots: containerId) |
+| 441 | projects_chats | janitorai | SKIP(missing slots: containerId) |
+| 442 | projects_move_chat | janitorai | SKIP(missing slots: chatId,containerId) |
+| 443 | projects_move_chat | janitorai | SKIP(missing slots: chatId,containerId) |
+| 444 | projects_delete | janitorai | SKIP(missing slots: containerId) |
+| 445 | chats_create | janitorai | FAIL(HOST_ERROR:composer not found — open a character chat on JanitorAI before create (tabs.ensure alone is not enough)) |
+| 446 | jobs_enqueue | janitorai | FAIL(missing slots: chatId2) |
+| 447 | chats_delete | janitorai | FAIL(missing slots: chatId) |
+| 448 | chats_create | janitorai | FAIL(HOST_ERROR:composer not found — open a character chat on JanitorAI before create (tabs.ensure alone is not enough)) |
+| 449 | jobs_enqueue | janitorai | FAIL(missing slots: chatId3) |
+| 450 | chat_cache_delete | janitorai | SKIP(missing slots: cacheId) |
+| 451 | jobs_enqueue | perplexity | PASS |
+| 452 | jobs_cancel | perplexity | PASS |
