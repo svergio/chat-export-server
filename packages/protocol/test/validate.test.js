@@ -29,12 +29,13 @@ test('protocol version and platforms', () => {
       'perplexity',
       'kimi',
       'zai',
-      'minimax'
+      'minimax',
+      'janitorai'
     ]
   );
-  assert.equal(PLATFORMS.includes('janitorai'), false);
-  assert.equal(validate('Platform', 'janitorai').valid, false);
-  for (const id of ['kimi', 'zai', 'minimax']) {
+  assert.equal(PLATFORMS.includes('janitorai'), true);
+  assert.equal(validate('Platform', 'janitorai').valid, true);
+  for (const id of ['kimi', 'zai', 'minimax', 'janitorai']) {
     assert.equal(validate('Platform', id).valid, true, id);
   }
 });

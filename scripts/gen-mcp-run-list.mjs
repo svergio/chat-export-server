@@ -81,16 +81,6 @@ add({
   note: 'delete_batch default testOnly on non-[ce-test] → DESTRUCTIVE_DISABLED or paywall RED'
 });
 
-add({
-  tool: '__skip_janitorai',
-  platform: 'janitorai',
-  args: {},
-  needs: [],
-  destructive: false,
-  timeoutMs: 1000,
-  expect: 'SKIP(wire-filtered)'
-});
-
 for (const platform of PLATFORMS) {
   const title = `[ce-test] runlist ${platform} {{ts}}`;
   const needle = `runlistNeedle{{ts}}`;

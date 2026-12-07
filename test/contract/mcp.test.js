@@ -421,7 +421,7 @@ describe('MCP contract (mock extension)', () => {
     const src = fs.readFileSync(new URL('../../src/mcp/tools.ts', import.meta.url), 'utf8');
     assert.match(src, /\.enum\(\[\.\.\.PLATFORMS\]/);
     assert.match(src, /PLATFORMS\.join\(/);
-    assert.ok(!src.includes("'janitorai'") && !src.includes('"janitorai"'));
+    assert.ok(PLATFORMS.includes('janitorai'));
     const types = fs.readFileSync(new URL('../../src/types.ts', import.meta.url), 'utf8');
     assert.match(types, /Platform = \(typeof PLATFORMS\)\[number\]/);
   });

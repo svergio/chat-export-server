@@ -308,9 +308,6 @@ class Orch {
   }
 
   async runTrap(c) {
-    if (c.tool === '__skip_janitorai') {
-      return this.record(c, 'SKIP', 'wire-filtered');
-    }
     if (c.tool === '__trap_T5_schema_testOnly') {
       const { tools } = await this.client.listTools();
       const je = tools.find((t) => t.name === 'jobs_enqueue');

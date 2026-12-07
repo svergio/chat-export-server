@@ -1,6 +1,6 @@
 export const PROTOCOL_VERSION = 1;
 
-/** @typedef {'chatgpt' | 'grok' | 'grok-x' | 'copilot' | 'claude' | 'qwen' | 'deepseek' | 'perplexity' | 'kimi' | 'zai' | 'minimax'} Platform */
+/** @typedef {'chatgpt' | 'grok' | 'grok-x' | 'copilot' | 'claude' | 'qwen' | 'deepseek' | 'perplexity' | 'kimi' | 'zai' | 'minimax' | 'janitorai'} Platform */
 export const PLATFORMS = Object.freeze([
   'chatgpt',
   'grok',
@@ -12,7 +12,8 @@ export const PLATFORMS = Object.freeze([
   'perplexity',
   'kimi',
   'zai',
-  'minimax'
+  'minimax',
+  'janitorai'
 ]);
 
 /** @typedef {'chats.list' | 'chats.get' | 'chats.export' | 'chats.create' | 'chats.delete' | 'chats.send' |

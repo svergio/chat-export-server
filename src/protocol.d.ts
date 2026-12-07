@@ -12,7 +12,8 @@ declare module '@chat-export/protocol' {
     'perplexity',
     'kimi',
     'zai',
-    'minimax'
+    'minimax',
+    'janitorai'
   ];
   export const OPS: readonly [
     'chats.list',

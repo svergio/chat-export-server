@@ -9,14 +9,14 @@ import {
 
 describe('PLATFORMS + send RPC timeout', () => {
   it('exposes eleven platforms', () => {
-    assert.equal(PLATFORMS.length, 11);
+    assert.equal(PLATFORMS.length, 12);
     assert.ok(PLATFORMS.includes('qwen'));
     assert.ok(PLATFORMS.includes('deepseek'));
     assert.ok(PLATFORMS.includes('perplexity'));
     assert.ok(PLATFORMS.includes('kimi'));
     assert.ok(PLATFORMS.includes('zai'));
     assert.ok(PLATFORMS.includes('minimax'));
-    assert.ok(!PLATFORMS.includes('janitorai'));
+    assert.ok(PLATFORMS.includes('janitorai'));
   });
 
   it('floors chats.send / chats.create timeout', () => {
