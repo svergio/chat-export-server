@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-07T10:07:36.225Z",
+  "generatedAt": "2026-12-07T10:07:44.670Z",
   "rpcFloorMs": 190000,
   "platforms": [
     "chatgpt",
@@ -16,7 +16,7 @@
     "minimax",
     "janitorai"
   ],
-  "caseCount": 440,
+  "caseCount": 452,
   "cases": [
     {
       "id": "001",
@@ -466,6 +466,22 @@
     },
     {
       "id": "033",
+      "tool": "projects_update",
+      "platform": "chatgpt",
+      "args": {
+        "platform": "chatgpt",
+        "containerId": "{{containerId}}",
+        "name": "[ce-test] runlist-proj-renamed chatgpt {{ts}}"
+      },
+      "needs": [
+        "containerId"
+      ],
+      "destructive": false,
+      "timeoutMs": 190000,
+      "softFail": "unsupported"
+    },
+    {
+      "id": "034",
       "tool": "projects_chats",
       "platform": "chatgpt",
       "args": {
@@ -481,7 +497,7 @@
       "softFail": "unsupported"
     },
     {
-      "id": "034",
+      "id": "035",
       "tool": "projects_move_chat",
       "platform": "chatgpt",
       "args": {
@@ -498,7 +514,7 @@
       "softFail": "unsupported"
     },
     {
-      "id": "035",
+      "id": "036",
       "tool": "projects_move_chat",
       "platform": "chatgpt",
       "args": {
@@ -515,7 +531,7 @@
       "softFail": "unsupported"
     },
     {
-      "id": "036",
+      "id": "037",
       "tool": "projects_delete",
       "platform": "chatgpt",
       "args": {
@@ -531,7 +547,7 @@
       "softFail": "unsupported"
     },
     {
-      "id": "037",
+      "id": "038",
       "tool": "chats_create",
       "platform": "chatgpt",
       "args": {
@@ -546,7 +562,7 @@
       "slot": "chatId2"
     },
     {
-      "id": "038",
+      "id": "039",
       "tool": "jobs_enqueue",
       "platform": "chatgpt",
       "args": {
@@ -564,7 +580,7 @@
       "assertBatch": false
     },
     {
-      "id": "039",
+      "id": "040",
       "tool": "chats_delete",
       "platform": "chatgpt",
       "args": {
@@ -579,7 +595,7 @@
       "timeoutMs": 190000
     },
     {
-      "id": "040",
+      "id": "041",
       "tool": "chats_create",
       "platform": "chatgpt",
       "args": {
@@ -594,7 +610,7 @@
       "slot": "chatId3"
     },
     {
-      "id": "041",
+      "id": "042",
       "tool": "jobs_enqueue",
       "platform": "chatgpt",
       "args": {
@@ -614,7 +630,7 @@
       "assertBatch": true
     },
     {
-      "id": "042",
+      "id": "043",
       "tool": "chat_cache_delete",
       "platform": "chatgpt",
       "args": {
@@ -628,7 +644,7 @@
       "softFail": "missing-slot"
     },
     {
-      "id": "043",
+      "id": "044",
       "tool": "platforms_list",
       "platform": "grok",
       "args": {},
@@ -637,7 +653,7 @@
       "timeoutMs": 30000
     },
     {
-      "id": "044",
+      "id": "045",
       "tool": "tabs_ensure",
       "platform": "grok",
       "args": {
@@ -648,7 +664,7 @@
       "timeoutMs": 190000
     },
     {
-      "id": "045",
+      "id": "046",
       "tool": "platforms_status",
       "platform": "grok",
       "args": {
@@ -660,7 +676,7 @@
       "timeoutMs": 190000
     },
     {
-      "id": "046",
+      "id": "047",
       "tool": "platforms_capabilities",
       "platform": "grok",
       "args": {
@@ -671,7 +687,7 @@
       "timeoutMs": 190000
     },
     {
-      "id": "047",
+      "id": "048",
       "tool": "chats_list",
       "platform": "grok",
       "args": {
@@ -683,7 +699,7 @@
       "timeoutMs": 190000
     },
     {
-      "id": "048",
+      "id": "049",
       "tool": "chats_create",
       "platform": "grok",
       "args": {
@@ -698,7 +714,7 @@
       "slot": "chatId"
     },
     {
-      "id": "049",
+      "id": "050",
       "tool": "chats_send",
       "platform": "grok",
       "args": {
@@ -714,7 +730,7 @@
       "timeoutMs": 250000
     },
     {
-      "id": "050",
+      "id": "051",
       "tool": "chats_rename",
       "platform": "grok",
       "args": {
@@ -730,7 +746,7 @@
       "timeoutMs": 250000
     },
     {
-      "id": "051",
+      "id": "052",
       "tool": "chat_ask",
       "platform": "grok",
       "args": {
@@ -748,7 +764,7 @@
       "timeoutMs": 190000
     },
     {
-      "id": "052",
+      "id": "053",
       "tool": "chats_get",
       "platform": "grok",
       "args": {
@@ -762,7 +778,7 @@
       "timeoutMs": 190000
     },
     {
-      "id": "053",
+      "id": "054",
       "tool": "chat_outline",
       "platform": "grok",
       "args": {
@@ -776,7 +792,7 @@
       "timeoutMs": 190000
     },
     {
-      "id": "054",
+      "id": "055",
       "tool": "chat_read",
       "platform": "grok",
       "args": {
@@ -793,7 +809,7 @@
       "timeoutMs": 190000
     },
     {
-      "id": "055",
+      "id": "056",
       "tool": "chats_export",
       "platform": "grok",
       "args": {
@@ -810,7 +826,7 @@
       "timeoutMs": 190000
     },
     {
-      "id": "056",
+      "id": "057",
       "tool": "chat_cache_sync",
       "platform": "grok",
       "args": {
@@ -825,7 +841,7 @@
       "slot": "cacheId"
     },
     {
-      "id": "057",
+      "id": "058",
       "tool": "chat_cache_read",
       "platform": "grok",
       "args": {
@@ -840,7 +856,7 @@
       "timeoutMs": 30000
     },
     {
-      "id": "058",
+      "id": "059",
       "tool": "chat_cache_append",
       "platform": "grok",
       "args": {
@@ -859,7 +875,7 @@
       "timeoutMs": 30000
     },
     {
-      "id": "059",
+      "id": "060",
       "tool": "chat_cache_update_block",
       "platform": "grok",
       "args": {
@@ -875,7 +891,7 @@
       "timeoutMs": 30000
     },
     {
-      "id": "060",
+      "id": "061",
       "tool": "chats_search",
       "platform": "grok",
       "args": {
@@ -890,7 +906,7 @@
       "timeoutMs": 30000
     },
     {
-      "id": "061",
+      "id": "062",
       "tool": "tabs_search",
       "platform": "grok",
       "args": {
@@ -903,7 +919,7 @@
       "timeoutMs": 30000
     },
     {
-      "id": "062",
+      "id": "063",
       "tool": "jobs_enqueue",
       "platform": "grok",
       "args": {
@@ -922,7 +938,7 @@
       "assertBatch": true
     },
     {
-      "id": "063",
+      "id": "064",
       "tool": "jobs_status",
       "platform": "grok",
       "args": {
@@ -935,7 +951,7 @@
       "timeoutMs": 30000
     },
     {
-      "id": "064",
+      "id": "065",
       "tool": "jobs_list",
       "platform": "grok",
       "args": {
@@ -946,7 +962,7 @@
       "timeoutMs": 30000
     },
     {
-      "id": "065",
+      "id": "066",
       "tool": "jobs_enqueue",
       "platform": "grok",
       "args": {
@@ -966,7 +982,7 @@
       "assertBatch": false
     },
     {
-      "id": "066",
+      "id": "067",
       "tool": "jobs_enqueue",
       "platform": "grok",
       "args": {
@@ -988,7 +1004,7 @@
       "assertBatch": true
     },
     {
-      "id": "067",
+      "id": "068",
       "tool": "projects_list",
       "platform": "grok",
       "args": {
@@ -1001,7 +1017,7 @@
       "softFail": "unsupported"
     },
     {
-      "id": "068",
+      "id": "069",
       "tool": "projects_create",
       "platform": "grok",
       "args": {
@@ -1015,7 +1031,23 @@
       "slot": "containerId"
     },
     {
-      "id": "069",
+      "id": "070",
+      "tool": "projects_update",
+      "platform": "grok",
+      "args": {
+        "platform": "grok",
+        "containerId": "{{containerId}}",
+        "name": "[ce-test] runlist-proj-renamed grok {{ts}}"
+      },
+      "needs": [
+        "containerId"
+      ],
+      "destructive": false,
+      "timeoutMs": 190000,
+      "softFail": "unsupported"
+    },
+    {
+      "id": "071",
       "tool": "projects_chats",
       "platform": "grok",
       "args": {
@@ -1031,7 +1063,7 @@
       "softFail": "unsupported"
     },
     {
-      "id": "070",
+      "id": "072",
       "tool": "projects_move_chat",
       "platform": "grok",
       "args": {
@@ -1048,7 +1080,7 @@
       "softFail": "unsupported"
     },
     {
-      "id": "071",
+      "id": "073",
       "tool": "projects_move_chat",
       "platform": "grok",
       "args": {
@@ -1065,7 +1097,7 @@
       "softFail": "unsupported"
     },
     {
-      "id": "072",
+      "id": "074",
       "tool": "projects_delete",
       "platform": "grok",
       "args": {
@@ -1081,7 +1113,7 @@
       "softFail": "unsupported"
     },
     {
-      "id": "073",
+      "id": "075",
       "tool": "chats_create",
       "platform": "grok",
       "args": {
@@ -1096,7 +1128,7 @@
       "slot": "chatId2"
     },
     {
-      "id": "074",
+      "id": "076",
       "tool": "jobs_enqueue",
       "platform": "grok",
       "args": {
@@ -1114,7 +1146,7 @@
       "assertBatch": false
     },
     {
-      "id": "075",
+      "id": "077",
       "tool": "chats_delete",
       "platform": "grok",
       "args": {
@@ -1129,7 +1161,7 @@
       "timeoutMs": 190000
     },
     {
-      "id": "076",
+      "id": "078",
       "tool": "chats_create",
       "platform": "grok",
       "args": {
@@ -1144,7 +1176,7 @@
       "slot": "chatId3"
     },
     {
-      "id": "077",
+      "id": "079",
       "tool": "jobs_enqueue",
       "platform": "grok",
       "args": {
@@ -1164,7 +1196,7 @@
       "assertBatch": true
     },
     {
-      "id": "078",
+      "id": "080",
       "tool": "chat_cache_delete",
       "platform": "grok",
       "args": {
@@ -1178,7 +1210,7 @@
       "softFail": "missing-slot"
     },
     {
-      "id": "079",
+      "id": "081",
       "tool": "platforms_list",
       "platform": "grok-x",
       "args": {},
@@ -1187,7 +1219,7 @@
       "timeoutMs": 30000
     },
     {
-      "id": "080",
+      "id": "082",
       "tool": "tabs_ensure",
       "platform": "grok-x",
       "args": {
@@ -1198,7 +1230,7 @@
       "timeoutMs": 190000
     },
     {
-      "id": "081",
+      "id": "083",
       "tool": "platforms_status",
       "platform": "grok-x",
       "args": {
@@ -1210,7 +1242,7 @@
       "timeoutMs": 190000
     },
     {
-      "id": "082",
+      "id": "084",
       "tool": "platforms_capabilities",
       "platform": "grok-x",
       "args": {
@@ -1221,7 +1253,7 @@
       "timeoutMs": 190000
     },
     {
-      "id": "083",
+      "id": "085",
       "tool": "chats_list",
       "platform": "grok-x",
       "args": {
@@ -1233,7 +1265,7 @@
       "timeoutMs": 190000
     },
     {
-      "id": "084",
+      "id": "086",
       "tool": "chats_create",
       "platform": "grok-x",
       "args": {
@@ -1248,7 +1280,7 @@
       "slot": "chatId"
     },
     {
-      "id": "085",
+      "id": "087",
       "tool": "chats_send",
       "platform": "grok-x",
       "args": {
@@ -1264,7 +1296,7 @@
       "timeoutMs": 250000
     },
     {
-      "id": "086",
+      "id": "088",
       "tool": "chats_rename",
       "platform": "grok-x",
       "args": {
@@ -1280,7 +1312,7 @@
       "timeoutMs": 250000
     },
     {
-      "id": "087",
+      "id": "089",
       "tool": "chat_ask",
       "platform": "grok-x",
       "args": {
@@ -1298,7 +1330,7 @@
       "timeoutMs": 190000
     },
     {
-      "id": "088",
+      "id": "090",
       "tool": "chats_get",
       "platform": "grok-x",
       "args": {
@@ -1312,7 +1344,7 @@
       "timeoutMs": 190000
     },
     {
-      "id": "089",
+      "id": "091",
       "tool": "chat_outline",
       "platform": "grok-x",
       "args": {
@@ -1326,7 +1358,7 @@
       "timeoutMs": 190000
     },
     {
-      "id": "090",
+      "id": "092",
       "tool": "chat_read",
       "platform": "grok-x",
       "args": {
@@ -1343,7 +1375,7 @@
       "timeoutMs": 190000
     },
     {
-      "id": "091",
+      "id": "093",
       "tool": "chats_export",
       "platform": "grok-x",
       "args": {
@@ -1360,7 +1392,7 @@
       "timeoutMs": 190000
     },
     {
-      "id": "092",
+      "id": "094",
       "tool": "chat_cache_sync",
       "platform": "grok-x",
       "args": {
@@ -1375,7 +1407,7 @@
       "slot": "cacheId"
     },
     {
-      "id": "093",
+      "id": "095",
       "tool": "chat_cache_read",
       "platform": "grok-x",
       "args": {
@@ -1390,7 +1422,7 @@
       "timeoutMs": 30000
     },
     {
-      "id": "094",
+      "id": "096",
       "tool": "chat_cache_append",
       "platform": "grok-x",
       "args": {
@@ -1409,7 +1441,7 @@
       "timeoutMs": 30000
     },
     {
-      "id": "095",
+      "id": "097",
       "tool": "chat_cache_update_block",
       "platform": "grok-x",
       "args": {
@@ -1425,7 +1457,7 @@
       "timeoutMs": 30000
     },
     {
-      "id": "096",
+      "id": "098",
       "tool": "chats_search",
       "platform": "grok-x",
       "args": {
@@ -1440,7 +1472,7 @@
       "timeoutMs": 30000
     },
     {
-      "id": "097",
+      "id": "099",
       "tool": "tabs_search",
       "platform": "grok-x",
       "args": {
@@ -1453,7 +1485,7 @@
       "timeoutMs": 30000
     },
     {
-      "id": "098",
+      "id": "100",
       "tool": "jobs_enqueue",
       "platform": "grok-x",
       "args": {
@@ -1472,7 +1504,7 @@
       "assertBatch": true
     },
     {
-      "id": "099",
+      "id": "101",
       "tool": "jobs_status",
       "platform": "grok-x",
       "args": {
@@ -1485,7 +1517,7 @@
       "timeoutMs": 30000
     },
     {
-      "id": "100",
+      "id": "102",
       "tool": "jobs_list",
       "platform": "grok-x",
       "args": {
@@ -1496,7 +1528,7 @@
       "timeoutMs": 30000
     },
     {
-      "id": "101",
+      "id": "103",
       "tool": "jobs_enqueue",
       "platform": "grok-x",
       "args": {
@@ -1516,7 +1548,7 @@
       "assertBatch": false
     },
     {
-      "id": "102",
+      "id": "104",
       "tool": "jobs_enqueue",
       "platform": "grok-x",
       "args": {
@@ -1538,7 +1570,7 @@
       "assertBatch": true
     },
     {
-      "id": "103",
+      "id": "105",
       "tool": "projects_list",
       "platform": "grok-x",
       "args": {
@@ -1551,7 +1583,7 @@
       "softFail": "unsupported"
     },
     {
-      "id": "104",
+      "id": "106",
       "tool": "projects_create",
       "platform": "grok-x",
       "args": {
@@ -1565,7 +1597,23 @@
       "slot": "containerId"
     },
     {
-      "id": "105",
+      "id": "107",
+      "tool": "projects_update",
+      "platform": "grok-x",
+      "args": {
+        "platform": "grok-x",
+        "containerId": "{{containerId}}",
+        "name": "[ce-test] runlist-proj-renamed grok-x {{ts}}"
+      },
+      "needs": [
+        "containerId"
+      ],
+      "destructive": false,
+      "timeoutMs": 190000,
+      "softFail": "unsupported"
+    },
+    {
+      "id": "108",
       "tool": "projects_chats",
       "platform": "grok-x",
       "args": {
@@ -1581,7 +1629,7 @@
       "softFail": "unsupported"
     },
     {
-      "id": "106",
+      "id": "109",
       "tool": "projects_move_chat",
       "platform": "grok-x",
       "args": {
@@ -1598,7 +1646,7 @@
       "softFail": "unsupported"
     },
     {
-      "id": "107",
+      "id": "110",
       "tool": "projects_move_chat",
       "platform": "grok-x",
       "args": {
@@ -1615,7 +1663,7 @@
       "softFail": "unsupported"
     },
     {
-      "id": "108",
+      "id": "111",
       "tool": "projects_delete",
       "platform": "grok-x",
       "args": {
@@ -1631,7 +1679,7 @@
       "softFail": "unsupported"
     },
     {
-      "id": "109",
+      "id": "112",
       "tool": "chats_create",
       "platform": "grok-x",
       "args": {
@@ -1646,7 +1694,7 @@
       "slot": "chatId2"
     },
     {
-      "id": "110",
+      "id": "113",
       "tool": "jobs_enqueue",
       "platform": "grok-x",
       "args": {
@@ -1664,7 +1712,7 @@
       "assertBatch": false
     },
     {
-      "id": "111",
+      "id": "114",
       "tool": "chats_delete",
       "platform": "grok-x",
       "args": {
@@ -1679,7 +1727,7 @@
       "timeoutMs": 190000
     },
     {
-      "id": "112",
+      "id": "115",
       "tool": "chats_create",
       "platform": "grok-x",
       "args": {
@@ -1694,7 +1742,7 @@
       "slot": "chatId3"
     },
     {
-      "id": "113",
+      "id": "116",
       "tool": "jobs_enqueue",
       "platform": "grok-x",
       "args": {
@@ -1714,7 +1762,7 @@
       "assertBatch": true
     },
     {
-      "id": "114",
+      "id": "117",
       "tool": "chat_cache_delete",
       "platform": "grok-x",
       "args": {
@@ -1728,7 +1776,7 @@
       "softFail": "missing-slot"
     },
     {
-      "id": "115",
+      "id": "118",
       "tool": "platforms_list",
       "platform": "copilot",
       "args": {},
@@ -1737,7 +1785,7 @@
       "timeoutMs": 30000
     },
     {
-      "id": "116",
+      "id": "119",
       "tool": "tabs_ensure",
       "platform": "copilot",
       "args": {
@@ -1748,7 +1796,7 @@
       "timeoutMs": 190000
     },
     {
-      "id": "117",
+      "id": "120",
       "tool": "platforms_status",
       "platform": "copilot",
       "args": {
@@ -1760,7 +1808,7 @@
       "timeoutMs": 190000
     },
     {
-      "id": "118",
+      "id": "121",
       "tool": "platforms_capabilities",
       "platform": "copilot",
       "args": {
@@ -1771,7 +1819,7 @@
       "timeoutMs": 190000
     },
     {
-      "id": "119",
+      "id": "122",
       "tool": "chats_list",
       "platform": "copilot",
       "args": {
@@ -1783,7 +1831,7 @@
       "timeoutMs": 190000
     },
     {
-      "id": "120",
+      "id": "123",
       "tool": "chats_create",
       "platform": "copilot",
       "args": {
@@ -1798,7 +1846,7 @@
       "slot": "chatId"
     },
     {
-      "id": "121",
+      "id": "124",
       "tool": "chats_send",
       "platform": "copilot",
       "args": {
@@ -1814,7 +1862,7 @@
       "timeoutMs": 250000
     },
     {
-      "id": "122",
+      "id": "125",
       "tool": "chats_rename",
       "platform": "copilot",
       "args": {
@@ -1830,7 +1878,7 @@
       "timeoutMs": 250000
     },
     {
-      "id": "123",
+      "id": "126",
       "tool": "chat_ask",
       "platform": "copilot",
       "args": {
@@ -1848,7 +1896,7 @@
       "timeoutMs": 190000
     },
     {
-      "id": "124",
+      "id": "127",
       "tool": "chats_get",
       "platform": "copilot",
       "args": {
@@ -1862,7 +1910,7 @@
       "timeoutMs": 190000
     },
     {
-      "id": "125",
+      "id": "128",
       "tool": "chat_outline",
       "platform": "copilot",
       "args": {
@@ -1876,7 +1924,7 @@
       "timeoutMs": 190000
     },
     {
-      "id": "126",
+      "id": "129",
       "tool": "chat_read",
       "platform": "copilot",
       "args": {
@@ -1893,7 +1941,7 @@
       "timeoutMs": 190000
     },
     {
-      "id": "127",
+      "id": "130",
       "tool": "chats_export",
       "platform": "copilot",
       "args": {
@@ -1910,7 +1958,7 @@
       "timeoutMs": 190000
     },
     {
-      "id": "128",
+      "id": "131",
       "tool": "chat_cache_sync",
       "platform": "copilot",
       "args": {
@@ -1925,7 +1973,7 @@
       "slot": "cacheId"
     },
     {
-      "id": "129",
+      "id": "132",
       "tool": "chat_cache_read",
       "platform": "copilot",
       "args": {
@@ -1940,7 +1988,7 @@
       "timeoutMs": 30000
     },
     {
-      "id": "130",
+      "id": "133",
       "tool": "chat_cache_append",
       "platform": "copilot",
       "args": {
@@ -1959,7 +2007,7 @@
       "timeoutMs": 30000
     },
     {
-      "id": "131",
+      "id": "134",
       "tool": "chat_cache_update_block",
       "platform": "copilot",
       "args": {
@@ -1975,7 +2023,7 @@
       "timeoutMs": 30000
     },
     {
-      "id": "132",
+      "id": "135",
       "tool": "chats_search",
       "platform": "copilot",
       "args": {
@@ -1990,7 +2038,7 @@
       "timeoutMs": 30000
     },
     {
-      "id": "133",
+      "id": "136",
       "tool": "tabs_search",
       "platform": "copilot",
       "args": {
@@ -2003,7 +2051,7 @@
       "timeoutMs": 30000
     },
     {
-      "id": "134",
+      "id": "137",
       "tool": "jobs_enqueue",
       "platform": "copilot",
       "args": {
@@ -2022,7 +2070,7 @@
       "assertBatch": true
     },
     {
-      "id": "135",
+      "id": "138",
       "tool": "jobs_status",
       "platform": "copilot",
       "args": {
@@ -2035,7 +2083,7 @@
       "timeoutMs": 30000
     },
     {
-      "id": "136",
+      "id": "139",
       "tool": "jobs_list",
       "platform": "copilot",
       "args": {
@@ -2046,7 +2094,7 @@
       "timeoutMs": 30000
     },
     {
-      "id": "137",
+      "id": "140",
       "tool": "jobs_enqueue",
       "platform": "copilot",
       "args": {
@@ -2066,7 +2114,7 @@
       "assertBatch": false
     },
     {
-      "id": "138",
+      "id": "141",
       "tool": "jobs_enqueue",
       "platform": "copilot",
       "args": {
@@ -2088,7 +2136,7 @@
       "assertBatch": true
     },
     {
-      "id": "139",
+      "id": "142",
       "tool": "projects_list",
       "platform": "copilot",
       "args": {
@@ -2101,7 +2149,7 @@
       "softFail": "unsupported"
     },
     {
-      "id": "140",
+      "id": "143",
       "tool": "projects_create",
       "platform": "copilot",
       "args": {
@@ -2115,7 +2163,23 @@
       "slot": "containerId"
     },
     {
-      "id": "141",
+      "id": "144",
+      "tool": "projects_update",
+      "platform": "copilot",
+      "args": {
+        "platform": "copilot",
+        "containerId": "{{containerId}}",
+        "name": "[ce-test] runlist-proj-renamed copilot {{ts}}"
+      },
+      "needs": [
+        "containerId"
+      ],
+      "destructive": false,
+      "timeoutMs": 190000,
+      "softFail": "unsupported"
+    },
+    {
+      "id": "145",
       "tool": "projects_chats",
       "platform": "copilot",
       "args": {
@@ -2131,7 +2195,7 @@
       "softFail": "unsupported"
     },
     {
-      "id": "142",
+      "id": "146",
       "tool": "projects_move_chat",
       "platform": "copilot",
       "args": {
@@ -2148,7 +2212,7 @@
       "softFail": "unsupported"
     },
     {
-      "id": "143",
+      "id": "147",
       "tool": "projects_move_chat",
       "platform": "copilot",
       "args": {
@@ -2165,7 +2229,7 @@
       "softFail": "unsupported"
     },
     {
-      "id": "144",
+      "id": "148",
       "tool": "projects_delete",
       "platform": "copilot",
       "args": {
@@ -2181,7 +2245,7 @@
       "softFail": "unsupported"
     },
     {
-      "id": "145",
+      "id": "149",
       "tool": "chats_create",
       "platform": "copilot",
       "args": {
@@ -2196,7 +2260,7 @@
       "slot": "chatId2"
     },
     {
-      "id": "146",
+      "id": "150",
       "tool": "jobs_enqueue",
       "platform": "copilot",
       "args": {
@@ -2214,7 +2278,7 @@
       "assertBatch": false
     },
     {
-      "id": "147",
+      "id": "151",
       "tool": "chats_delete",
       "platform": "copilot",
       "args": {
@@ -2229,7 +2293,7 @@
       "timeoutMs": 190000
     },
     {
-      "id": "148",
+      "id": "152",
       "tool": "chats_create",
       "platform": "copilot",
       "args": {
@@ -2244,7 +2308,7 @@
       "slot": "chatId3"
     },
     {
-      "id": "149",
+      "id": "153",
       "tool": "jobs_enqueue",
       "platform": "copilot",
       "args": {
@@ -2264,7 +2328,7 @@
       "assertBatch": true
     },
     {
-      "id": "150",
+      "id": "154",
       "tool": "chat_cache_delete",
       "platform": "copilot",
       "args": {
@@ -2278,7 +2342,7 @@
       "softFail": "missing-slot"
     },
     {
-      "id": "151",
+      "id": "155",
       "tool": "platforms_list",
       "platform": "claude",
       "args": {},
@@ -2287,7 +2351,7 @@
       "timeoutMs": 30000
     },
     {
-      "id": "152",
+      "id": "156",
       "tool": "tabs_ensure",
       "platform": "claude",
       "args": {
@@ -2298,7 +2362,7 @@
       "timeoutMs": 190000
     },
     {
-      "id": "153",
+      "id": "157",
       "tool": "platforms_status",
       "platform": "claude",
       "args": {
@@ -2310,7 +2374,7 @@
       "timeoutMs": 190000
     },
     {
-      "id": "154",
+      "id": "158",
       "tool": "platforms_capabilities",
       "platform": "claude",
       "args": {
@@ -2321,7 +2385,7 @@
       "timeoutMs": 190000
     },
     {
-      "id": "155",
+      "id": "159",
       "tool": "chats_list",
       "platform": "claude",
       "args": {
@@ -2333,7 +2397,7 @@
       "timeoutMs": 190000
     },
     {
-      "id": "156",
+      "id": "160",
       "tool": "chats_create",
       "platform": "claude",
       "args": {
@@ -2348,7 +2412,7 @@
       "slot": "chatId"
     },
     {
-      "id": "157",
+      "id": "161",
       "tool": "chats_send",
       "platform": "claude",
       "args": {
@@ -2364,7 +2428,7 @@
       "timeoutMs": 250000
     },
     {
-      "id": "158",
+      "id": "162",
       "tool": "chats_rename",
       "platform": "claude",
       "args": {
@@ -2380,7 +2444,7 @@
       "timeoutMs": 250000
     },
     {
-      "id": "159",
+      "id": "163",
       "tool": "chat_ask",
       "platform": "claude",
       "args": {
@@ -2398,7 +2462,7 @@
       "timeoutMs": 190000
     },
     {
-      "id": "160",
+      "id": "164",
       "tool": "chats_get",
       "platform": "claude",
       "args": {
@@ -2412,7 +2476,7 @@
       "timeoutMs": 190000
     },
     {
-      "id": "161",
+      "id": "165",
       "tool": "chat_outline",
       "platform": "claude",
       "args": {
@@ -2426,7 +2490,7 @@
       "timeoutMs": 190000
     },
     {
-      "id": "162",
+      "id": "166",
       "tool": "chat_read",
       "platform": "claude",
       "args": {
@@ -2443,7 +2507,7 @@
       "timeoutMs": 190000
     },
     {
-      "id": "163",
+      "id": "167",
       "tool": "chats_export",
       "platform": "claude",
       "args": {
@@ -2460,7 +2524,7 @@
       "timeoutMs": 190000
     },
     {
-      "id": "164",
+      "id": "168",
       "tool": "chat_cache_sync",
       "platform": "claude",
       "args": {
@@ -2475,7 +2539,7 @@
       "slot": "cacheId"
     },
     {
-      "id": "165",
+      "id": "169",
       "tool": "chat_cache_read",
       "platform": "claude",
       "args": {
@@ -2490,7 +2554,7 @@
       "timeoutMs": 30000
     },
     {
-      "id": "166",
+      "id": "170",
       "tool": "chat_cache_append",
       "platform": "claude",
       "args": {
@@ -2509,7 +2573,7 @@
       "timeoutMs": 30000
     },
     {
-      "id": "167",
+      "id": "171",
       "tool": "chat_cache_update_block",
       "platform": "claude",
       "args": {
@@ -2525,7 +2589,7 @@
       "timeoutMs": 30000
     },
     {
-      "id": "168",
+      "id": "172",
       "tool": "chats_search",
       "platform": "claude",
       "args": {
@@ -2540,7 +2604,7 @@
       "timeoutMs": 30000
     },
     {
-      "id": "169",
+      "id": "173",
       "tool": "tabs_search",
       "platform": "claude",
       "args": {
@@ -2553,7 +2617,7 @@
       "timeoutMs": 30000
     },
     {
-      "id": "170",
+      "id": "174",
       "tool": "jobs_enqueue",
       "platform": "claude",
       "args": {
@@ -2572,7 +2636,7 @@
       "assertBatch": true
     },
     {
-      "id": "171",
+      "id": "175",
       "tool": "jobs_status",
       "platform": "claude",
       "args": {
@@ -2585,7 +2649,7 @@
       "timeoutMs": 30000
     },
     {
-      "id": "172",
+      "id": "176",
       "tool": "jobs_list",
       "platform": "claude",
       "args": {
@@ -2596,7 +2660,7 @@
       "timeoutMs": 30000
     },
     {
-      "id": "173",
+      "id": "177",
       "tool": "jobs_enqueue",
       "platform": "claude",
       "args": {
@@ -2616,7 +2680,7 @@
       "assertBatch": false
     },
     {
-      "id": "174",
+      "id": "178",
       "tool": "jobs_enqueue",
       "platform": "claude",
       "args": {
@@ -2638,7 +2702,7 @@
       "assertBatch": true
     },
     {
-      "id": "175",
+      "id": "179",
       "tool": "projects_list",
       "platform": "claude",
       "args": {
@@ -2651,7 +2715,7 @@
       "softFail": "unsupported"
     },
     {
-      "id": "176",
+      "id": "180",
       "tool": "projects_create",
       "platform": "claude",
       "args": {
@@ -2665,7 +2729,23 @@
       "slot": "containerId"
     },
     {
-      "id": "177",
+      "id": "181",
+      "tool": "projects_update",
+      "platform": "claude",
+      "args": {
+        "platform": "claude",
+        "containerId": "{{containerId}}",
+        "name": "[ce-test] runlist-proj-renamed claude {{ts}}"
+      },
+      "needs": [
+        "containerId"
+      ],
+      "destructive": false,
+      "timeoutMs": 190000,
+      "softFail": "unsupported"
+    },
+    {
+      "id": "182",
       "tool": "projects_chats",
       "platform": "claude",
       "args": {
@@ -2681,7 +2761,7 @@
       "softFail": "unsupported"
     },
     {
-      "id": "178",
+      "id": "183",
       "tool": "projects_move_chat",
       "platform": "claude",
       "args": {
@@ -2698,7 +2778,7 @@
       "softFail": "unsupported"
     },
     {
-      "id": "179",
+      "id": "184",
       "tool": "projects_move_chat",
       "platform": "claude",
       "args": {
@@ -2715,7 +2795,7 @@
       "softFail": "unsupported"
     },
     {
-      "id": "180",
+      "id": "185",
       "tool": "projects_delete",
       "platform": "claude",
       "args": {
@@ -2731,7 +2811,7 @@
       "softFail": "unsupported"
     },
     {
-      "id": "181",
+      "id": "186",
       "tool": "chats_create",
       "platform": "claude",
       "args": {
@@ -2746,7 +2826,7 @@
       "slot": "chatId2"
     },
     {
-      "id": "182",
+      "id": "187",
       "tool": "jobs_enqueue",
       "platform": "claude",
       "args": {
@@ -2764,7 +2844,7 @@
       "assertBatch": false
     },
     {
-      "id": "183",
+      "id": "188",
       "tool": "chats_delete",
       "platform": "claude",
       "args": {
@@ -2779,7 +2859,7 @@
       "timeoutMs": 190000
     },
     {
-      "id": "184",
+      "id": "189",
       "tool": "chats_create",
       "platform": "claude",
       "args": {
@@ -2794,7 +2874,7 @@
       "slot": "chatId3"
     },
     {
-      "id": "185",
+      "id": "190",
       "tool": "jobs_enqueue",
       "platform": "claude",
       "args": {
@@ -2814,7 +2894,7 @@
       "assertBatch": true
     },
     {
-      "id": "186",
+      "id": "191",
       "tool": "chat_cache_delete",
       "platform": "claude",
       "args": {
@@ -2828,7 +2908,7 @@
       "softFail": "missing-slot"
     },
     {
-      "id": "187",
+      "id": "192",
       "tool": "platforms_list",
       "platform": "qwen",
       "args": {},
@@ -2837,7 +2917,7 @@
       "timeoutMs": 30000
     },
     {
-      "id": "188",
+      "id": "193",
       "tool": "tabs_ensure",
       "platform": "qwen",
       "args": {
@@ -2848,7 +2928,7 @@
       "timeoutMs": 190000
     },
     {
-      "id": "189",
+      "id": "194",
       "tool": "platforms_status",
       "platform": "qwen",
       "args": {
@@ -2860,7 +2940,7 @@
       "timeoutMs": 190000
     },
     {
-      "id": "190",
+      "id": "195",
       "tool": "platforms_capabilities",
       "platform": "qwen",
       "args": {
@@ -2871,7 +2951,7 @@
       "timeoutMs": 190000
     },
     {
-      "id": "191",
+      "id": "196",
       "tool": "chats_list",
       "platform": "qwen",
       "args": {
@@ -2883,7 +2963,7 @@
       "timeoutMs": 190000
     },
     {
-      "id": "192",
+      "id": "197",
       "tool": "chats_create",
       "platform": "qwen",
       "args": {
@@ -2898,7 +2978,7 @@
       "slot": "chatId"
     },
     {
-      "id": "193",
+      "id": "198",
       "tool": "chats_send",
       "platform": "qwen",
       "args": {
@@ -2914,7 +2994,7 @@
       "timeoutMs": 250000
     },
     {
-      "id": "194",
+      "id": "199",
       "tool": "chats_rename",
       "platform": "qwen",
       "args": {
@@ -2930,7 +3010,7 @@
       "timeoutMs": 250000
     },
     {
-      "id": "195",
+      "id": "200",
       "tool": "chat_ask",
       "platform": "qwen",
       "args": {
@@ -2948,7 +3028,7 @@
       "timeoutMs": 190000
     },
     {
-      "id": "196",
+      "id": "201",
       "tool": "chats_get",
       "platform": "qwen",
       "args": {
@@ -2962,7 +3042,7 @@
       "timeoutMs": 190000
     },
     {
-      "id": "197",
+      "id": "202",
       "tool": "chat_outline",
       "platform": "qwen",
       "args": {
@@ -2976,7 +3056,7 @@
       "timeoutMs": 190000
     },
     {
-      "id": "198",
+      "id": "203",
       "tool": "chat_read",
       "platform": "qwen",
       "args": {
@@ -2993,7 +3073,7 @@
       "timeoutMs": 190000
     },
     {
-      "id": "199",
+      "id": "204",
       "tool": "chats_export",
       "platform": "qwen",
       "args": {
@@ -3010,7 +3090,7 @@
       "timeoutMs": 190000
     },
     {
-      "id": "200",
+      "id": "205",
       "tool": "chat_cache_sync",
       "platform": "qwen",
       "args": {
@@ -3025,7 +3105,7 @@
       "slot": "cacheId"
     },
     {
-      "id": "201",
+      "id": "206",
       "tool": "chat_cache_read",
       "platform": "qwen",
       "args": {
@@ -3040,7 +3120,7 @@
       "timeoutMs": 30000
     },
     {
-      "id": "202",
+      "id": "207",
       "tool": "chat_cache_append",
       "platform": "qwen",
       "args": {
@@ -3059,7 +3139,7 @@
       "timeoutMs": 30000
     },
     {
-      "id": "203",
+      "id": "208",
       "tool": "chat_cache_update_block",
       "platform": "qwen",
       "args": {
@@ -3075,7 +3155,7 @@
       "timeoutMs": 30000
     },
     {
-      "id": "204",
+      "id": "209",
       "tool": "chats_search",
       "platform": "qwen",
       "args": {
@@ -3090,7 +3170,7 @@
       "timeoutMs": 30000
     },
     {
-      "id": "205",
+      "id": "210",
       "tool": "tabs_search",
       "platform": "qwen",
       "args": {
@@ -3103,7 +3183,7 @@
       "timeoutMs": 30000
     },
     {
-      "id": "206",
+      "id": "211",
       "tool": "jobs_enqueue",
       "platform": "qwen",
       "args": {
@@ -3122,7 +3202,7 @@
       "assertBatch": true
     },
     {
-      "id": "207",
+      "id": "212",
       "tool": "jobs_status",
       "platform": "qwen",
       "args": {
@@ -3135,7 +3215,7 @@
       "timeoutMs": 30000
     },
     {
-      "id": "208",
+      "id": "213",
       "tool": "jobs_list",
       "platform": "qwen",
       "args": {
@@ -3146,7 +3226,7 @@
       "timeoutMs": 30000
     },
     {
-      "id": "209",
+      "id": "214",
       "tool": "jobs_enqueue",
       "platform": "qwen",
       "args": {
@@ -3166,7 +3246,7 @@
       "assertBatch": false
     },
     {
-      "id": "210",
+      "id": "215",
       "tool": "jobs_enqueue",
       "platform": "qwen",
       "args": {
@@ -3188,7 +3268,7 @@
       "assertBatch": true
     },
     {
-      "id": "211",
+      "id": "216",
       "tool": "projects_list",
       "platform": "qwen",
       "args": {
@@ -3201,7 +3281,7 @@
       "softFail": "unsupported"
     },
     {
-      "id": "212",
+      "id": "217",
       "tool": "projects_create",
       "platform": "qwen",
       "args": {
@@ -3215,7 +3295,23 @@
       "slot": "containerId"
     },
     {
-      "id": "213",
+      "id": "218",
+      "tool": "projects_update",
+      "platform": "qwen",
+      "args": {
+        "platform": "qwen",
+        "containerId": "{{containerId}}",
+        "name": "[ce-test] runlist-proj-renamed qwen {{ts}}"
+      },
+      "needs": [
+        "containerId"
+      ],
+      "destructive": false,
+      "timeoutMs": 190000,
+      "softFail": "unsupported"
+    },
+    {
+      "id": "219",
       "tool": "projects_chats",
       "platform": "qwen",
       "args": {
@@ -3231,7 +3327,7 @@
       "softFail": "unsupported"
     },
     {
-      "id": "214",
+      "id": "220",
       "tool": "projects_move_chat",
       "platform": "qwen",
       "args": {
@@ -3248,7 +3344,7 @@
       "softFail": "unsupported"
     },
     {
-      "id": "215",
+      "id": "221",
       "tool": "projects_move_chat",
       "platform": "qwen",
       "args": {
@@ -3265,7 +3361,7 @@
       "softFail": "unsupported"
     },
     {
-      "id": "216",
+      "id": "222",
       "tool": "projects_delete",
       "platform": "qwen",
       "args": {
@@ -3281,7 +3377,7 @@
       "softFail": "unsupported"
     },
     {
-      "id": "217",
+      "id": "223",
       "tool": "chats_create",
       "platform": "qwen",
       "args": {
@@ -3296,7 +3392,7 @@
       "slot": "chatId2"
     },
     {
-      "id": "218",
+      "id": "224",
       "tool": "jobs_enqueue",
       "platform": "qwen",
       "args": {
@@ -3314,7 +3410,7 @@
       "assertBatch": false
     },
     {
-      "id": "219",
+      "id": "225",
       "tool": "chats_delete",
       "platform": "qwen",
       "args": {
@@ -3329,7 +3425,7 @@
       "timeoutMs": 190000
     },
     {
-      "id": "220",
+      "id": "226",
       "tool": "chats_create",
       "platform": "qwen",
       "args": {
@@ -3344,7 +3440,7 @@
       "slot": "chatId3"
     },
     {
-      "id": "221",
+      "id": "227",
       "tool": "jobs_enqueue",
       "platform": "qwen",
       "args": {
@@ -3364,7 +3460,7 @@
       "assertBatch": true
     },
     {
-      "id": "222",
+      "id": "228",
       "tool": "chat_cache_delete",
       "platform": "qwen",
       "args": {
@@ -3378,7 +3474,7 @@
       "softFail": "missing-slot"
     },
     {
-      "id": "223",
+      "id": "229",
       "tool": "platforms_list",
       "platform": "deepseek",
       "args": {},
@@ -3387,7 +3483,7 @@
       "timeoutMs": 30000
     },
     {
-      "id": "224",
+      "id": "230",
       "tool": "tabs_ensure",
       "platform": "deepseek",
       "args": {
@@ -3398,7 +3494,7 @@
       "timeoutMs": 190000
     },
     {
-      "id": "225",
+      "id": "231",
       "tool": "platforms_status",
       "platform": "deepseek",
       "args": {
@@ -3410,7 +3506,7 @@
       "timeoutMs": 190000
     },
     {
-      "id": "226",
+      "id": "232",
       "tool": "platforms_capabilities",
       "platform": "deepseek",
       "args": {
@@ -3421,7 +3517,7 @@
       "timeoutMs": 190000
     },
     {
-      "id": "227",
+      "id": "233",
       "tool": "chats_list",
       "platform": "deepseek",
       "args": {
@@ -3433,7 +3529,7 @@
       "timeoutMs": 190000
     },
     {
-      "id": "228",
+      "id": "234",
       "tool": "chats_create",
       "platform": "deepseek",
       "args": {
@@ -3448,7 +3544,7 @@
       "slot": "chatId"
     },
     {
-      "id": "229",
+      "id": "235",
       "tool": "chats_send",
       "platform": "deepseek",
       "args": {
@@ -3464,7 +3560,7 @@
       "timeoutMs": 250000
     },
     {
-      "id": "230",
+      "id": "236",
       "tool": "chats_rename",
       "platform": "deepseek",
       "args": {
@@ -3480,7 +3576,7 @@
       "timeoutMs": 250000
     },
     {
-      "id": "231",
+      "id": "237",
       "tool": "chat_ask",
       "platform": "deepseek",
       "args": {
@@ -3498,7 +3594,7 @@
       "timeoutMs": 190000
     },
     {
-      "id": "232",
+      "id": "238",
       "tool": "chats_get",
       "platform": "deepseek",
       "args": {
@@ -3512,7 +3608,7 @@
       "timeoutMs": 190000
     },
     {
-      "id": "233",
+      "id": "239",
       "tool": "chat_outline",
       "platform": "deepseek",
       "args": {
@@ -3526,7 +3622,7 @@
       "timeoutMs": 190000
     },
     {
-      "id": "234",
+      "id": "240",
       "tool": "chat_read",
       "platform": "deepseek",
       "args": {
@@ -3543,7 +3639,7 @@
       "timeoutMs": 190000
     },
     {
-      "id": "235",
+      "id": "241",
       "tool": "chats_export",
       "platform": "deepseek",
       "args": {
@@ -3560,7 +3656,7 @@
       "timeoutMs": 190000
     },
     {
-      "id": "236",
+      "id": "242",
       "tool": "chat_cache_sync",
       "platform": "deepseek",
       "args": {
@@ -3575,7 +3671,7 @@
       "slot": "cacheId"
     },
     {
-      "id": "237",
+      "id": "243",
       "tool": "chat_cache_read",
       "platform": "deepseek",
       "args": {
@@ -3590,7 +3686,7 @@
       "timeoutMs": 30000
     },
     {
-      "id": "238",
+      "id": "244",
       "tool": "chat_cache_append",
       "platform": "deepseek",
       "args": {
@@ -3609,7 +3705,7 @@
       "timeoutMs": 30000
     },
     {
-      "id": "239",
+      "id": "245",
       "tool": "chat_cache_update_block",
       "platform": "deepseek",
       "args": {
@@ -3625,7 +3721,7 @@
       "timeoutMs": 30000
     },
     {
-      "id": "240",
+      "id": "246",
       "tool": "chats_search",
       "platform": "deepseek",
       "args": {
@@ -3640,7 +3736,7 @@
       "timeoutMs": 30000
     },
     {
-      "id": "241",
+      "id": "247",
       "tool": "tabs_search",
       "platform": "deepseek",
       "args": {
@@ -3653,7 +3749,7 @@
       "timeoutMs": 30000
     },
     {
-      "id": "242",
+      "id": "248",
       "tool": "jobs_enqueue",
       "platform": "deepseek",
       "args": {
@@ -3672,7 +3768,7 @@
       "assertBatch": true
     },
     {
-      "id": "243",
+      "id": "249",
       "tool": "jobs_status",
       "platform": "deepseek",
       "args": {
@@ -3685,7 +3781,7 @@
       "timeoutMs": 30000
     },
     {
-      "id": "244",
+      "id": "250",
       "tool": "jobs_list",
       "platform": "deepseek",
       "args": {
@@ -3696,7 +3792,7 @@
       "timeoutMs": 30000
     },
     {
-      "id": "245",
+      "id": "251",
       "tool": "jobs_enqueue",
       "platform": "deepseek",
       "args": {
@@ -3716,7 +3812,7 @@
       "assertBatch": false
     },
     {
-      "id": "246",
+      "id": "252",
       "tool": "jobs_enqueue",
       "platform": "deepseek",
       "args": {
@@ -3738,7 +3834,7 @@
       "assertBatch": true
     },
     {
-      "id": "247",
+      "id": "253",
       "tool": "projects_list",
       "platform": "deepseek",
       "args": {
@@ -3751,7 +3847,7 @@
       "softFail": "unsupported"
     },
     {
-      "id": "248",
+      "id": "254",
       "tool": "projects_create",
       "platform": "deepseek",
       "args": {
@@ -3765,7 +3861,23 @@
       "slot": "containerId"
     },
     {
-      "id": "249",
+      "id": "255",
+      "tool": "projects_update",
+      "platform": "deepseek",
+      "args": {
+        "platform": "deepseek",
+        "containerId": "{{containerId}}",
+        "name": "[ce-test] runlist-proj-renamed deepseek {{ts}}"
+      },
+      "needs": [
+        "containerId"
+      ],
+      "destructive": false,
+      "timeoutMs": 190000,
+      "softFail": "unsupported"
+    },
+    {
+      "id": "256",
       "tool": "projects_chats",
       "platform": "deepseek",
       "args": {
@@ -3781,7 +3893,7 @@
       "softFail": "unsupported"
     },
     {
-      "id": "250",
+      "id": "257",
       "tool": "projects_move_chat",
       "platform": "deepseek",
       "args": {
@@ -3798,7 +3910,7 @@
       "softFail": "unsupported"
     },
     {
-      "id": "251",
+      "id": "258",
       "tool": "projects_move_chat",
       "platform": "deepseek",
       "args": {
@@ -3815,7 +3927,7 @@
       "softFail": "unsupported"
     },
     {
-      "id": "252",
+      "id": "259",
       "tool": "projects_delete",
       "platform": "deepseek",
       "args": {
@@ -3831,7 +3943,7 @@
       "softFail": "unsupported"
     },
     {
-      "id": "253",
+      "id": "260",
       "tool": "chats_create",
       "platform": "deepseek",
       "args": {
@@ -3846,7 +3958,7 @@
       "slot": "chatId2"
     },
     {
-      "id": "254",
+      "id": "261",
       "tool": "jobs_enqueue",
       "platform": "deepseek",
       "args": {
@@ -3864,7 +3976,7 @@
       "assertBatch": false
     },
     {
-      "id": "255",
+      "id": "262",
       "tool": "chats_delete",
       "platform": "deepseek",
       "args": {
@@ -3879,7 +3991,7 @@
       "timeoutMs": 190000
     },
     {
-      "id": "256",
+      "id": "263",
       "tool": "chats_create",
       "platform": "deepseek",
       "args": {
@@ -3894,7 +4006,7 @@
       "slot": "chatId3"
     },
     {
-      "id": "257",
+      "id": "264",
       "tool": "jobs_enqueue",
       "platform": "deepseek",
       "args": {
@@ -3914,7 +4026,7 @@
       "assertBatch": true
     },
     {
-      "id": "258",
+      "id": "265",
       "tool": "chat_cache_delete",
       "platform": "deepseek",
       "args": {
@@ -3928,7 +4040,7 @@
       "softFail": "missing-slot"
     },
     {
-      "id": "259",
+      "id": "266",
       "tool": "platforms_list",
       "platform": "perplexity",
       "args": {},
@@ -3937,7 +4049,7 @@
       "timeoutMs": 30000
     },
     {
-      "id": "260",
+      "id": "267",
       "tool": "tabs_ensure",
       "platform": "perplexity",
       "args": {
@@ -3948,7 +4060,7 @@
       "timeoutMs": 190000
     },
     {
-      "id": "261",
+      "id": "268",
       "tool": "platforms_status",
       "platform": "perplexity",
       "args": {
@@ -3960,7 +4072,7 @@
       "timeoutMs": 190000
     },
     {
-      "id": "262",
+      "id": "269",
       "tool": "platforms_capabilities",
       "platform": "perplexity",
       "args": {
@@ -3971,7 +4083,7 @@
       "timeoutMs": 190000
     },
     {
-      "id": "263",
+      "id": "270",
       "tool": "chats_list",
       "platform": "perplexity",
       "args": {
@@ -3983,7 +4095,7 @@
       "timeoutMs": 190000
     },
     {
-      "id": "264",
+      "id": "271",
       "tool": "chats_create",
       "platform": "perplexity",
       "args": {
@@ -3998,7 +4110,7 @@
       "slot": "chatId"
     },
     {
-      "id": "265",
+      "id": "272",
       "tool": "chats_send",
       "platform": "perplexity",
       "args": {
@@ -4014,7 +4126,7 @@
       "timeoutMs": 250000
     },
     {
-      "id": "266",
+      "id": "273",
       "tool": "chats_rename",
       "platform": "perplexity",
       "args": {
@@ -4030,7 +4142,7 @@
       "timeoutMs": 250000
     },
     {
-      "id": "267",
+      "id": "274",
       "tool": "chat_ask",
       "platform": "perplexity",
       "args": {
@@ -4048,7 +4160,7 @@
       "timeoutMs": 190000
     },
     {
-      "id": "268",
+      "id": "275",
       "tool": "chats_get",
       "platform": "perplexity",
       "args": {
@@ -4062,7 +4174,7 @@
       "timeoutMs": 190000
     },
     {
-      "id": "269",
+      "id": "276",
       "tool": "chat_outline",
       "platform": "perplexity",
       "args": {
@@ -4076,7 +4188,7 @@
       "timeoutMs": 190000
     },
     {
-      "id": "270",
+      "id": "277",
       "tool": "chat_read",
       "platform": "perplexity",
       "args": {
@@ -4093,7 +4205,7 @@
       "timeoutMs": 190000
     },
     {
-      "id": "271",
+      "id": "278",
       "tool": "chats_export",
       "platform": "perplexity",
       "args": {
@@ -4110,7 +4222,7 @@
       "timeoutMs": 190000
     },
     {
-      "id": "272",
+      "id": "279",
       "tool": "chat_cache_sync",
       "platform": "perplexity",
       "args": {
@@ -4125,7 +4237,7 @@
       "slot": "cacheId"
     },
     {
-      "id": "273",
+      "id": "280",
       "tool": "chat_cache_read",
       "platform": "perplexity",
       "args": {
@@ -4140,7 +4252,7 @@
       "timeoutMs": 30000
     },
     {
-      "id": "274",
+      "id": "281",
       "tool": "chat_cache_append",
       "platform": "perplexity",
       "args": {
@@ -4159,7 +4271,7 @@
       "timeoutMs": 30000
     },
     {
-      "id": "275",
+      "id": "282",
       "tool": "chat_cache_update_block",
       "platform": "perplexity",
       "args": {
@@ -4175,7 +4287,7 @@
       "timeoutMs": 30000
     },
     {
-      "id": "276",
+      "id": "283",
       "tool": "chats_search",
       "platform": "perplexity",
       "args": {
@@ -4190,7 +4302,7 @@
       "timeoutMs": 30000
     },
     {
-      "id": "277",
+      "id": "284",
       "tool": "tabs_search",
       "platform": "perplexity",
       "args": {
@@ -4203,7 +4315,7 @@
       "timeoutMs": 30000
     },
     {
-      "id": "278",
+      "id": "285",
       "tool": "jobs_enqueue",
       "platform": "perplexity",
       "args": {
@@ -4222,7 +4334,7 @@
       "assertBatch": true
     },
     {
-      "id": "279",
+      "id": "286",
       "tool": "jobs_status",
       "platform": "perplexity",
       "args": {
@@ -4235,7 +4347,7 @@
       "timeoutMs": 30000
     },
     {
-      "id": "280",
+      "id": "287",
       "tool": "jobs_list",
       "platform": "perplexity",
       "args": {
@@ -4246,7 +4358,7 @@
       "timeoutMs": 30000
     },
     {
-      "id": "281",
+      "id": "288",
       "tool": "jobs_enqueue",
       "platform": "perplexity",
       "args": {
@@ -4266,7 +4378,7 @@
       "assertBatch": false
     },
     {
-      "id": "282",
+      "id": "289",
       "tool": "jobs_enqueue",
       "platform": "perplexity",
       "args": {
@@ -4288,7 +4400,7 @@
       "assertBatch": true
     },
     {
-      "id": "283",
+      "id": "290",
       "tool": "projects_list",
       "platform": "perplexity",
       "args": {
@@ -4301,7 +4413,7 @@
       "softFail": "unsupported"
     },
     {
-      "id": "284",
+      "id": "291",
       "tool": "projects_create",
       "platform": "perplexity",
       "args": {
@@ -4315,7 +4427,23 @@
       "slot": "containerId"
     },
     {
-      "id": "285",
+      "id": "292",
+      "tool": "projects_update",
+      "platform": "perplexity",
+      "args": {
+        "platform": "perplexity",
+        "containerId": "{{containerId}}",
+        "name": "[ce-test] runlist-proj-renamed perplexity {{ts}}"
+      },
+      "needs": [
+        "containerId"
+      ],
+      "destructive": false,
+      "timeoutMs": 190000,
+      "softFail": "unsupported"
+    },
+    {
+      "id": "293",
       "tool": "projects_chats",
       "platform": "perplexity",
       "args": {
@@ -4331,7 +4459,7 @@
       "softFail": "unsupported"
     },
     {
-      "id": "286",
+      "id": "294",
       "tool": "projects_move_chat",
       "platform": "perplexity",
       "args": {
@@ -4348,7 +4476,7 @@
       "softFail": "unsupported"
     },
     {
-      "id": "287",
+      "id": "295",
       "tool": "projects_move_chat",
       "platform": "perplexity",
       "args": {
@@ -4365,7 +4493,7 @@
       "softFail": "unsupported"
     },
     {
-      "id": "288",
+      "id": "296",
       "tool": "projects_delete",
       "platform": "perplexity",
       "args": {
@@ -4381,7 +4509,7 @@
       "softFail": "unsupported"
     },
     {
-      "id": "289",
+      "id": "297",
       "tool": "chats_create",
       "platform": "perplexity",
       "args": {
@@ -4396,7 +4524,7 @@
       "slot": "chatId2"
     },
     {
-      "id": "290",
+      "id": "298",
       "tool": "jobs_enqueue",
       "platform": "perplexity",
       "args": {
@@ -4414,7 +4542,7 @@
       "assertBatch": false
     },
     {
-      "id": "291",
+      "id": "299",
       "tool": "chats_delete",
       "platform": "perplexity",
       "args": {
@@ -4429,7 +4557,7 @@
       "timeoutMs": 190000
     },
     {
-      "id": "292",
+      "id": "300",
       "tool": "chats_create",
       "platform": "perplexity",
       "args": {
@@ -4444,7 +4572,7 @@
       "slot": "chatId3"
     },
     {
-      "id": "293",
+      "id": "301",
       "tool": "jobs_enqueue",
       "platform": "perplexity",
       "args": {
@@ -4464,7 +4592,7 @@
       "assertBatch": true
     },
     {
-      "id": "294",
+      "id": "302",
       "tool": "chat_cache_delete",
       "platform": "perplexity",
       "args": {
@@ -4478,7 +4606,7 @@
       "softFail": "missing-slot"
     },
     {
-      "id": "295",
+      "id": "303",
       "tool": "platforms_list",
       "platform": "kimi",
       "args": {},
@@ -4487,7 +4615,7 @@
       "timeoutMs": 30000
     },
     {
-      "id": "296",
+      "id": "304",
       "tool": "tabs_ensure",
       "platform": "kimi",
       "args": {
@@ -4498,7 +4626,7 @@
       "timeoutMs": 190000
     },
     {
-      "id": "297",
+      "id": "305",
       "tool": "platforms_status",
       "platform": "kimi",
       "args": {
@@ -4510,7 +4638,7 @@
       "timeoutMs": 190000
     },
     {
-      "id": "298",
+      "id": "306",
       "tool": "platforms_capabilities",
       "platform": "kimi",
       "args": {
@@ -4521,7 +4649,7 @@
       "timeoutMs": 190000
     },
     {
-      "id": "299",
+      "id": "307",
       "tool": "chats_list",
       "platform": "kimi",
       "args": {
@@ -4533,7 +4661,7 @@
       "timeoutMs": 190000
     },
     {
-      "id": "300",
+      "id": "308",
       "tool": "chats_create",
       "platform": "kimi",
       "args": {
@@ -4548,7 +4676,7 @@
       "slot": "chatId"
     },
     {
-      "id": "301",
+      "id": "309",
       "tool": "chats_send",
       "platform": "kimi",
       "args": {
@@ -4564,7 +4692,7 @@
       "timeoutMs": 250000
     },
     {
-      "id": "302",
+      "id": "310",
       "tool": "chats_rename",
       "platform": "kimi",
       "args": {
@@ -4580,7 +4708,7 @@
       "timeoutMs": 250000
     },
     {
-      "id": "303",
+      "id": "311",
       "tool": "chat_ask",
       "platform": "kimi",
       "args": {
@@ -4598,7 +4726,7 @@
       "timeoutMs": 190000
     },
     {
-      "id": "304",
+      "id": "312",
       "tool": "chats_get",
       "platform": "kimi",
       "args": {
@@ -4612,7 +4740,7 @@
       "timeoutMs": 190000
     },
     {
-      "id": "305",
+      "id": "313",
       "tool": "chat_outline",
       "platform": "kimi",
       "args": {
@@ -4626,7 +4754,7 @@
       "timeoutMs": 190000
     },
     {
-      "id": "306",
+      "id": "314",
       "tool": "chat_read",
       "platform": "kimi",
       "args": {
@@ -4643,7 +4771,7 @@
       "timeoutMs": 190000
     },
     {
-      "id": "307",
+      "id": "315",
       "tool": "chats_export",
       "platform": "kimi",
       "args": {
@@ -4660,7 +4788,7 @@
       "timeoutMs": 190000
     },
     {
-      "id": "308",
+      "id": "316",
       "tool": "chat_cache_sync",
       "platform": "kimi",
       "args": {
@@ -4675,7 +4803,7 @@
       "slot": "cacheId"
     },
     {
-      "id": "309",
+      "id": "317",
       "tool": "chat_cache_read",
       "platform": "kimi",
       "args": {
@@ -4690,7 +4818,7 @@
       "timeoutMs": 30000
     },
     {
-      "id": "310",
+      "id": "318",
       "tool": "chat_cache_append",
       "platform": "kimi",
       "args": {
@@ -4709,7 +4837,7 @@
       "timeoutMs": 30000
     },
     {
-      "id": "311",
+      "id": "319",
       "tool": "chat_cache_update_block",
       "platform": "kimi",
       "args": {
@@ -4725,7 +4853,7 @@
       "timeoutMs": 30000
     },
     {
-      "id": "312",
+      "id": "320",
       "tool": "chats_search",
       "platform": "kimi",
       "args": {
@@ -4740,7 +4868,7 @@
       "timeoutMs": 30000
     },
     {
-      "id": "313",
+      "id": "321",
       "tool": "tabs_search",
       "platform": "kimi",
       "args": {
@@ -4753,7 +4881,7 @@
       "timeoutMs": 30000
     },
     {
-      "id": "314",
+      "id": "322",
       "tool": "jobs_enqueue",
       "platform": "kimi",
       "args": {
@@ -4772,7 +4900,7 @@
       "assertBatch": true
     },
     {
-      "id": "315",
+      "id": "323",
       "tool": "jobs_status",
       "platform": "kimi",
       "args": {
@@ -4785,7 +4913,7 @@
       "timeoutMs": 30000
     },
     {
-      "id": "316",
+      "id": "324",
       "tool": "jobs_list",
       "platform": "kimi",
       "args": {
@@ -4796,7 +4924,7 @@
       "timeoutMs": 30000
     },
     {
-      "id": "317",
+      "id": "325",
       "tool": "jobs_enqueue",
       "platform": "kimi",
       "args": {
@@ -4816,7 +4944,7 @@
       "assertBatch": false
     },
     {
-      "id": "318",
+      "id": "326",
       "tool": "jobs_enqueue",
       "platform": "kimi",
       "args": {
@@ -4838,7 +4966,7 @@
       "assertBatch": true
     },
     {
-      "id": "319",
+      "id": "327",
       "tool": "projects_list",
       "platform": "kimi",
       "args": {
@@ -4851,7 +4979,7 @@
       "softFail": "unsupported"
     },
     {
-      "id": "320",
+      "id": "328",
       "tool": "projects_create",
       "platform": "kimi",
       "args": {
@@ -4865,7 +4993,23 @@
       "slot": "containerId"
     },
     {
-      "id": "321",
+      "id": "329",
+      "tool": "projects_update",
+      "platform": "kimi",
+      "args": {
+        "platform": "kimi",
+        "containerId": "{{containerId}}",
+        "name": "[ce-test] runlist-proj-renamed kimi {{ts}}"
+      },
+      "needs": [
+        "containerId"
+      ],
+      "destructive": false,
+      "timeoutMs": 190000,
+      "softFail": "unsupported"
+    },
+    {
+      "id": "330",
       "tool": "projects_chats",
       "platform": "kimi",
       "args": {
@@ -4881,7 +5025,7 @@
       "softFail": "unsupported"
     },
     {
-      "id": "322",
+      "id": "331",
       "tool": "projects_move_chat",
       "platform": "kimi",
       "args": {
@@ -4898,7 +5042,7 @@
       "softFail": "unsupported"
     },
     {
-      "id": "323",
+      "id": "332",
       "tool": "projects_move_chat",
       "platform": "kimi",
       "args": {
@@ -4915,7 +5059,7 @@
       "softFail": "unsupported"
     },
     {
-      "id": "324",
+      "id": "333",
       "tool": "projects_delete",
       "platform": "kimi",
       "args": {
@@ -4931,7 +5075,7 @@
       "softFail": "unsupported"
     },
     {
-      "id": "325",
+      "id": "334",
       "tool": "chats_create",
       "platform": "kimi",
       "args": {
@@ -4946,7 +5090,7 @@
       "slot": "chatId2"
     },
     {
-      "id": "326",
+      "id": "335",
       "tool": "jobs_enqueue",
       "platform": "kimi",
       "args": {
@@ -4964,7 +5108,7 @@
       "assertBatch": false
     },
     {
-      "id": "327",
+      "id": "336",
       "tool": "chats_delete",
       "platform": "kimi",
       "args": {
@@ -4979,7 +5123,7 @@
       "timeoutMs": 190000
     },
     {
-      "id": "328",
+      "id": "337",
       "tool": "chats_create",
       "platform": "kimi",
       "args": {
@@ -4994,7 +5138,7 @@
       "slot": "chatId3"
     },
     {
-      "id": "329",
+      "id": "338",
       "tool": "jobs_enqueue",
       "platform": "kimi",
       "args": {
@@ -5014,7 +5158,7 @@
       "assertBatch": true
     },
     {
-      "id": "330",
+      "id": "339",
       "tool": "chat_cache_delete",
       "platform": "kimi",
       "args": {
@@ -5028,7 +5172,7 @@
       "softFail": "missing-slot"
     },
     {
-      "id": "331",
+      "id": "340",
       "tool": "platforms_list",
       "platform": "zai",
       "args": {},
@@ -5037,7 +5181,7 @@
       "timeoutMs": 30000
     },
     {
-      "id": "332",
+      "id": "341",
       "tool": "tabs_ensure",
       "platform": "zai",
       "args": {
@@ -5048,7 +5192,7 @@
       "timeoutMs": 190000
     },
     {
-      "id": "333",
+      "id": "342",
       "tool": "platforms_status",
       "platform": "zai",
       "args": {
@@ -5060,7 +5204,7 @@
       "timeoutMs": 190000
     },
     {
-      "id": "334",
+      "id": "343",
       "tool": "platforms_capabilities",
       "platform": "zai",
       "args": {
@@ -5071,7 +5215,7 @@
       "timeoutMs": 190000
     },
     {
-      "id": "335",
+      "id": "344",
       "tool": "chats_list",
       "platform": "zai",
       "args": {
@@ -5083,7 +5227,7 @@
       "timeoutMs": 190000
     },
     {
-      "id": "336",
+      "id": "345",
       "tool": "chats_create",
       "platform": "zai",
       "args": {
@@ -5098,7 +5242,7 @@
       "slot": "chatId"
     },
     {
-      "id": "337",
+      "id": "346",
       "tool": "chats_send",
       "platform": "zai",
       "args": {
@@ -5114,7 +5258,7 @@
       "timeoutMs": 250000
     },
     {
-      "id": "338",
+      "id": "347",
       "tool": "chats_rename",
       "platform": "zai",
       "args": {
@@ -5130,7 +5274,7 @@
       "timeoutMs": 250000
     },
     {
-      "id": "339",
+      "id": "348",
       "tool": "chat_ask",
       "platform": "zai",
       "args": {
@@ -5148,7 +5292,7 @@
       "timeoutMs": 190000
     },
     {
-      "id": "340",
+      "id": "349",
       "tool": "chats_get",
       "platform": "zai",
       "args": {
@@ -5162,7 +5306,7 @@
       "timeoutMs": 190000
     },
     {
-      "id": "341",
+      "id": "350",
       "tool": "chat_outline",
       "platform": "zai",
       "args": {
@@ -5176,7 +5320,7 @@
       "timeoutMs": 190000
     },
     {
-      "id": "342",
+      "id": "351",
       "tool": "chat_read",
       "platform": "zai",
       "args": {
@@ -5193,7 +5337,7 @@
       "timeoutMs": 190000
     },
     {
-      "id": "343",
+      "id": "352",
       "tool": "chats_export",
       "platform": "zai",
       "args": {
@@ -5210,7 +5354,7 @@
       "timeoutMs": 190000
     },
     {
-      "id": "344",
+      "id": "353",
       "tool": "chat_cache_sync",
       "platform": "zai",
       "args": {
@@ -5225,7 +5369,7 @@
       "slot": "cacheId"
     },
     {
-      "id": "345",
+      "id": "354",
       "tool": "chat_cache_read",
       "platform": "zai",
       "args": {
@@ -5240,7 +5384,7 @@
       "timeoutMs": 30000
     },
     {
-      "id": "346",
+      "id": "355",
       "tool": "chat_cache_append",
       "platform": "zai",
       "args": {
@@ -5259,7 +5403,7 @@
       "timeoutMs": 30000
     },
     {
-      "id": "347",
+      "id": "356",
       "tool": "chat_cache_update_block",
       "platform": "zai",
       "args": {
@@ -5275,7 +5419,7 @@
       "timeoutMs": 30000
     },
     {
-      "id": "348",
+      "id": "357",
       "tool": "chats_search",
       "platform": "zai",
       "args": {
@@ -5290,7 +5434,7 @@
       "timeoutMs": 30000
     },
     {
-      "id": "349",
+      "id": "358",
       "tool": "tabs_search",
       "platform": "zai",
       "args": {
@@ -5303,7 +5447,7 @@
       "timeoutMs": 30000
     },
     {
-      "id": "350",
+      "id": "359",
       "tool": "jobs_enqueue",
       "platform": "zai",
       "args": {
@@ -5322,7 +5466,7 @@
       "assertBatch": true
     },
     {
-      "id": "351",
+      "id": "360",
       "tool": "jobs_status",
       "platform": "zai",
       "args": {
@@ -5335,7 +5479,7 @@
       "timeoutMs": 30000
     },
     {
-      "id": "352",
+      "id": "361",
       "tool": "jobs_list",
       "platform": "zai",
       "args": {
@@ -5346,7 +5490,7 @@
       "timeoutMs": 30000
     },
     {
-      "id": "353",
+      "id": "362",
       "tool": "jobs_enqueue",
       "platform": "zai",
       "args": {
@@ -5366,7 +5510,7 @@
       "assertBatch": false
     },
     {
-      "id": "354",
+      "id": "363",
       "tool": "jobs_enqueue",
       "platform": "zai",
       "args": {
@@ -5388,7 +5532,7 @@
       "assertBatch": true
     },
     {
-      "id": "355",
+      "id": "364",
       "tool": "projects_list",
       "platform": "zai",
       "args": {
@@ -5401,7 +5545,7 @@
       "softFail": "unsupported"
     },
     {
-      "id": "356",
+      "id": "365",
       "tool": "projects_create",
       "platform": "zai",
       "args": {
@@ -5415,7 +5559,23 @@
       "slot": "containerId"
     },
     {
-      "id": "357",
+      "id": "366",
+      "tool": "projects_update",
+      "platform": "zai",
+      "args": {
+        "platform": "zai",
+        "containerId": "{{containerId}}",
+        "name": "[ce-test] runlist-proj-renamed zai {{ts}}"
+      },
+      "needs": [
+        "containerId"
+      ],
+      "destructive": false,
+      "timeoutMs": 190000,
+      "softFail": "unsupported"
+    },
+    {
+      "id": "367",
       "tool": "projects_chats",
       "platform": "zai",
       "args": {
@@ -5431,7 +5591,7 @@
       "softFail": "unsupported"
     },
     {
-      "id": "358",
+      "id": "368",
       "tool": "projects_move_chat",
       "platform": "zai",
       "args": {
@@ -5448,7 +5608,7 @@
       "softFail": "unsupported"
     },
     {
-      "id": "359",
+      "id": "369",
       "tool": "projects_move_chat",
       "platform": "zai",
       "args": {
@@ -5465,7 +5625,7 @@
       "softFail": "unsupported"
     },
     {
-      "id": "360",
+      "id": "370",
       "tool": "projects_delete",
       "platform": "zai",
       "args": {
@@ -5481,7 +5641,7 @@
       "softFail": "unsupported"
     },
     {
-      "id": "361",
+      "id": "371",
       "tool": "chats_create",
       "platform": "zai",
       "args": {
@@ -5496,7 +5656,7 @@
       "slot": "chatId2"
     },
     {
-      "id": "362",
+      "id": "372",
       "tool": "jobs_enqueue",
       "platform": "zai",
       "args": {
@@ -5514,7 +5674,7 @@
       "assertBatch": false
     },
     {
-      "id": "363",
+      "id": "373",
       "tool": "chats_delete",
       "platform": "zai",
       "args": {
@@ -5529,7 +5689,7 @@
       "timeoutMs": 190000
     },
     {
-      "id": "364",
+      "id": "374",
       "tool": "chats_create",
       "platform": "zai",
       "args": {
@@ -5544,7 +5704,7 @@
       "slot": "chatId3"
     },
     {
-      "id": "365",
+      "id": "375",
       "tool": "jobs_enqueue",
       "platform": "zai",
       "args": {
@@ -5564,7 +5724,7 @@
       "assertBatch": true
     },
     {
-      "id": "366",
+      "id": "376",
       "tool": "chat_cache_delete",
       "platform": "zai",
       "args": {
@@ -5578,7 +5738,7 @@
       "softFail": "missing-slot"
     },
     {
-      "id": "367",
+      "id": "377",
       "tool": "platforms_list",
       "platform": "minimax",
       "args": {},
@@ -5587,7 +5747,7 @@
       "timeoutMs": 30000
     },
     {
-      "id": "368",
+      "id": "378",
       "tool": "tabs_ensure",
       "platform": "minimax",
       "args": {
@@ -5598,7 +5758,7 @@
       "timeoutMs": 190000
     },
     {
-      "id": "369",
+      "id": "379",
       "tool": "platforms_status",
       "platform": "minimax",
       "args": {
@@ -5610,7 +5770,7 @@
       "timeoutMs": 190000
     },
     {
-      "id": "370",
+      "id": "380",
       "tool": "platforms_capabilities",
       "platform": "minimax",
       "args": {
@@ -5621,7 +5781,7 @@
       "timeoutMs": 190000
     },
     {
-      "id": "371",
+      "id": "381",
       "tool": "chats_list",
       "platform": "minimax",
       "args": {
@@ -5633,7 +5793,7 @@
       "timeoutMs": 190000
     },
     {
-      "id": "372",
+      "id": "382",
       "tool": "chats_create",
       "platform": "minimax",
       "args": {
@@ -5648,7 +5808,7 @@
       "slot": "chatId"
     },
     {
-      "id": "373",
+      "id": "383",
       "tool": "chats_send",
       "platform": "minimax",
       "args": {
@@ -5664,7 +5824,7 @@
       "timeoutMs": 250000
     },
     {
-      "id": "374",
+      "id": "384",
       "tool": "chats_rename",
       "platform": "minimax",
       "args": {
@@ -5680,7 +5840,7 @@
       "timeoutMs": 250000
     },
     {
-      "id": "375",
+      "id": "385",
       "tool": "chat_ask",
       "platform": "minimax",
       "args": {
@@ -5698,7 +5858,7 @@
       "timeoutMs": 190000
     },
     {
-      "id": "376",
+      "id": "386",
       "tool": "chats_get",
       "platform": "minimax",
       "args": {
@@ -5712,7 +5872,7 @@
       "timeoutMs": 190000
     },
     {
-      "id": "377",
+      "id": "387",
       "tool": "chat_outline",
       "platform": "minimax",
       "args": {
@@ -5726,7 +5886,7 @@
       "timeoutMs": 190000
     },
     {
-      "id": "378",
+      "id": "388",
       "tool": "chat_read",
       "platform": "minimax",
       "args": {
@@ -5743,7 +5903,7 @@
       "timeoutMs": 190000
     },
     {
-      "id": "379",
+      "id": "389",
       "tool": "chats_export",
       "platform": "minimax",
       "args": {
@@ -5760,7 +5920,7 @@
       "timeoutMs": 190000
     },
     {
-      "id": "380",
+      "id": "390",
       "tool": "chat_cache_sync",
       "platform": "minimax",
       "args": {
@@ -5775,7 +5935,7 @@
       "slot": "cacheId"
     },
     {
-      "id": "381",
+      "id": "391",
       "tool": "chat_cache_read",
       "platform": "minimax",
       "args": {
@@ -5790,7 +5950,7 @@
       "timeoutMs": 30000
     },
     {
-      "id": "382",
+      "id": "392",
       "tool": "chat_cache_append",
       "platform": "minimax",
       "args": {
@@ -5809,7 +5969,7 @@
       "timeoutMs": 30000
     },
     {
-      "id": "383",
+      "id": "393",
       "tool": "chat_cache_update_block",
       "platform": "minimax",
       "args": {
@@ -5825,7 +5985,7 @@
       "timeoutMs": 30000
     },
     {
-      "id": "384",
+      "id": "394",
       "tool": "chats_search",
       "platform": "minimax",
       "args": {
@@ -5840,7 +6000,7 @@
       "timeoutMs": 30000
     },
     {
-      "id": "385",
+      "id": "395",
       "tool": "tabs_search",
       "platform": "minimax",
       "args": {
@@ -5853,7 +6013,7 @@
       "timeoutMs": 30000
     },
     {
-      "id": "386",
+      "id": "396",
       "tool": "jobs_enqueue",
       "platform": "minimax",
       "args": {
@@ -5872,7 +6032,7 @@
       "assertBatch": true
     },
     {
-      "id": "387",
+      "id": "397",
       "tool": "jobs_status",
       "platform": "minimax",
       "args": {
@@ -5885,7 +6045,7 @@
       "timeoutMs": 30000
     },
     {
-      "id": "388",
+      "id": "398",
       "tool": "jobs_list",
       "platform": "minimax",
       "args": {
@@ -5896,7 +6056,7 @@
       "timeoutMs": 30000
     },
     {
-      "id": "389",
+      "id": "399",
       "tool": "jobs_enqueue",
       "platform": "minimax",
       "args": {
@@ -5916,7 +6076,7 @@
       "assertBatch": false
     },
     {
-      "id": "390",
+      "id": "400",
       "tool": "jobs_enqueue",
       "platform": "minimax",
       "args": {
@@ -5938,7 +6098,7 @@
       "assertBatch": true
     },
     {
-      "id": "391",
+      "id": "401",
       "tool": "projects_list",
       "platform": "minimax",
       "args": {
@@ -5951,7 +6111,7 @@
       "softFail": "unsupported"
     },
     {
-      "id": "392",
+      "id": "402",
       "tool": "projects_create",
       "platform": "minimax",
       "args": {
@@ -5965,7 +6125,23 @@
       "slot": "containerId"
     },
     {
-      "id": "393",
+      "id": "403",
+      "tool": "projects_update",
+      "platform": "minimax",
+      "args": {
+        "platform": "minimax",
+        "containerId": "{{containerId}}",
+        "name": "[ce-test] runlist-proj-renamed minimax {{ts}}"
+      },
+      "needs": [
+        "containerId"
+      ],
+      "destructive": false,
+      "timeoutMs": 190000,
+      "softFail": "unsupported"
+    },
+    {
+      "id": "404",
       "tool": "projects_chats",
       "platform": "minimax",
       "args": {
@@ -5981,7 +6157,7 @@
       "softFail": "unsupported"
     },
     {
-      "id": "394",
+      "id": "405",
       "tool": "projects_move_chat",
       "platform": "minimax",
       "args": {
@@ -5998,7 +6174,7 @@
       "softFail": "unsupported"
     },
     {
-      "id": "395",
+      "id": "406",
       "tool": "projects_move_chat",
       "platform": "minimax",
       "args": {
@@ -6015,7 +6191,7 @@
       "softFail": "unsupported"
     },
     {
-      "id": "396",
+      "id": "407",
       "tool": "projects_delete",
       "platform": "minimax",
       "args": {
@@ -6031,7 +6207,7 @@
       "softFail": "unsupported"
     },
     {
-      "id": "397",
+      "id": "408",
       "tool": "chats_create",
       "platform": "minimax",
       "args": {
@@ -6046,7 +6222,7 @@
       "slot": "chatId2"
     },
     {
-      "id": "398",
+      "id": "409",
       "tool": "jobs_enqueue",
       "platform": "minimax",
       "args": {
@@ -6064,7 +6240,7 @@
       "assertBatch": false
     },
     {
-      "id": "399",
+      "id": "410",
       "tool": "chats_delete",
       "platform": "minimax",
       "args": {
@@ -6079,7 +6255,7 @@
       "timeoutMs": 190000
     },
     {
-      "id": "400",
+      "id": "411",
       "tool": "chats_create",
       "platform": "minimax",
       "args": {
@@ -6094,7 +6270,7 @@
       "slot": "chatId3"
     },
     {
-      "id": "401",
+      "id": "412",
       "tool": "jobs_enqueue",
       "platform": "minimax",
       "args": {
@@ -6114,7 +6290,7 @@
       "assertBatch": true
     },
     {
-      "id": "402",
+      "id": "413",
       "tool": "chat_cache_delete",
       "platform": "minimax",
       "args": {
@@ -6128,7 +6304,7 @@
       "softFail": "missing-slot"
     },
     {
-      "id": "403",
+      "id": "414",
       "tool": "platforms_list",
       "platform": "janitorai",
       "args": {},
@@ -6137,7 +6313,7 @@
       "timeoutMs": 30000
     },
     {
-      "id": "404",
+      "id": "415",
       "tool": "tabs_ensure",
       "platform": "janitorai",
       "args": {
@@ -6148,7 +6324,7 @@
       "timeoutMs": 190000
     },
     {
-      "id": "405",
+      "id": "416",
       "tool": "platforms_status",
       "platform": "janitorai",
       "args": {
@@ -6160,7 +6336,7 @@
       "timeoutMs": 190000
     },
     {
-      "id": "406",
+      "id": "417",
       "tool": "platforms_capabilities",
       "platform": "janitorai",
       "args": {
@@ -6171,7 +6347,7 @@
       "timeoutMs": 190000
     },
     {
-      "id": "407",
+      "id": "418",
       "tool": "chats_list",
       "platform": "janitorai",
       "args": {
@@ -6183,7 +6359,7 @@
       "timeoutMs": 190000
     },
     {
-      "id": "408",
+      "id": "419",
       "tool": "chats_create",
       "platform": "janitorai",
       "args": {
@@ -6198,7 +6374,7 @@
       "slot": "chatId"
     },
     {
-      "id": "409",
+      "id": "420",
       "tool": "chats_send",
       "platform": "janitorai",
       "args": {
@@ -6214,7 +6390,7 @@
       "timeoutMs": 250000
     },
     {
-      "id": "410",
+      "id": "421",
       "tool": "chats_rename",
       "platform": "janitorai",
       "args": {
@@ -6230,7 +6406,7 @@
       "timeoutMs": 250000
     },
     {
-      "id": "411",
+      "id": "422",
       "tool": "chat_ask",
       "platform": "janitorai",
       "args": {
@@ -6248,7 +6424,7 @@
       "timeoutMs": 190000
     },
     {
-      "id": "412",
+      "id": "423",
       "tool": "chats_get",
       "platform": "janitorai",
       "args": {
@@ -6262,7 +6438,7 @@
       "timeoutMs": 190000
     },
     {
-      "id": "413",
+      "id": "424",
       "tool": "chat_outline",
       "platform": "janitorai",
       "args": {
@@ -6276,7 +6452,7 @@
       "timeoutMs": 190000
     },
     {
-      "id": "414",
+      "id": "425",
       "tool": "chat_read",
       "platform": "janitorai",
       "args": {
@@ -6293,7 +6469,7 @@
       "timeoutMs": 190000
     },
     {
-      "id": "415",
+      "id": "426",
       "tool": "chats_export",
       "platform": "janitorai",
       "args": {
@@ -6310,7 +6486,7 @@
       "timeoutMs": 190000
     },
     {
-      "id": "416",
+      "id": "427",
       "tool": "chat_cache_sync",
       "platform": "janitorai",
       "args": {
@@ -6325,7 +6501,7 @@
       "slot": "cacheId"
     },
     {
-      "id": "417",
+      "id": "428",
       "tool": "chat_cache_read",
       "platform": "janitorai",
       "args": {
@@ -6340,7 +6516,7 @@
       "timeoutMs": 30000
     },
     {
-      "id": "418",
+      "id": "429",
       "tool": "chat_cache_append",
       "platform": "janitorai",
       "args": {
@@ -6359,7 +6535,7 @@
       "timeoutMs": 30000
     },
     {
-      "id": "419",
+      "id": "430",
       "tool": "chat_cache_update_block",
       "platform": "janitorai",
       "args": {
@@ -6375,7 +6551,7 @@
       "timeoutMs": 30000
     },
     {
-      "id": "420",
+      "id": "431",
       "tool": "chats_search",
       "platform": "janitorai",
       "args": {
@@ -6390,7 +6566,7 @@
       "timeoutMs": 30000
     },
     {
-      "id": "421",
+      "id": "432",
       "tool": "tabs_search",
       "platform": "janitorai",
       "args": {
@@ -6403,7 +6579,7 @@
       "timeoutMs": 30000
     },
     {
-      "id": "422",
+      "id": "433",
       "tool": "jobs_enqueue",
       "platform": "janitorai",
       "args": {
@@ -6422,7 +6598,7 @@
       "assertBatch": true
     },
     {
-      "id": "423",
+      "id": "434",
       "tool": "jobs_status",
       "platform": "janitorai",
       "args": {
@@ -6435,7 +6611,7 @@
       "timeoutMs": 30000
     },
     {
-      "id": "424",
+      "id": "435",
       "tool": "jobs_list",
       "platform": "janitorai",
       "args": {
@@ -6446,7 +6622,7 @@
       "timeoutMs": 30000
     },
     {
-      "id": "425",
+      "id": "436",
       "tool": "jobs_enqueue",
       "platform": "janitorai",
       "args": {
@@ -6466,7 +6642,7 @@
       "assertBatch": false
     },
     {
-      "id": "426",
+      "id": "437",
       "tool": "jobs_enqueue",
       "platform": "janitorai",
       "args": {
@@ -6488,7 +6664,7 @@
       "assertBatch": true
     },
     {
-      "id": "427",
+      "id": "438",
       "tool": "projects_list",
       "platform": "janitorai",
       "args": {
@@ -6501,7 +6677,7 @@
       "softFail": "unsupported"
     },
     {
-      "id": "428",
+      "id": "439",
       "tool": "projects_create",
       "platform": "janitorai",
       "args": {
@@ -6515,7 +6691,23 @@
       "slot": "containerId"
     },
     {
-      "id": "429",
+      "id": "440",
+      "tool": "projects_update",
+      "platform": "janitorai",
+      "args": {
+        "platform": "janitorai",
+        "containerId": "{{containerId}}",
+        "name": "[ce-test] runlist-proj-renamed janitorai {{ts}}"
+      },
+      "needs": [
+        "containerId"
+      ],
+      "destructive": false,
+      "timeoutMs": 190000,
+      "softFail": "unsupported"
+    },
+    {
+      "id": "441",
       "tool": "projects_chats",
       "platform": "janitorai",
       "args": {
@@ -6531,7 +6723,7 @@
       "softFail": "unsupported"
     },
     {
-      "id": "430",
+      "id": "442",
       "tool": "projects_move_chat",
       "platform": "janitorai",
       "args": {
@@ -6548,7 +6740,7 @@
       "softFail": "unsupported"
     },
     {
-      "id": "431",
+      "id": "443",
       "tool": "projects_move_chat",
       "platform": "janitorai",
       "args": {
@@ -6565,7 +6757,7 @@
       "softFail": "unsupported"
     },
     {
-      "id": "432",
+      "id": "444",
       "tool": "projects_delete",
       "platform": "janitorai",
       "args": {
@@ -6581,7 +6773,7 @@
       "softFail": "unsupported"
     },
     {
-      "id": "433",
+      "id": "445",
       "tool": "chats_create",
       "platform": "janitorai",
       "args": {
@@ -6596,7 +6788,7 @@
       "slot": "chatId2"
     },
     {
-      "id": "434",
+      "id": "446",
       "tool": "jobs_enqueue",
       "platform": "janitorai",
       "args": {
@@ -6614,7 +6806,7 @@
       "assertBatch": false
     },
     {
-      "id": "435",
+      "id": "447",
       "tool": "chats_delete",
       "platform": "janitorai",
       "args": {
@@ -6629,7 +6821,7 @@
       "timeoutMs": 190000
     },
     {
-      "id": "436",
+      "id": "448",
       "tool": "chats_create",
       "platform": "janitorai",
       "args": {
@@ -6644,7 +6836,7 @@
       "slot": "chatId3"
     },
     {
-      "id": "437",
+      "id": "449",
       "tool": "jobs_enqueue",
       "platform": "janitorai",
       "args": {
@@ -6664,7 +6856,7 @@
       "assertBatch": true
     },
     {
-      "id": "438",
+      "id": "450",
       "tool": "chat_cache_delete",
       "platform": "janitorai",
       "args": {
@@ -6678,7 +6870,7 @@
       "softFail": "missing-slot"
     },
     {
-      "id": "439",
+      "id": "451",
       "tool": "jobs_enqueue",
       "platform": "perplexity",
       "args": {
@@ -6697,7 +6889,7 @@
       "waitJob": false
     },
     {
-      "id": "440",
+      "id": "452",
       "tool": "jobs_cancel",
       "platform": "perplexity",
       "args": {
