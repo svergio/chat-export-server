@@ -425,17 +425,22 @@ export function registerTools(server: McpServer, core: ServerCore): void {
     'chats_get',
     {
       description:
-        'Return the full ExportPayload for one chat on the bound browser. Prefer for a complete dump of a known chatId; for turn index/previews use chat_outline, for a bounded slice use chat_read, for offline SQLite reuse use chat_cache_*. Empty chatId = currently open tab. Requires browsers_bind.',
+        'Return the full ExportPayload for one chat on the bound browser. Messages may include attachments[] metadata (name/status/relPath) when the provider exposed generated files. Prefer for a complete dump of a known chatId; for turn index/previews use chat_outline, for a bounded slice use chat_read, for offline SQLite reuse use chat_cache_*. Use includeFiles:true to write attachment bytes under exportDir and fill attachments[].path (no base64 in the tool result). Empty chatId = currently open tab. Requires browsers_bind.',
       inputSchema: {
         platform: Platform,
         chatId: z.string().describe('Chat id, or empty string for the currently open tab'),
-        branch: Branch.optional()
+        branch: Branch.optional(),
+        includeFiles: z
+          .boolean()
+          .optional()
+          .describe('When true, write exportFiles/attachments to disk under exportDir and set attachments[].path')
       },
       annotations: annReadLive
     },
-    async ({ platform, chatId, branch }) => {
+    async ({ platform, chatId, branch, includeFiles }) => {
       const args: ToolArgs = { chatId };
       if (branch !== undefined) args.branch = branch;
+      if (includeFiles !== undefined) args.includeFiles = includeFiles;
       return core.chatsGet(platform, args);
     }
   );
@@ -509,7 +514,7 @@ export function registerTools(server: McpServer, core: ServerCore): void {
     'chats_export',
     {
       description:
-        'Export one chat via extension builders and write files under exportDir (returns paths + host gate). Prefer for durable files; use chats_get for in-memory payload, jobs_enqueue kind=export/export_batch for bulk/async queues. Set async:true to return job_id instead of blocking. Captcha is never auto-solved. Requires browsers_bind; writes to disk.',
+        'Export one chat via extension builders and write files under exportDir (returns paths + host gate). Sidecar attachments land under attachments/ next to the chat formats when the provider supplied bytes. Prefer for durable files; use chats_get for in-memory payload (includeFiles for paths only), jobs_enqueue kind=export/export_batch for bulk/async queues. Set async:true to return job_id instead of blocking. Captcha is never auto-solved. Requires browsers_bind; writes to disk.',
       inputSchema: {
         platform: Platform,
         chatId: z.string().describe('Chat id to export'),

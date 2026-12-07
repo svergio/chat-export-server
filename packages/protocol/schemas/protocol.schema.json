@@ -268,6 +268,68 @@
       ],
       "additionalProperties": false
     },
+    "MessageAttachment": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "mime": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "size": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "kind": {
+          "type": "string",
+          "enum": [
+            "image",
+            "document",
+            "text",
+            "generated"
+          ]
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "bytes",
+            "text",
+            "name-only"
+          ]
+        },
+        "relPath": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "path": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "name",
+        "status"
+      ],
+      "additionalProperties": false
+    },
     "Message": {
       "type": "object",
       "properties": {
@@ -295,6 +357,12 @@
           "type": "array",
           "items": {
             "$ref": "#/$defs/Source"
+          }
+        },
+        "attachments": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/MessageAttachment"
           }
         }
       },

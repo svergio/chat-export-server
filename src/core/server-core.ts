@@ -942,8 +942,36 @@ export class ServerCore {
     return this.callOp('containers.move_chat', platform, args || {});
   }
 
-  chatsGet(platform: string, args?: OpArgs) {
-    return this.callOp('chats.get', platform, args || {});
+  async chatsGet(platform: string, args?: OpArgs) {
+    const input = args && typeof args === 'object' ? { ...args } : {};
+    const includeFiles = input.includeFiles === true;
+    delete input.includeFiles;
+    const data = await this.callOp('chats.get', platform, input);
+    if (!includeFiles || !data) return data;
+    const exportFiles = Array.isArray(data.exportFiles) ? data.exportFiles : [];
+    if (!exportFiles.length) return data;
+    const written = writeExportFiles(
+      resolveExportDir(this.config),
+      { platform, chatId: data.chatId || input.chatId },
+      exportFiles
+    );
+    const byRel = new Map(written.files.map((f) => [f.name, f.path]));
+    if (Array.isArray(data.messages)) {
+      for (const msg of data.messages) {
+        if (!msg || !Array.isArray(msg.attachments)) continue;
+        for (const att of msg.attachments) {
+          if (!att || !att.relPath) continue;
+          const p = byRel.get(String(att.relPath));
+          if (p) att.path = p;
+        }
+      }
+    }
+    return Object.assign({}, data, {
+      filesDir: written.dir,
+      files: written.files,
+      // Drop bulky wire payloads from the MCP response once on disk.
+      exportFiles: undefined
+    });
   }
 
   async #prepareLiveMutate(
