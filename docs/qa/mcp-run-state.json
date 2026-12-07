@@ -1,1929 +1,1925 @@
 {
   "nextId": null,
   "slots": {
-    "browserId": "b-215c6f46",
-    "chatId": "f3f1c1a3-6b74-44c1-9980-602a1b056d05",
-    "lastJobId": "job_549c6a54-8a4e-4768-8a2e-6f291c7852a1",
-    "chatId2": "5ea3dbd9-fea3-4246-8a16-caa5721b659e",
-    "chatId3": "2121449740340433060",
-    "cacheId": "cc_fe3e5f796c7bc675ac78319c",
-    "cancelJobId": "job_549c6a54-8a4e-4768-8a2e-6f291c7852a1"
+    "browserId": "b-69210e68",
+    "lastJobId": "job_08148ef7-d720-4252-b835-33f2d3bbcc1b",
+    "cancelJobId": "job_08148ef7-d720-4252-b835-33f2d3bbcc1b"
   },
   "results": {
     "100": {
-      "status": "FAIL",
-      "detail": "BAD_REQUEST:matches no oneOf branch",
-      "at": "2026-11-14T03:40:42.937Z"
+      "status": "SKIP",
+      "detail": "unsupported:PROJECTS_DISABLED",
+      "at": "2026-12-07T07:12:29.756Z"
     },
     "101": {
       "status": "SKIP",
       "detail": "missing slots: containerId",
-      "at": "2026-11-14T03:40:42.937Z"
+      "at": "2026-12-07T07:12:29.756Z"
     },
     "102": {
       "status": "SKIP",
-      "detail": "missing slots: containerId",
-      "at": "2026-11-14T03:40:42.938Z"
+      "detail": "missing slots: chatId,containerId",
+      "at": "2026-12-07T07:12:29.757Z"
     },
     "103": {
       "status": "SKIP",
       "detail": "missing slots: containerId",
-      "at": "2026-11-14T03:40:42.938Z"
+      "at": "2026-12-07T07:12:29.757Z"
     },
     "104": {
       "status": "FAIL",
-      "detail": "-32001:MCP error -32001: Request timed out",
-      "at": "2026-11-14T03:42:12.942Z"
+      "detail": "TIMEOUT:Grok X new chat timeout",
+      "at": "2026-12-07T07:12:54.877Z"
     },
     "105": {
       "status": "FAIL",
-      "detail": "TIMEOUT:job timeout",
-      "at": "2026-11-14T03:45:13.448Z"
+      "detail": "missing slots: chatId2",
+      "at": "2026-12-07T07:12:54.880Z"
     },
     "106": {
       "status": "FAIL",
-      "detail": "-32001:MCP error -32001: Request timed out",
-      "at": "2026-11-14T03:46:43.462Z"
+      "detail": "missing slots: chatId",
+      "at": "2026-12-07T07:12:54.881Z"
     },
     "107": {
-      "status": "PASS",
-      "detail": "",
-      "at": "2026-11-14T03:46:48.106Z"
+      "status": "FAIL",
+      "detail": "TIMEOUT:Grok X new chat timeout",
+      "at": "2026-12-07T07:13:20.132Z"
     },
     "108": {
       "status": "FAIL",
-      "detail": "TIMEOUT:job timeout",
-      "at": "2026-11-14T03:49:48.729Z"
+      "detail": "missing slots: chatId3",
+      "at": "2026-12-07T07:13:20.133Z"
     },
     "109": {
-      "status": "PASS",
-      "detail": "",
-      "at": "2026-11-14T03:49:48.771Z"
+      "status": "SKIP",
+      "detail": "missing slots: cacheId",
+      "at": "2026-12-07T07:13:20.133Z"
     },
     "110": {
       "status": "PASS",
       "detail": "",
-      "at": "2026-11-14T03:49:48.800Z"
+      "at": "2026-12-07T07:13:20.184Z"
     },
     "111": {
       "status": "PASS",
       "detail": "",
-      "at": "2026-11-14T03:49:51.342Z"
+      "at": "2026-12-07T07:13:20.230Z"
     },
     "112": {
       "status": "PASS",
       "detail": "",
-      "at": "2026-11-14T03:49:51.413Z"
+      "at": "2026-12-07T07:13:20.303Z"
     },
     "113": {
       "status": "PASS",
       "detail": "",
-      "at": "2026-11-14T03:49:57.109Z"
+      "at": "2026-12-07T07:13:27.832Z"
     },
     "114": {
       "status": "PASS",
       "detail": "",
-      "at": "2026-11-14T03:49:58.420Z"
+      "at": "2026-12-07T07:13:30.975Z"
     },
     "115": {
       "status": "PASS",
       "detail": "",
-      "at": "2026-11-14T03:50:01.132Z"
+      "at": "2026-12-07T07:13:36.660Z"
     },
     "116": {
-      "status": "FAIL",
-      "detail": "UNAUTHORIZED:GitHub Copilot requires login at github.com/copilot",
-      "at": "2026-11-14T03:50:04.915Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:13:47.657Z"
     },
     "117": {
-      "status": "FAIL",
-      "detail": "UNAUTHORIZED:GitHub Copilot requires login at github.com/copilot",
-      "at": "2026-11-14T03:50:06.091Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:13:58.646Z"
     },
     "118": {
-      "status": "FAIL",
-      "detail": "-32001:MCP error -32001: Request timed out",
-      "at": "2026-11-14T03:51:36.098Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:13:59.855Z"
     },
     "119": {
-      "status": "FAIL",
-      "detail": "UNAUTHORIZED:GitHub Copilot requires login at github.com/copilot",
-      "at": "2026-11-14T03:51:37.833Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:14:01.512Z"
     },
     "120": {
-      "status": "FAIL",
-      "detail": "UNAUTHORIZED:GitHub Copilot requires login at github.com/copilot",
-      "at": "2026-11-14T03:51:38.662Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:14:04.754Z"
     },
     "121": {
-      "status": "FAIL",
-      "detail": "-32001:MCP error -32001: Request timed out",
-      "at": "2026-11-14T03:54:38.670Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:14:06.330Z"
     },
     "122": {
-      "status": "FAIL",
-      "detail": "HOST_ERROR:Navigation rejected.",
-      "at": "2026-11-14T03:54:38.750Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:14:07.737Z"
     },
     "123": {
-      "status": "FAIL",
-      "detail": "NOT_FOUND:cached chat not found",
-      "at": "2026-11-14T03:54:38.788Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:14:07.784Z"
     },
     "124": {
-      "status": "FAIL",
-      "detail": "NOT_FOUND:cached chat not found",
-      "at": "2026-11-14T03:54:38.821Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:14:07.822Z"
     },
     "125": {
-      "status": "FAIL",
-      "detail": "NOT_FOUND:cached chat not found",
-      "at": "2026-11-14T03:54:38.851Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:14:07.875Z"
     },
     "126": {
       "status": "PASS",
       "detail": "",
-      "at": "2026-11-14T03:54:38.881Z"
+      "at": "2026-12-07T07:14:07.911Z"
     },
     "127": {
       "status": "PASS",
       "detail": "",
-      "at": "2026-11-14T03:54:38.908Z"
+      "at": "2026-12-07T07:14:07.947Z"
     },
     "128": {
-      "status": "FAIL",
-      "detail": "TIMEOUT:job timeout",
-      "at": "2026-11-14T03:57:39.401Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:14:10.553Z"
     },
     "129": {
       "status": "PASS",
       "detail": "",
-      "at": "2026-11-14T03:57:39.450Z"
+      "at": "2026-12-07T07:14:10.598Z"
     },
     "130": {
       "status": "PASS",
       "detail": "",
-      "at": "2026-11-14T03:57:39.486Z"
+      "at": "2026-12-07T07:14:10.641Z"
     },
     "131": {
-      "status": "FAIL",
-      "detail": "TIMEOUT:job timeout",
-      "at": "2026-11-14T04:00:40.039Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:14:12.393Z"
     },
     "132": {
-      "status": "FAIL",
-      "detail": "TIMEOUT:job timeout",
-      "at": "2026-11-14T04:03:40.616Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:14:14.427Z"
     },
     "133": {
       "status": "PASS",
       "detail": "",
-      "at": "2026-11-14T04:03:40.668Z"
+      "at": "2026-12-07T07:14:14.519Z"
     },
     "134": {
-      "status": "FAIL",
-      "detail": "BAD_REQUEST:matches no oneOf branch",
-      "at": "2026-11-14T04:03:40.709Z"
+      "status": "SKIP",
+      "detail": "unsupported:PROJECTS_DISABLED",
+      "at": "2026-12-07T07:14:14.581Z"
     },
     "135": {
       "status": "SKIP",
       "detail": "missing slots: containerId",
-      "at": "2026-11-14T04:03:40.709Z"
+      "at": "2026-12-07T07:14:14.581Z"
     },
     "136": {
       "status": "SKIP",
       "detail": "missing slots: containerId",
-      "at": "2026-11-14T04:03:40.709Z"
+      "at": "2026-12-07T07:14:14.582Z"
     },
     "137": {
       "status": "SKIP",
       "detail": "missing slots: containerId",
-      "at": "2026-11-14T04:03:40.710Z"
+      "at": "2026-12-07T07:14:14.582Z"
     },
     "138": {
-      "status": "FAIL",
-      "detail": "-32001:MCP error -32001: Request timed out",
-      "at": "2026-11-14T04:05:10.715Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:14:20.774Z"
     },
     "139": {
       "status": "FAIL",
-      "detail": "TIMEOUT:job timeout",
-      "at": "2026-11-14T04:08:11.309Z"
+      "detail": "DESTRUCTIVE_DISABLED:testOnly: chat title does not start with [ce-test]",
+      "at": "2026-12-07T07:14:24.339Z"
     },
     "140": {
       "status": "PASS",
       "detail": "",
-      "at": "2026-11-14T04:08:13.592Z"
+      "at": "2026-12-07T07:14:26.196Z"
     },
     "141": {
-      "status": "FAIL",
-      "detail": "-32001:MCP error -32001: Request timed out",
-      "at": "2026-11-14T04:09:43.600Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:14:32.799Z"
     },
     "142": {
       "status": "FAIL",
-      "detail": "TIMEOUT:job timeout",
-      "at": "2026-11-14T04:12:44.130Z"
+      "detail": "ok:0 failed:1 DESTRUCTIVE_DISABLED",
+      "at": "2026-12-07T07:14:50.492Z"
     },
     "143": {
       "status": "PASS",
       "detail": "",
-      "at": "2026-11-14T04:12:44.194Z"
+      "at": "2026-12-07T07:14:50.596Z"
     },
     "144": {
       "status": "PASS",
       "detail": "",
-      "at": "2026-11-14T04:12:44.227Z"
+      "at": "2026-12-07T07:14:50.726Z"
     },
     "145": {
       "status": "PASS",
       "detail": "",
-      "at": "2026-11-14T04:12:44.264Z"
+      "at": "2026-12-07T07:14:50.779Z"
     },
     "146": {
       "status": "PASS",
       "detail": "",
-      "at": "2026-11-14T04:12:44.336Z"
+      "at": "2026-12-07T07:14:51.001Z"
     },
     "147": {
       "status": "PASS",
       "detail": "",
-      "at": "2026-11-14T04:12:44.394Z"
+      "at": "2026-12-07T07:14:53.656Z"
     },
     "148": {
-      "status": "FAIL",
-      "detail": "-32001:MCP error -32001: Request timed out",
-      "at": "2026-11-14T04:14:14.405Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:15:03.816Z"
     },
     "149": {
-      "status": "FAIL",
-      "detail": "-32001:MCP error -32001: Request timed out",
-      "at": "2026-11-14T04:15:44.422Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:15:05.552Z"
     },
     "150": {
-      "status": "FAIL",
-      "detail": "-32001:MCP error -32001: Request timed out",
-      "at": "2026-11-14T04:17:14.440Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:15:09.144Z"
     },
     "151": {
-      "status": "FAIL",
-      "detail": "-32001:MCP error -32001: Request timed out",
-      "at": "2026-11-14T04:18:44.450Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:15:13.877Z"
     },
     "152": {
-      "status": "FAIL",
-      "detail": "NOT_FOUND:conversation not found: f3f1c1a3-6b74-44c1-9980-602a1b056d05",
-      "at": "2026-11-14T04:18:45.827Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:15:14.353Z"
     },
     "153": {
-      "status": "FAIL",
-      "detail": "NOT_FOUND:conversation not found: f3f1c1a3-6b74-44c1-9980-602a1b056d05",
-      "at": "2026-11-14T04:18:46.952Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:15:14.918Z"
     },
     "154": {
-      "status": "FAIL",
-      "detail": "NOT_FOUND:conversation not found: f3f1c1a3-6b74-44c1-9980-602a1b056d05",
-      "at": "2026-11-14T04:18:48.103Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:15:15.251Z"
     },
     "155": {
-      "status": "FAIL",
-      "detail": "NOT_FOUND:conversation not found: f3f1c1a3-6b74-44c1-9980-602a1b056d05",
-      "at": "2026-11-14T04:18:49.300Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:15:15.574Z"
     },
     "156": {
-      "status": "FAIL",
-      "detail": "NOT_FOUND:conversation not found: f3f1c1a3-6b74-44c1-9980-602a1b056d05",
-      "at": "2026-11-14T04:18:50.348Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:15:15.885Z"
     },
     "157": {
       "status": "PASS",
       "detail": "",
-      "at": "2026-11-14T04:18:50.397Z"
+      "at": "2026-12-07T07:15:15.925Z"
     },
     "158": {
       "status": "PASS",
       "detail": "",
-      "at": "2026-11-14T04:18:50.431Z"
+      "at": "2026-12-07T07:15:15.960Z"
     },
     "159": {
-      "status": "FAIL",
-      "detail": "NOT_FOUND:cache block not found at turnIndex 0",
-      "at": "2026-11-14T04:18:50.462Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:15:15.995Z"
     },
     "160": {
       "status": "PASS",
       "detail": "",
-      "at": "2026-11-14T04:18:50.492Z"
+      "at": "2026-12-07T07:15:16.032Z"
     },
     "161": {
       "status": "PASS",
       "detail": "",
-      "at": "2026-11-14T04:18:50.522Z"
+      "at": "2026-12-07T07:15:16.067Z"
     },
     "162": {
-      "status": "FAIL",
-      "detail": "TIMEOUT:job timeout",
-      "at": "2026-11-14T04:21:51.104Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:15:16.989Z"
     },
     "163": {
       "status": "PASS",
       "detail": "",
-      "at": "2026-11-14T04:21:51.161Z"
+      "at": "2026-12-07T07:15:17.025Z"
     },
     "164": {
       "status": "PASS",
       "detail": "",
-      "at": "2026-11-14T04:21:51.196Z"
+      "at": "2026-12-07T07:15:17.058Z"
     },
     "165": {
-      "status": "FAIL",
-      "detail": "TIMEOUT:job timeout",
-      "at": "2026-11-14T04:24:51.777Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:15:17.978Z"
     },
     "166": {
-      "status": "FAIL",
-      "detail": "TIMEOUT:job timeout",
-      "at": "2026-11-14T04:27:52.026Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:15:18.909Z"
     },
     "167": {
       "status": "PASS",
       "detail": "",
-      "at": "2026-11-14T04:27:52.584Z"
+      "at": "2026-12-07T07:15:19.399Z"
     },
     "168": {
-      "status": "SKIP",
-      "detail": "unsupported:-32001",
-      "at": "2026-11-14T04:28:52.593Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:15:20.000Z"
     },
     "169": {
-      "status": "SKIP",
-      "detail": "missing slots: containerId",
-      "at": "2026-11-14T04:28:52.596Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:15:21.038Z"
     },
     "170": {
-      "status": "SKIP",
-      "detail": "missing slots: containerId",
-      "at": "2026-11-14T04:28:52.598Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:15:21.591Z"
     },
     "171": {
-      "status": "SKIP",
-      "detail": "missing slots: containerId",
-      "at": "2026-11-14T04:28:52.598Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:15:22.300Z"
     },
     "172": {
-      "status": "FAIL",
-      "detail": "-32001:MCP error -32001: Request timed out",
-      "at": "2026-11-14T04:30:22.600Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:15:25.607Z"
     },
     "173": {
-      "status": "FAIL",
-      "detail": "TIMEOUT:job timeout",
-      "at": "2026-11-14T04:33:23.369Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:15:27.756Z"
     },
     "174": {
-      "status": "FAIL",
-      "detail": "NOT_FOUND:conversation not found: f3f1c1a3-6b74-44c1-9980-602a1b056d05",
-      "at": "2026-11-14T04:33:23.870Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:15:28.504Z"
     },
     "175": {
-      "status": "FAIL",
-      "detail": "-32001:MCP error -32001: Request timed out",
-      "at": "2026-11-14T04:34:53.881Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:15:29.900Z"
     },
     "176": {
-      "status": "FAIL",
-      "detail": "TIMEOUT:job timeout",
-      "at": "2026-11-14T04:37:54.730Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:15:31.940Z"
     },
     "177": {
       "status": "PASS",
       "detail": "",
-      "at": "2026-11-14T04:37:54.793Z"
+      "at": "2026-12-07T07:15:32.300Z"
     },
     "178": {
       "status": "PASS",
       "detail": "",
-      "at": "2026-11-14T04:37:54.825Z"
+      "at": "2026-12-07T07:15:32.360Z"
     },
     "179": {
-      "status": "FAIL",
-      "detail": "-32001:MCP error -32001: Request timed out",
-      "at": "2026-11-14T04:38:54.832Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:15:32.480Z"
     },
     "180": {
       "status": "PASS",
       "detail": "",
-      "at": "2026-11-14T04:38:54.957Z"
+      "at": "2026-12-07T07:15:32.726Z"
     },
     "181": {
-      "status": "PASS",
-      "detail": "",
-      "at": "2026-11-14T04:39:01.999Z"
+      "status": "FAIL",
+      "detail": "HOST_ERROR:unauthorized: Token has expired, please log in again.",
+      "at": "2026-12-07T07:15:35.443Z"
     },
     "182": {
       "status": "PASS",
       "detail": "",
-      "at": "2026-11-14T04:39:02.417Z"
+      "at": "2026-12-07T07:15:36.708Z"
     },
     "183": {
       "status": "FAIL",
-      "detail": "-32001:MCP error -32001: Request timed out",
-      "at": "2026-11-14T04:40:32.423Z"
+      "detail": "HOST_ERROR:Qwen reply timeout",
+      "at": "2026-12-07T07:18:39.464Z"
     },
     "184": {
       "status": "FAIL",
-      "detail": "-32001:MCP error -32001: Request timed out",
-      "at": "2026-11-14T04:42:02.433Z"
+      "detail": "missing slots: chatId",
+      "at": "2026-12-07T07:18:39.503Z"
     },
     "185": {
       "status": "FAIL",
-      "detail": "-32001:MCP error -32001: Request timed out",
-      "at": "2026-11-14T04:43:32.446Z"
+      "detail": "missing slots: chatId",
+      "at": "2026-12-07T07:18:39.505Z"
     },
     "186": {
       "status": "FAIL",
-      "detail": "-32001:MCP error -32001: Request timed out",
-      "at": "2026-11-14T04:45:02.460Z"
+      "detail": "missing slots: chatId",
+      "at": "2026-12-07T07:18:39.507Z"
     },
     "187": {
       "status": "FAIL",
-      "detail": "-32001:MCP error -32001: Request timed out",
-      "at": "2026-11-14T04:46:32.464Z"
+      "detail": "missing slots: chatId",
+      "at": "2026-12-07T07:18:39.530Z"
     },
     "188": {
       "status": "FAIL",
-      "detail": "NOT_FOUND:Этот диалог был удален. Перенаправление на главную страницу через 3 секунды.",
-      "at": "2026-11-14T04:46:33.546Z"
+      "detail": "missing slots: chatId",
+      "at": "2026-12-07T07:18:39.534Z"
     },
     "189": {
       "status": "FAIL",
-      "detail": "NOT_FOUND:Этот диалог был удален. Перенаправление на главную страницу через 3 секунды.",
-      "at": "2026-11-14T04:46:33.929Z"
+      "detail": "missing slots: chatId",
+      "at": "2026-12-07T07:18:39.536Z"
     },
     "190": {
       "status": "FAIL",
-      "detail": "-32001:MCP error -32001: Request timed out",
-      "at": "2026-11-14T04:49:33.941Z"
+      "detail": "missing slots: chatId",
+      "at": "2026-12-07T07:18:39.537Z"
     },
     "191": {
       "status": "FAIL",
-      "detail": "NOT_FOUND:cached chat not found",
-      "at": "2026-11-14T04:49:34.025Z"
+      "detail": "missing slots: cacheId",
+      "at": "2026-12-07T07:18:39.539Z"
     },
     "192": {
       "status": "FAIL",
-      "detail": "NOT_FOUND:cached chat not found",
-      "at": "2026-11-14T04:49:34.054Z"
+      "detail": "missing slots: cacheId",
+      "at": "2026-12-07T07:18:39.564Z"
     },
     "193": {
       "status": "FAIL",
-      "detail": "NOT_FOUND:cached chat not found",
-      "at": "2026-11-14T04:49:34.081Z"
+      "detail": "missing slots: cacheId",
+      "at": "2026-12-07T07:18:39.572Z"
     },
     "194": {
-      "status": "PASS",
-      "detail": "",
-      "at": "2026-11-14T04:49:34.109Z"
+      "status": "FAIL",
+      "detail": "missing slots: chatId",
+      "at": "2026-12-07T07:18:39.572Z"
     },
     "195": {
       "status": "PASS",
       "detail": "",
-      "at": "2026-11-14T04:49:34.153Z"
+      "at": "2026-12-07T07:18:40.052Z"
     },
     "196": {
       "status": "FAIL",
-      "detail": "TIMEOUT:job timeout",
-      "at": "2026-11-14T04:52:34.894Z"
+      "detail": "missing slots: chatId",
+      "at": "2026-12-07T07:18:40.073Z"
     },
     "197": {
       "status": "PASS",
       "detail": "",
-      "at": "2026-11-14T04:52:34.931Z"
+      "at": "2026-12-07T07:18:40.165Z"
     },
     "198": {
       "status": "PASS",
       "detail": "",
-      "at": "2026-11-14T04:52:34.964Z"
+      "at": "2026-12-07T07:18:40.212Z"
     },
     "199": {
       "status": "FAIL",
-      "detail": "TIMEOUT:job timeout",
-      "at": "2026-11-14T04:55:35.793Z"
+      "detail": "missing slots: chatId",
+      "at": "2026-12-07T07:18:40.213Z"
     },
     "200": {
       "status": "FAIL",
-      "detail": "TIMEOUT:job timeout",
-      "at": "2026-11-14T04:58:36.542Z"
+      "detail": "missing slots: chatId",
+      "at": "2026-12-07T07:18:40.214Z"
     },
     "201": {
       "status": "PASS",
       "detail": "",
-      "at": "2026-11-14T04:58:36.606Z"
+      "at": "2026-12-07T07:18:40.268Z"
     },
     "202": {
       "status": "SKIP",
       "detail": "unsupported:HOST_ERROR",
-      "at": "2026-11-14T04:58:36.638Z"
+      "at": "2026-12-07T07:18:40.309Z"
     },
     "203": {
       "status": "SKIP",
       "detail": "missing slots: containerId",
-      "at": "2026-11-14T04:58:36.638Z"
+      "at": "2026-12-07T07:18:40.311Z"
     },
     "204": {
       "status": "SKIP",
-      "detail": "missing slots: containerId",
-      "at": "2026-11-14T04:58:36.638Z"
+      "detail": "missing slots: chatId,containerId",
+      "at": "2026-12-07T07:18:40.314Z"
     },
     "205": {
       "status": "SKIP",
       "detail": "missing slots: containerId",
-      "at": "2026-11-14T04:58:36.639Z"
+      "at": "2026-12-07T07:18:40.314Z"
     },
     "206": {
-      "status": "FAIL",
-      "detail": "-32001:MCP error -32001: Request timed out",
-      "at": "2026-11-14T05:00:06.647Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:18:42.056Z"
     },
     "207": {
       "status": "FAIL",
-      "detail": "TIMEOUT:job timeout",
-      "at": "2026-11-14T05:03:07.360Z"
+      "detail": "DESTRUCTIVE_DISABLED:testOnly: chat title does not start with [ce-test]",
+      "at": "2026-12-07T07:18:43.258Z"
     },
     "208": {
       "status": "FAIL",
-      "detail": "-32001:MCP error -32001: Request timed out",
-      "at": "2026-11-14T05:04:37.373Z"
+      "detail": "missing slots: chatId",
+      "at": "2026-12-07T07:18:43.262Z"
     },
     "209": {
-      "status": "FAIL",
-      "detail": "-32001:MCP error -32001: Request timed out",
-      "at": "2026-11-14T05:06:07.385Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:18:44.445Z"
     },
     "210": {
       "status": "FAIL",
-      "detail": "TIMEOUT:job timeout",
-      "at": "2026-11-14T05:09:08.136Z"
+      "detail": "ok:0 failed:1 DESTRUCTIVE_DISABLED",
+      "at": "2026-12-07T07:18:45.542Z"
     },
     "211": {
-      "status": "FAIL",
-      "detail": "NOT_FOUND:cached chat not found",
-      "at": "2026-11-14T05:09:08.194Z"
+      "status": "SKIP",
+      "detail": "missing slots: cacheId",
+      "at": "2026-12-07T07:18:45.546Z"
     },
     "212": {
       "status": "PASS",
       "detail": "",
-      "at": "2026-11-14T05:09:08.224Z"
+      "at": "2026-12-07T07:18:45.596Z"
     },
     "213": {
-      "status": "FAIL",
-      "detail": "-32001:MCP error -32001: Request timed out",
-      "at": "2026-11-14T05:10:08.232Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:18:45.648Z"
     },
     "214": {
       "status": "PASS",
       "detail": "",
-      "at": "2026-11-14T05:10:08.319Z"
+      "at": "2026-12-07T07:18:45.754Z"
     },
     "215": {
-      "status": "FAIL",
-      "detail": "-32001:MCP error -32001: Request timed out",
-      "at": "2026-11-14T05:12:08.319Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:18:46.440Z"
     },
     "216": {
-      "status": "FAIL",
-      "detail": "-32001:MCP error -32001: Request timed out",
-      "at": "2026-11-14T05:13:38.324Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:18:47.376Z"
     },
     "217": {
-      "status": "FAIL",
-      "detail": "-32001:MCP error -32001: Request timed out",
-      "at": "2026-11-14T05:15:08.339Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:18:48.389Z"
     },
     "218": {
       "status": "FAIL",
-      "detail": "HOST_ERROR:composer not found",
-      "at": "2026-11-14T05:15:08.484Z"
+      "detail": "HOST_ERROR:DeepSeek reply timeout",
+      "at": "2026-12-07T07:21:48.664Z"
     },
     "219": {
-      "status": "FAIL",
-      "detail": "-32001:MCP error -32001: Request timed out",
-      "at": "2026-11-14T05:16:38.491Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:21:54.364Z"
     },
     "220": {
-      "status": "FAIL",
-      "detail": "-32001:MCP error -32001: Request timed out",
-      "at": "2026-11-14T05:18:08.500Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:21:55.874Z"
     },
     "221": {
-      "status": "FAIL",
-      "detail": "UNAUTHORIZED:get INVALID_TOKEN",
-      "at": "2026-11-14T05:18:08.909Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:21:57.083Z"
     },
     "222": {
-      "status": "FAIL",
-      "detail": "-32001:MCP error -32001: Request timed out",
-      "at": "2026-11-14T05:19:38.918Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:21:58.020Z"
     },
     "223": {
-      "status": "FAIL",
-      "detail": "HOST_ERROR:get invalid chat session id",
-      "at": "2026-11-14T05:19:39.448Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:21:58.931Z"
     },
     "224": {
-      "status": "FAIL",
-      "detail": "UNAUTHORIZED:get INVALID_TOKEN",
-      "at": "2026-11-14T05:19:39.785Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:21:59.930Z"
     },
     "225": {
-      "status": "FAIL",
-      "detail": "NOT_FOUND:cached chat not found",
-      "at": "2026-11-14T05:19:39.825Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:21:59.969Z"
     },
     "226": {
-      "status": "FAIL",
-      "detail": "NOT_FOUND:cached chat not found",
-      "at": "2026-11-14T05:19:39.854Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:22:00.004Z"
     },
     "227": {
-      "status": "FAIL",
-      "detail": "NOT_FOUND:cached chat not found",
-      "at": "2026-11-14T05:19:39.880Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:22:00.043Z"
     },
     "228": {
       "status": "PASS",
       "detail": "",
-      "at": "2026-11-14T05:19:39.907Z"
+      "at": "2026-12-07T07:22:00.197Z"
     },
     "229": {
       "status": "PASS",
       "detail": "",
-      "at": "2026-11-14T05:19:39.932Z"
+      "at": "2026-12-07T07:22:00.239Z"
     },
     "230": {
-      "status": "FAIL",
-      "detail": "TIMEOUT:job timeout",
-      "at": "2026-11-14T05:22:40.771Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:22:02.018Z"
     },
     "231": {
       "status": "PASS",
       "detail": "",
-      "at": "2026-11-14T05:22:40.801Z"
+      "at": "2026-12-07T07:22:02.054Z"
     },
     "232": {
       "status": "PASS",
       "detail": "",
-      "at": "2026-11-14T05:22:40.830Z"
+      "at": "2026-12-07T07:22:02.092Z"
     },
     "233": {
-      "status": "FAIL",
-      "detail": "TIMEOUT:job timeout",
-      "at": "2026-11-14T05:25:40.938Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:22:03.847Z"
     },
     "234": {
-      "status": "FAIL",
-      "detail": "TIMEOUT:job timeout",
-      "at": "2026-11-14T05:28:41.568Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:22:05.595Z"
     },
     "235": {
       "status": "PASS",
       "detail": "",
-      "at": "2026-11-14T05:28:41.635Z"
+      "at": "2026-12-07T07:22:05.639Z"
     },
     "236": {
       "status": "SKIP",
       "detail": "unsupported:HOST_ERROR",
-      "at": "2026-11-14T05:28:41.699Z"
+      "at": "2026-12-07T07:22:05.674Z"
     },
     "237": {
       "status": "SKIP",
       "detail": "missing slots: containerId",
-      "at": "2026-11-14T05:28:41.699Z"
+      "at": "2026-12-07T07:22:05.676Z"
     },
     "238": {
       "status": "SKIP",
       "detail": "missing slots: containerId",
-      "at": "2026-11-14T05:28:41.700Z"
+      "at": "2026-12-07T07:22:05.678Z"
     },
     "239": {
       "status": "SKIP",
       "detail": "missing slots: containerId",
-      "at": "2026-11-14T05:28:41.700Z"
+      "at": "2026-12-07T07:22:05.678Z"
     },
     "240": {
-      "status": "FAIL",
-      "detail": "-32001:MCP error -32001: Request timed out",
-      "at": "2026-11-14T05:30:11.706Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:22:05.981Z"
     },
     "241": {
       "status": "FAIL",
-      "detail": "TIMEOUT:job timeout",
-      "at": "2026-11-14T05:33:11.861Z"
+      "detail": "DESTRUCTIVE_DISABLED:testOnly: chat title does not start with [ce-test]",
+      "at": "2026-12-07T07:22:07.743Z"
     },
     "242": {
-      "status": "FAIL",
-      "detail": "UNAUTHORIZED:delete INVALID_TOKEN",
-      "at": "2026-11-14T05:33:12.228Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:22:08.308Z"
     },
     "243": {
-      "status": "FAIL",
-      "detail": "HOST_ERROR:deepseek tab navigated away during chats.create (page reload / bfcache); result unknown",
-      "at": "2026-11-14T05:33:31.526Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:22:08.597Z"
     },
     "244": {
       "status": "FAIL",
-      "detail": "TIMEOUT:job timeout",
-      "at": "2026-11-14T05:36:32.250Z"
+      "detail": "ok:0 failed:1 DESTRUCTIVE_DISABLED",
+      "at": "2026-12-07T07:22:09.511Z"
     },
     "245": {
-      "status": "FAIL",
-      "detail": "NOT_FOUND:cached chat not found",
-      "at": "2026-11-14T05:36:32.297Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:22:09.547Z"
     },
     "246": {
       "status": "PASS",
       "detail": "",
-      "at": "2026-11-14T05:36:32.327Z"
+      "at": "2026-12-07T07:22:09.580Z"
     },
     "247": {
       "status": "PASS",
       "detail": "",
-      "at": "2026-11-14T05:36:32.355Z"
+      "at": "2026-12-07T07:22:09.615Z"
     },
     "248": {
       "status": "PASS",
       "detail": "",
-      "at": "2026-11-14T05:36:32.403Z"
+      "at": "2026-12-07T07:22:09.743Z"
     },
     "249": {
       "status": "PASS",
       "detail": "",
-      "at": "2026-11-14T05:36:33.379Z"
+      "at": "2026-12-07T07:22:09.798Z"
     },
     "250": {
-      "status": "FAIL",
-      "detail": "-32001:MCP error -32001: Request timed out",
-      "at": "2026-11-14T05:38:03.388Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:22:10.344Z"
     },
     "251": {
-      "status": "FAIL",
-      "detail": "-32001:MCP error -32001: Request timed out",
-      "at": "2026-11-14T05:39:33.405Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:22:16.387Z"
     },
     "252": {
       "status": "FAIL",
-      "detail": "-32001:MCP error -32001: Request timed out",
-      "at": "2026-11-14T05:41:03.418Z"
+      "detail": "HOST_ERROR:perplexity upgrade banner is not exhausted quota (send may still work)",
+      "at": "2026-12-07T07:22:16.867Z"
     },
     "253": {
-      "status": "FAIL",
-      "detail": "-32001:MCP error -32001: Request timed out",
-      "at": "2026-11-14T05:42:33.431Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:22:21.301Z"
     },
     "254": {
-      "status": "FAIL",
-      "detail": "-32001:MCP error -32001: Request timed out",
-      "at": "2026-11-14T05:44:03.441Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:22:21.991Z"
     },
     "255": {
-      "status": "FAIL",
-      "detail": "-32001:MCP error -32001: Request timed out",
-      "at": "2026-11-14T05:45:33.460Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:22:22.465Z"
     },
     "256": {
-      "status": "FAIL",
-      "detail": "-32001:MCP error -32001: Request timed out",
-      "at": "2026-11-14T05:47:03.469Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:22:22.954Z"
     },
     "257": {
-      "status": "FAIL",
-      "detail": "UNAUTHORIZED:thread not available via API",
-      "at": "2026-11-14T05:47:03.772Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:22:23.730Z"
     },
     "258": {
-      "status": "FAIL",
-      "detail": "-32001:MCP error -32001: Request timed out",
-      "at": "2026-11-14T05:50:03.757Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:22:24.208Z"
     },
     "259": {
-      "status": "FAIL",
-      "detail": "NOT_FOUND:cached chat not found",
-      "at": "2026-11-14T05:50:03.837Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:22:24.248Z"
     },
     "260": {
-      "status": "FAIL",
-      "detail": "NOT_FOUND:cached chat not found",
-      "at": "2026-11-14T05:50:03.863Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:22:24.289Z"
     },
     "261": {
-      "status": "FAIL",
-      "detail": "NOT_FOUND:cached chat not found",
-      "at": "2026-11-14T05:50:03.889Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:22:24.337Z"
     },
     "262": {
       "status": "PASS",
       "detail": "",
-      "at": "2026-11-14T05:50:03.914Z"
+      "at": "2026-12-07T07:22:24.379Z"
     },
     "263": {
       "status": "PASS",
       "detail": "",
-      "at": "2026-11-14T05:50:03.943Z"
+      "at": "2026-12-07T07:22:24.428Z"
     },
     "264": {
-      "status": "FAIL",
-      "detail": "TIMEOUT:job timeout",
-      "at": "2026-11-14T05:53:04.584Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:22:25.358Z"
     },
     "265": {
       "status": "PASS",
       "detail": "",
-      "at": "2026-11-14T05:53:04.667Z"
+      "at": "2026-12-07T07:22:25.407Z"
     },
     "266": {
       "status": "PASS",
       "detail": "",
-      "at": "2026-11-14T05:53:04.713Z"
+      "at": "2026-12-07T07:22:25.454Z"
     },
     "267": {
-      "status": "FAIL",
-      "detail": "TIMEOUT:job timeout",
-      "at": "2026-11-14T05:56:05.532Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:22:26.412Z"
     },
     "268": {
-      "status": "FAIL",
-      "detail": "TIMEOUT:job timeout",
-      "at": "2026-11-14T05:59:06.367Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:22:27.429Z"
     },
     "269": {
       "status": "PASS",
       "detail": "",
-      "at": "2026-11-14T05:59:06.478Z"
+      "at": "2026-12-07T07:22:27.513Z"
     },
     "270": {
       "status": "SKIP",
       "detail": "unsupported:HOST_ERROR",
-      "at": "2026-11-14T05:59:06.512Z"
+      "at": "2026-12-07T07:22:27.836Z"
     },
     "271": {
       "status": "SKIP",
       "detail": "missing slots: containerId",
-      "at": "2026-11-14T05:59:06.512Z"
+      "at": "2026-12-07T07:22:27.838Z"
     },
     "272": {
       "status": "SKIP",
       "detail": "missing slots: containerId",
-      "at": "2026-11-14T05:59:06.513Z"
+      "at": "2026-12-07T07:22:27.839Z"
     },
     "273": {
       "status": "SKIP",
       "detail": "missing slots: containerId",
-      "at": "2026-11-14T05:59:06.513Z"
+      "at": "2026-12-07T07:22:27.839Z"
     },
     "274": {
-      "status": "FAIL",
-      "detail": "RATE_LIMIT:Перейти на Pro",
-      "at": "2026-11-14T05:59:11.564Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:22:32.005Z"
     },
     "275": {
-      "status": "FAIL",
-      "detail": "TIMEOUT:job timeout",
-      "at": "2026-11-14T06:02:12.408Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:22:34.979Z"
     },
     "276": {
-      "status": "FAIL",
-      "detail": "-32001:MCP error -32001: Request timed out",
-      "at": "2026-11-14T06:03:42.428Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:22:36.363Z"
     },
     "277": {
-      "status": "FAIL",
-      "detail": "RATE_LIMIT:Перейти на Pro",
-      "at": "2026-11-14T06:03:45.927Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:22:39.729Z"
     },
     "278": {
-      "status": "FAIL",
-      "detail": "TIMEOUT:job timeout",
-      "at": "2026-11-14T06:06:46.725Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:22:43.040Z"
     },
     "279": {
-      "status": "FAIL",
-      "detail": "NOT_FOUND:cached chat not found",
-      "at": "2026-11-14T06:06:46.783Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:22:43.087Z"
     },
     "280": {
       "status": "PASS",
       "detail": "",
-      "at": "2026-11-14T06:06:46.812Z"
+      "at": "2026-12-07T07:22:43.128Z"
     },
     "281": {
-      "status": "FAIL",
-      "detail": "-32001:MCP error -32001: Request timed out",
-      "at": "2026-11-14T06:07:46.815Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:22:43.186Z"
     },
     "282": {
       "status": "PASS",
       "detail": "",
-      "at": "2026-11-14T06:07:46.906Z"
+      "at": "2026-12-07T07:22:43.230Z"
     },
     "283": {
       "status": "PASS",
       "detail": "",
-      "at": "2026-11-14T06:07:46.977Z"
+      "at": "2026-12-07T07:22:43.272Z"
     },
     "284": {
-      "status": "FAIL",
-      "detail": "-32001:MCP error -32001: Request timed out",
-      "at": "2026-11-14T06:09:16.985Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:22:43.322Z"
     },
     "285": {
       "status": "FAIL",
-      "detail": "-32001:MCP error -32001: Request timed out",
-      "at": "2026-11-14T06:10:46.991Z"
+      "detail": "HOST_ERROR:Kimi chatId timeout",
+      "at": "2026-12-07T07:24:43.609Z"
     },
     "286": {
       "status": "FAIL",
-      "detail": "-32001:MCP error -32001: Request timed out",
-      "at": "2026-11-14T06:12:17.004Z"
+      "detail": "missing slots: chatId",
+      "at": "2026-12-07T07:24:43.619Z"
     },
     "287": {
       "status": "FAIL",
-      "detail": "-32001:MCP error -32001: Request timed out",
-      "at": "2026-11-14T06:13:47.016Z"
+      "detail": "missing slots: chatId",
+      "at": "2026-12-07T07:24:43.619Z"
     },
     "288": {
       "status": "FAIL",
-      "detail": "-32001:MCP error -32001: Request timed out",
-      "at": "2026-11-14T06:15:17.025Z"
+      "detail": "missing slots: chatId",
+      "at": "2026-12-07T07:24:43.625Z"
     },
     "289": {
-      "status": "PASS",
-      "detail": "",
-      "at": "2026-11-14T06:15:18.078Z"
+      "status": "FAIL",
+      "detail": "missing slots: chatId",
+      "at": "2026-12-07T07:24:43.627Z"
     },
     "290": {
-      "status": "PASS",
-      "detail": "",
-      "at": "2026-11-14T06:15:19.046Z"
+      "status": "FAIL",
+      "detail": "missing slots: chatId",
+      "at": "2026-12-07T07:24:43.628Z"
     },
     "291": {
       "status": "FAIL",
-      "detail": "-32001:MCP error -32001: Request timed out",
-      "at": "2026-11-14T06:18:19.053Z"
+      "detail": "missing slots: chatId",
+      "at": "2026-12-07T07:24:43.630Z"
     },
     "292": {
-      "status": "PASS",
-      "detail": "",
-      "at": "2026-11-14T06:18:20.053Z"
+      "status": "FAIL",
+      "detail": "missing slots: chatId",
+      "at": "2026-12-07T07:24:43.634Z"
     },
     "293": {
-      "status": "PASS",
-      "detail": "",
-      "at": "2026-11-14T06:18:20.100Z"
+      "status": "FAIL",
+      "detail": "missing slots: cacheId",
+      "at": "2026-12-07T07:24:43.634Z"
     },
     "294": {
-      "status": "PASS",
-      "detail": "",
-      "at": "2026-11-14T06:18:20.130Z"
+      "status": "FAIL",
+      "detail": "missing slots: cacheId",
+      "at": "2026-12-07T07:24:43.634Z"
     },
     "295": {
       "status": "FAIL",
-      "detail": "NOT_FOUND:cache block not found at turnIndex 0",
-      "at": "2026-11-14T06:18:20.158Z"
+      "detail": "missing slots: cacheId",
+      "at": "2026-12-07T07:24:43.635Z"
     },
     "296": {
-      "status": "PASS",
-      "detail": "",
-      "at": "2026-11-14T06:18:20.186Z"
+      "status": "FAIL",
+      "detail": "missing slots: chatId",
+      "at": "2026-12-07T07:24:43.635Z"
     },
     "297": {
       "status": "PASS",
       "detail": "",
-      "at": "2026-11-14T06:18:20.213Z"
+      "at": "2026-12-07T07:24:43.698Z"
     },
     "298": {
       "status": "FAIL",
-      "detail": "TIMEOUT:job timeout",
-      "at": "2026-11-14T06:21:20.277Z"
+      "detail": "missing slots: chatId",
+      "at": "2026-12-07T07:24:43.699Z"
     },
     "299": {
       "status": "PASS",
       "detail": "",
-      "at": "2026-11-14T06:21:20.326Z"
+      "at": "2026-12-07T07:24:43.748Z"
     },
     "300": {
       "status": "PASS",
       "detail": "",
-      "at": "2026-11-14T06:21:20.359Z"
+      "at": "2026-12-07T07:24:43.810Z"
     },
     "301": {
       "status": "FAIL",
-      "detail": "TIMEOUT:job timeout",
-      "at": "2026-11-14T06:24:20.668Z"
+      "detail": "missing slots: chatId",
+      "at": "2026-12-07T07:24:43.810Z"
     },
     "302": {
       "status": "FAIL",
-      "detail": "TIMEOUT:job timeout",
-      "at": "2026-11-14T06:27:20.763Z"
+      "detail": "missing slots: chatId",
+      "at": "2026-12-07T07:24:43.810Z"
     },
     "303": {
       "status": "PASS",
       "detail": "",
-      "at": "2026-11-14T06:27:20.827Z"
+      "at": "2026-12-07T07:24:43.868Z"
     },
     "304": {
       "status": "SKIP",
       "detail": "unsupported:HOST_ERROR",
-      "at": "2026-11-14T06:27:20.865Z"
+      "at": "2026-12-07T07:24:43.911Z"
     },
     "305": {
       "status": "SKIP",
       "detail": "missing slots: containerId",
-      "at": "2026-11-14T06:27:20.866Z"
+      "at": "2026-12-07T07:24:43.911Z"
     },
     "306": {
       "status": "SKIP",
-      "detail": "missing slots: containerId",
-      "at": "2026-11-14T06:27:20.867Z"
+      "detail": "missing slots: chatId,containerId",
+      "at": "2026-12-07T07:24:43.912Z"
     },
     "307": {
       "status": "SKIP",
       "detail": "missing slots: containerId",
-      "at": "2026-11-14T06:27:20.868Z"
+      "at": "2026-12-07T07:24:43.912Z"
     },
     "308": {
       "status": "FAIL",
-      "detail": "-32001:MCP error -32001: Request timed out",
-      "at": "2026-11-14T06:28:50.872Z"
+      "detail": "HOST_ERROR:Kimi chatId timeout",
+      "at": "2026-12-07T07:26:44.221Z"
     },
     "309": {
       "status": "FAIL",
-      "detail": "TIMEOUT:job timeout",
-      "at": "2026-11-14T06:31:51.237Z"
+      "detail": "missing slots: chatId2",
+      "at": "2026-12-07T07:26:44.224Z"
     },
     "310": {
       "status": "FAIL",
-      "detail": "HOST_ERROR:Kimi delete unavailable — ChatService/UI delete not found for: f3f1c1a3-6b74-44c1-9980-602a1b056d05",
-      "at": "2026-11-14T06:31:53.728Z"
+      "detail": "missing slots: chatId",
+      "at": "2026-12-07T07:26:44.225Z"
     },
     "311": {
       "status": "FAIL",
-      "detail": "-32001:MCP error -32001: Request timed out",
-      "at": "2026-11-14T06:33:23.735Z"
+      "detail": "HOST_ERROR:Kimi chatId timeout",
+      "at": "2026-12-07T07:28:44.496Z"
     },
     "312": {
       "status": "FAIL",
-      "detail": "TIMEOUT:job timeout",
-      "at": "2026-11-14T06:36:23.925Z"
+      "detail": "missing slots: chatId3",
+      "at": "2026-12-07T07:28:44.500Z"
     },
     "313": {
-      "status": "PASS",
-      "detail": "",
-      "at": "2026-11-14T06:36:23.989Z"
+      "status": "SKIP",
+      "detail": "missing slots: cacheId",
+      "at": "2026-12-07T07:28:44.500Z"
     },
     "314": {
       "status": "PASS",
       "detail": "",
-      "at": "2026-11-14T06:36:24.021Z"
+      "at": "2026-12-07T07:28:44.567Z"
     },
     "315": {
-      "status": "FAIL",
-      "detail": "-32001:MCP error -32001: Request timed out",
-      "at": "2026-11-14T06:37:24.029Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:28:44.643Z"
     },
     "316": {
       "status": "PASS",
       "detail": "",
-      "at": "2026-11-14T06:37:24.124Z"
+      "at": "2026-12-07T07:28:44.798Z"
     },
     "317": {
       "status": "PASS",
       "detail": "",
-      "at": "2026-11-14T06:37:25.465Z"
+      "at": "2026-12-07T07:28:44.860Z"
     },
     "318": {
-      "status": "FAIL",
-      "detail": "-32001:MCP error -32001: Request timed out",
-      "at": "2026-11-14T06:38:55.471Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:28:47.768Z"
     },
     "319": {
-      "status": "FAIL",
-      "detail": "-32001:MCP error -32001: Request timed out",
-      "at": "2026-11-14T06:40:25.486Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:29:32.725Z"
     },
     "320": {
       "status": "PASS",
       "detail": "",
-      "at": "2026-11-14T06:40:26.000Z"
+      "at": "2026-12-07T07:30:11.635Z"
     },
     "321": {
       "status": "FAIL",
-      "detail": "-32001:MCP error -32001: Request timed out",
-      "at": "2026-11-14T06:41:56.011Z"
+      "detail": "TIMEOUT:chat_ask wait timed out",
+      "at": "2026-12-07T07:31:56.750Z"
     },
     "322": {
-      "status": "FAIL",
-      "detail": "-32001:MCP error -32001: Request timed out",
-      "at": "2026-11-14T06:43:26.017Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:31:57.322Z"
     },
     "323": {
-      "status": "FAIL",
-      "detail": "NOT_FOUND:conversation not found: f3f1c1a3-6b74-44c1-9980-602a1b056d05",
-      "at": "2026-11-14T06:43:26.399Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:31:58.223Z"
     },
     "324": {
-      "status": "FAIL",
-      "detail": "-32001:MCP error -32001: Request timed out",
-      "at": "2026-11-14T06:44:56.404Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:31:58.866Z"
     },
     "325": {
-      "status": "FAIL",
-      "detail": "-32001:MCP error -32001: Request timed out",
-      "at": "2026-11-14T06:47:56.413Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:31:59.696Z"
     },
     "326": {
-      "status": "FAIL",
-      "detail": "NOT_FOUND:conversation not found: f3f1c1a3-6b74-44c1-9980-602a1b056d05",
-      "at": "2026-11-14T06:47:57.439Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:32:00.769Z"
     },
     "327": {
-      "status": "FAIL",
-      "detail": "NOT_FOUND:cached chat not found",
-      "at": "2026-11-14T06:47:57.469Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:32:00.895Z"
     },
     "328": {
-      "status": "FAIL",
-      "detail": "NOT_FOUND:cached chat not found",
-      "at": "2026-11-14T06:47:57.498Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:32:00.977Z"
     },
     "329": {
-      "status": "FAIL",
-      "detail": "NOT_FOUND:cached chat not found",
-      "at": "2026-11-14T06:47:57.527Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:32:01.054Z"
     },
     "330": {
       "status": "PASS",
       "detail": "",
-      "at": "2026-11-14T06:47:57.558Z"
+      "at": "2026-12-07T07:32:01.132Z"
     },
     "331": {
       "status": "PASS",
       "detail": "",
-      "at": "2026-11-14T06:47:57.586Z"
+      "at": "2026-12-07T07:32:01.237Z"
     },
     "332": {
-      "status": "FAIL",
-      "detail": "TIMEOUT:job timeout",
-      "at": "2026-11-14T06:50:58.160Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:32:07.564Z"
     },
     "333": {
       "status": "PASS",
       "detail": "",
-      "at": "2026-11-14T06:50:58.212Z"
+      "at": "2026-12-07T07:32:07.686Z"
     },
     "334": {
       "status": "PASS",
       "detail": "",
-      "at": "2026-11-14T06:50:58.247Z"
+      "at": "2026-12-07T07:32:07.785Z"
     },
     "335": {
-      "status": "FAIL",
-      "detail": "TIMEOUT:job timeout",
-      "at": "2026-11-14T06:53:58.457Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:32:08.785Z"
     },
     "336": {
-      "status": "FAIL",
-      "detail": "TIMEOUT:job timeout",
-      "at": "2026-11-14T06:56:58.893Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:32:10.419Z"
     },
     "337": {
       "status": "PASS",
       "detail": "",
-      "at": "2026-11-14T06:56:58.932Z"
+      "at": "2026-12-07T07:32:12.978Z"
     },
     "338": {
       "status": "SKIP",
       "detail": "unsupported:HOST_ERROR",
-      "at": "2026-11-14T06:56:58.966Z"
+      "at": "2026-12-07T07:32:13.208Z"
     },
     "339": {
       "status": "SKIP",
       "detail": "missing slots: containerId",
-      "at": "2026-11-14T06:56:58.967Z"
+      "at": "2026-12-07T07:32:13.219Z"
     },
     "340": {
       "status": "SKIP",
       "detail": "missing slots: containerId",
-      "at": "2026-11-14T06:56:58.967Z"
+      "at": "2026-12-07T07:32:13.234Z"
     },
     "341": {
       "status": "SKIP",
       "detail": "missing slots: containerId",
-      "at": "2026-11-14T06:56:58.968Z"
+      "at": "2026-12-07T07:32:13.235Z"
     },
     "342": {
       "status": "FAIL",
-      "detail": "-32001:MCP error -32001: Request timed out",
-      "at": "2026-11-14T06:58:28.974Z"
+      "detail": "HOST_ERROR:Z.ai chatId timeout",
+      "at": "2026-12-07T07:34:16.823Z"
     },
     "343": {
       "status": "FAIL",
-      "detail": "TIMEOUT:job timeout",
-      "at": "2026-11-14T07:01:29.339Z"
+      "detail": "missing slots: chatId2",
+      "at": "2026-12-07T07:34:17.103Z"
     },
     "344": {
-      "status": "FAIL",
-      "detail": "-32001:MCP error -32001: Request timed out",
-      "at": "2026-11-14T07:02:59.356Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:34:19.586Z"
     },
     "345": {
       "status": "FAIL",
-      "detail": "-32001:MCP error -32001: Request timed out",
-      "at": "2026-11-14T07:04:29.380Z"
+      "detail": "HOST_ERROR:Z.ai chatId timeout",
+      "at": "2026-12-07T07:36:27.712Z"
     },
     "346": {
       "status": "FAIL",
-      "detail": "TIMEOUT:job timeout",
-      "at": "2026-11-14T07:07:30.098Z"
+      "detail": "missing slots: chatId3",
+      "at": "2026-12-07T07:36:27.735Z"
     },
     "347": {
       "status": "PASS",
       "detail": "",
-      "at": "2026-11-14T07:07:30.364Z"
+      "at": "2026-12-07T07:36:27.921Z"
     },
     "348": {
       "status": "PASS",
       "detail": "",
-      "at": "2026-11-14T07:07:30.802Z"
+      "at": "2026-12-07T07:36:28.085Z"
     },
     "349": {
-      "status": "FAIL",
-      "detail": "-32001:MCP error -32001: Request timed out",
-      "at": "2026-11-14T07:08:30.794Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:36:28.129Z"
     },
     "350": {
       "status": "PASS",
       "detail": "",
-      "at": "2026-11-14T07:08:31.753Z"
+      "at": "2026-12-07T07:36:28.185Z"
     },
     "351": {
       "status": "PASS",
       "detail": "",
-      "at": "2026-11-14T07:08:38.351Z"
+      "at": "2026-12-07T07:36:28.238Z"
     },
     "352": {
-      "status": "FAIL",
-      "detail": "-32001:MCP error -32001: Request timed out",
-      "at": "2026-11-14T07:10:08.383Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:36:29.160Z"
     },
     "353": {
-      "status": "FAIL",
-      "detail": "UNAUTHORIZED:MiniMax Agent requires sign-in",
-      "at": "2026-11-14T07:10:09.299Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:37:26.549Z"
     },
     "354": {
-      "status": "FAIL",
-      "detail": "UNAUTHORIZED:MiniMax Agent requires sign-in",
-      "at": "2026-11-14T07:10:09.590Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:38:32.549Z"
     },
     "355": {
-      "status": "FAIL",
-      "detail": "-32001:MCP error -32001: Request timed out",
-      "at": "2026-11-14T07:11:39.607Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:38:43.217Z"
     },
     "356": {
-      "status": "FAIL",
-      "detail": "UNAUTHORIZED:MiniMax Agent requires sign-in",
-      "at": "2026-11-14T07:11:40.437Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:38:43.973Z"
     },
     "357": {
-      "status": "FAIL",
-      "detail": "-32001:MCP error -32001: Request timed out",
-      "at": "2026-11-14T07:13:10.470Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:38:44.809Z"
     },
     "358": {
-      "status": "FAIL",
-      "detail": "UNAUTHORIZED:MiniMax Agent requires sign-in",
-      "at": "2026-11-14T07:13:11.084Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:38:45.714Z"
     },
     "359": {
       "status": "PASS",
       "detail": "",
-      "at": "2026-11-14T07:13:15.965Z"
+      "at": "2026-12-07T07:38:46.714Z"
     },
     "360": {
-      "status": "FAIL",
-      "detail": "-32001:MCP error -32001: Request timed out",
-      "at": "2026-11-14T07:16:15.977Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:38:47.667Z"
     },
     "361": {
-      "status": "FAIL",
-      "detail": "NOT_FOUND:cached chat not found",
-      "at": "2026-11-14T07:16:16.490Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:38:47.733Z"
     },
     "362": {
-      "status": "FAIL",
-      "detail": "NOT_FOUND:cached chat not found",
-      "at": "2026-11-14T07:16:17.156Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:38:47.783Z"
     },
     "363": {
-      "status": "FAIL",
-      "detail": "NOT_FOUND:cached chat not found",
-      "at": "2026-11-14T07:16:17.551Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:38:47.842Z"
     },
     "364": {
       "status": "PASS",
       "detail": "",
-      "at": "2026-11-14T07:16:17.779Z"
+      "at": "2026-12-07T07:38:47.897Z"
     },
     "365": {
       "status": "PASS",
       "detail": "",
-      "at": "2026-11-14T07:16:18.046Z"
+      "at": "2026-12-07T07:38:47.940Z"
     },
     "366": {
-      "status": "FAIL",
-      "detail": "ok:0 failed:1 UNAUTHORIZED",
-      "at": "2026-11-14T07:16:19.881Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:38:49.819Z"
     },
     "367": {
       "status": "PASS",
       "detail": "",
-      "at": "2026-11-14T07:16:20.388Z"
+      "at": "2026-12-07T07:38:49.883Z"
     },
     "368": {
       "status": "PASS",
       "detail": "",
-      "at": "2026-11-14T07:16:20.698Z"
+      "at": "2026-12-07T07:38:49.972Z"
     },
     "369": {
-      "status": "FAIL",
-      "detail": "UNAUTHORIZED:MiniMax Agent requires sign-in",
-      "at": "2026-11-14T07:16:22.444Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:38:50.940Z"
     },
     "370": {
       "status": "PASS",
       "detail": "",
-      "at": "2026-11-14T07:16:29.613Z"
+      "at": "2026-12-07T07:38:52.699Z"
     },
     "371": {
       "status": "PASS",
       "detail": "",
-      "at": "2026-11-14T07:16:30.211Z"
+      "at": "2026-12-07T07:38:52.741Z"
     },
     "372": {
       "status": "SKIP",
       "detail": "unsupported:HOST_ERROR",
-      "at": "2026-11-14T07:16:30.423Z"
+      "at": "2026-12-07T07:38:52.853Z"
     },
     "373": {
       "status": "SKIP",
       "detail": "missing slots: containerId",
-      "at": "2026-11-14T07:16:30.429Z"
+      "at": "2026-12-07T07:38:52.858Z"
     },
     "374": {
       "status": "SKIP",
       "detail": "missing slots: containerId",
-      "at": "2026-11-14T07:16:30.434Z"
+      "at": "2026-12-07T07:38:52.862Z"
     },
     "375": {
       "status": "SKIP",
       "detail": "missing slots: containerId",
-      "at": "2026-11-14T07:16:30.439Z"
+      "at": "2026-12-07T07:38:52.863Z"
     },
     "376": {
       "status": "FAIL",
-      "detail": "UNAUTHORIZED:MiniMax Agent requires sign-in",
-      "at": "2026-11-14T07:16:30.668Z"
+      "detail": "-32001:MCP error -32001: Request timed out",
+      "at": "2026-12-07T07:42:02.928Z"
     },
     "377": {
       "status": "FAIL",
-      "detail": "DESTRUCTIVE_DISABLED:testOnly: chat title does not start with [ce-test]",
-      "at": "2026-11-14T07:16:36.817Z"
+      "detail": "missing slots: chatId2",
+      "at": "2026-12-07T07:42:02.944Z"
     },
     "378": {
-      "status": "FAIL",
-      "detail": "UNAUTHORIZED:MiniMax Agent requires sign-in",
-      "at": "2026-11-14T07:16:37.215Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:42:06.603Z"
     },
     "379": {
       "status": "FAIL",
-      "detail": "UNAUTHORIZED:MiniMax Agent requires sign-in",
-      "at": "2026-11-14T07:16:37.459Z"
+      "detail": "-32001:MCP error -32001: Request timed out",
+      "at": "2026-12-07T07:45:16.628Z"
     },
     "380": {
       "status": "FAIL",
-      "detail": "ok:0 failed:1 DESTRUCTIVE_DISABLED",
-      "at": "2026-11-14T07:16:43.708Z"
+      "detail": "missing slots: chatId3",
+      "at": "2026-12-07T07:45:16.635Z"
     },
     "381": {
-      "status": "FAIL",
-      "detail": "NOT_FOUND:cached chat not found",
-      "at": "2026-11-14T07:16:44.095Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:45:16.815Z"
     },
     "382": {
       "status": "PASS",
       "detail": "",
-      "at": "2026-11-14T07:16:44.306Z"
+      "at": "2026-12-07T07:45:16.856Z"
     },
     "383": {
       "status": "PASS",
       "detail": "",
-      "at": "2026-11-14T07:16:44.533Z"
+      "at": "2026-12-07T07:45:16.899Z"
     },
     "001": {
       "status": "PASS",
       "detail": "",
-      "at": "2026-11-14T02:28:42.851Z"
+      "at": "2026-12-07T07:10:03.127Z"
     },
     "002": {
       "status": "PASS",
       "detail": "",
-      "at": "2026-11-14T02:28:42.914Z"
+      "at": "2026-12-07T07:10:03.174Z"
     },
     "003": {
       "status": "PASS",
       "detail": "",
-      "at": "2026-11-14T02:28:42.944Z"
+      "at": "2026-12-07T07:10:03.209Z"
     },
     "004": {
       "status": "PASS",
       "detail": "schema ok",
-      "at": "2026-11-14T02:28:43.007Z"
+      "at": "2026-12-07T07:10:03.250Z"
     },
     "005": {
       "status": "SKIP",
       "detail": "no online empty-platforms browser",
-      "at": "2026-11-14T02:28:43.068Z"
+      "at": "2026-12-07T07:10:03.323Z"
     },
     "006": {
       "status": "PASS",
       "detail": "ok:0 DESTRUCTIVE_DISABLED",
-      "at": "2026-11-14T02:30:44.531Z"
+      "at": "2026-12-07T07:10:04.562Z"
     },
     "007": {
       "status": "SKIP",
       "detail": "wire-filtered",
-      "at": "2026-11-14T02:30:44.532Z"
+      "at": "2026-12-07T07:10:04.562Z"
     },
     "008": {
       "status": "PASS",
       "detail": "",
-      "at": "2026-11-14T02:30:44.564Z"
+      "at": "2026-12-07T07:10:04.602Z"
     },
     "009": {
       "status": "PASS",
       "detail": "",
-      "at": "2026-11-14T02:30:44.599Z"
+      "at": "2026-12-07T07:10:04.643Z"
     },
     "010": {
       "status": "PASS",
       "detail": "",
-      "at": "2026-11-14T02:30:44.659Z"
+      "at": "2026-12-07T07:10:04.710Z"
     },
     "011": {
       "status": "PASS",
       "detail": "",
-      "at": "2026-11-14T02:30:44.693Z"
+      "at": "2026-12-07T07:10:04.756Z"
     },
     "012": {
-      "status": "FAIL",
-      "detail": "-32001:MCP error -32001: Request timed out",
-      "at": "2026-11-14T02:33:41.974Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:10:06.078Z"
     },
     "013": {
       "status": "PASS",
       "detail": "",
-      "at": "2026-11-14T02:33:44.362Z"
+      "at": "2026-12-07T07:10:09.673Z"
     },
     "014": {
       "status": "PASS",
       "detail": "",
-      "at": "2026-11-14T02:33:51.344Z"
+      "at": "2026-12-07T07:10:12.820Z"
     },
     "015": {
-      "status": "FAIL",
-      "detail": "-32001:MCP error -32001: Request timed out",
-      "at": "2026-11-14T02:35:21.349Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:10:26.331Z"
     },
     "016": {
-      "status": "FAIL",
-      "detail": "-32001:MCP error -32001: Request timed out",
-      "at": "2026-11-14T02:36:51.359Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:10:27.434Z"
     },
     "017": {
-      "status": "FAIL",
-      "detail": "-32001:MCP error -32001: Request timed out",
-      "at": "2026-11-14T02:38:21.369Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:10:28.297Z"
     },
     "018": {
-      "status": "FAIL",
-      "detail": "-32001:MCP error -32001: Request timed out",
-      "at": "2026-11-14T02:39:51.398Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:10:29.653Z"
     },
     "019": {
-      "status": "FAIL",
-      "detail": "-32001:MCP error -32001: Request timed out",
-      "at": "2026-11-14T02:42:51.404Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:10:31.097Z"
     },
     "020": {
-      "status": "FAIL",
-      "detail": "NOT_BOUND:browser disconnected",
-      "at": "2026-11-14T02:43:44.663Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:10:31.990Z"
     },
     "021": {
-      "status": "FAIL",
-      "detail": "missing slots: cacheId",
-      "at": "2026-11-14T02:43:44.664Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:10:32.036Z"
     },
     "022": {
-      "status": "FAIL",
-      "detail": "missing slots: cacheId",
-      "at": "2026-11-14T02:43:44.664Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:10:32.110Z"
     },
     "023": {
-      "status": "FAIL",
-      "detail": "missing slots: cacheId",
-      "at": "2026-11-14T02:43:44.664Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:10:32.179Z"
     },
     "024": {
       "status": "PASS",
       "detail": "",
-      "at": "2026-11-14T02:43:44.717Z"
+      "at": "2026-12-07T07:10:32.230Z"
     },
     "025": {
       "status": "PASS",
       "detail": "",
-      "at": "2026-11-14T02:43:44.748Z"
+      "at": "2026-12-07T07:10:32.272Z"
     },
     "026": {
-      "status": "FAIL",
-      "detail": "TIMEOUT:job timeout",
-      "at": "2026-11-14T02:46:45.188Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:10:34.023Z"
     },
     "027": {
       "status": "PASS",
       "detail": "",
-      "at": "2026-11-14T02:46:45.218Z"
+      "at": "2026-12-07T07:10:34.056Z"
     },
     "028": {
       "status": "PASS",
       "detail": "",
-      "at": "2026-11-14T02:46:45.262Z"
+      "at": "2026-12-07T07:10:34.089Z"
     },
     "029": {
-      "status": "FAIL",
-      "detail": "TIMEOUT:job timeout",
-      "at": "2026-11-14T02:49:45.431Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:10:35.836Z"
     },
     "030": {
-      "status": "FAIL",
-      "detail": "TIMEOUT:job timeout",
-      "at": "2026-11-14T02:52:45.829Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:10:37.581Z"
     },
     "031": {
       "status": "PASS",
       "detail": "",
-      "at": "2026-11-14T02:52:46.136Z"
+      "at": "2026-12-07T07:10:38.130Z"
     },
     "032": {
-      "status": "SKIP",
-      "detail": "unsupported:-32001",
-      "at": "2026-11-14T02:53:46.142Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:10:41.674Z"
     },
     "033": {
-      "status": "SKIP",
-      "detail": "missing slots: containerId",
-      "at": "2026-11-14T02:53:46.144Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:10:43.035Z"
     },
     "034": {
-      "status": "SKIP",
-      "detail": "missing slots: containerId",
-      "at": "2026-11-14T02:53:46.144Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:10:45.195Z"
     },
     "035": {
-      "status": "SKIP",
-      "detail": "missing slots: containerId",
-      "at": "2026-11-14T02:53:46.145Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:10:48.446Z"
     },
     "036": {
-      "status": "FAIL",
-      "detail": "HOST_ERROR:ChatGPT submit failed",
-      "at": "2026-11-14T02:53:56.860Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:10:51.823Z"
     },
     "037": {
-      "status": "FAIL",
-      "detail": "missing slots: chatId2",
-      "at": "2026-11-14T02:53:56.863Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:10:55.415Z"
     },
     "038": {
       "status": "FAIL",
-      "detail": "-32001:MCP error -32001: Request timed out",
-      "at": "2026-11-14T02:55:26.843Z"
+      "detail": "NOT_FOUND:conversation not found: 6b165bcf-1560-83ed-9994-e049e2c62baa",
+      "at": "2026-12-07T07:10:56.580Z"
     },
     "039": {
-      "status": "FAIL",
-      "detail": "-32001:MCP error -32001: Request timed out",
-      "at": "2026-11-14T02:56:56.851Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:10:59.407Z"
     },
     "040": {
-      "status": "FAIL",
-      "detail": "missing slots: chatId3",
-      "at": "2026-11-14T02:56:56.858Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:11:03.765Z"
     },
     "041": {
-      "status": "SKIP",
-      "detail": "missing slots: cacheId",
-      "at": "2026-11-14T02:56:56.859Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:11:03.809Z"
     },
     "042": {
       "status": "PASS",
       "detail": "",
-      "at": "2026-11-14T02:56:56.937Z"
+      "at": "2026-12-07T07:11:03.847Z"
     },
     "043": {
       "status": "PASS",
       "detail": "",
-      "at": "2026-11-14T02:56:56.968Z"
+      "at": "2026-12-07T07:11:03.921Z"
     },
     "044": {
       "status": "PASS",
       "detail": "",
-      "at": "2026-11-14T02:56:58.037Z"
+      "at": "2026-12-07T07:11:04.201Z"
     },
     "045": {
       "status": "PASS",
       "detail": "",
-      "at": "2026-11-14T02:56:58.090Z"
+      "at": "2026-12-07T07:11:04.251Z"
     },
     "046": {
-      "status": "FAIL",
-      "detail": "-32001:MCP error -32001: Request timed out",
-      "at": "2026-11-14T02:58:28.095Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:11:05.106Z"
     },
     "047": {
       "status": "PASS",
       "detail": "",
-      "at": "2026-11-14T02:58:30.051Z"
+      "at": "2026-12-07T07:11:06.980Z"
     },
     "048": {
       "status": "PASS",
       "detail": "",
-      "at": "2026-11-14T02:58:35.160Z"
+      "at": "2026-12-07T07:11:17.136Z"
     },
     "049": {
-      "status": "FAIL",
-      "detail": "-32001:MCP error -32001: Request timed out",
-      "at": "2026-11-14T03:00:05.167Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:11:25.862Z"
     },
     "050": {
-      "status": "FAIL",
-      "detail": "-32001:MCP error -32001: Request timed out",
-      "at": "2026-11-14T03:01:35.179Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:11:27.928Z"
     },
     "051": {
-      "status": "FAIL",
-      "detail": "-32001:MCP error -32001: Request timed out",
-      "at": "2026-11-14T03:03:05.191Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:11:28.992Z"
     },
     "052": {
-      "status": "FAIL",
-      "detail": "-32001:MCP error -32001: Request timed out",
-      "at": "2026-11-14T03:04:35.201Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:11:30.202Z"
     },
     "053": {
-      "status": "FAIL",
-      "detail": "NOT_FOUND:conversation not found: c8553c19-d4ee-4c56-8778-fbe8fe230fcb",
-      "at": "2026-11-14T03:04:35.567Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:11:31.414Z"
     },
     "054": {
-      "status": "FAIL",
-      "detail": "NOT_FOUND:conversation not found: c8553c19-d4ee-4c56-8778-fbe8fe230fcb",
-      "at": "2026-11-14T03:04:35.831Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:11:32.368Z"
     },
     "055": {
-      "status": "FAIL",
-      "detail": "missing slots: cacheId",
-      "at": "2026-11-14T03:04:35.832Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:11:32.404Z"
     },
     "056": {
-      "status": "FAIL",
-      "detail": "missing slots: cacheId",
-      "at": "2026-11-14T03:04:35.832Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:11:32.438Z"
     },
     "057": {
-      "status": "FAIL",
-      "detail": "missing slots: cacheId",
-      "at": "2026-11-14T03:04:35.832Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:11:32.489Z"
     },
     "058": {
       "status": "PASS",
       "detail": "",
-      "at": "2026-11-14T03:04:35.868Z"
+      "at": "2026-12-07T07:11:32.529Z"
     },
     "059": {
       "status": "PASS",
       "detail": "",
-      "at": "2026-11-14T03:04:35.896Z"
+      "at": "2026-12-07T07:11:32.566Z"
     },
     "060": {
-      "status": "FAIL",
-      "detail": "TIMEOUT:job timeout",
-      "at": "2026-11-14T03:07:35.977Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:11:34.358Z"
     },
     "061": {
       "status": "PASS",
       "detail": "",
-      "at": "2026-11-14T03:07:36.032Z"
+      "at": "2026-12-07T07:11:34.394Z"
     },
     "062": {
       "status": "PASS",
       "detail": "",
-      "at": "2026-11-14T03:07:36.064Z"
+      "at": "2026-12-07T07:11:34.465Z"
     },
     "063": {
-      "status": "FAIL",
-      "detail": "TIMEOUT:job timeout",
-      "at": "2026-11-14T03:10:36.758Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:11:36.239Z"
     },
     "064": {
-      "status": "FAIL",
-      "detail": "TIMEOUT:job timeout",
-      "at": "2026-11-14T03:13:37.614Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:11:38.000Z"
     },
     "065": {
-      "status": "SKIP",
-      "detail": "unsupported:-32001",
-      "at": "2026-11-14T03:14:02.622Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:11:38.294Z"
     },
     "066": {
       "status": "SKIP",
       "detail": "unsupported:HOST_ERROR",
-      "at": "2026-11-14T03:14:18.958Z"
+      "at": "2026-12-07T07:11:55.369Z"
     },
     "067": {
       "status": "SKIP",
       "detail": "missing slots: containerId",
-      "at": "2026-11-14T03:14:18.959Z"
+      "at": "2026-12-07T07:11:55.371Z"
     },
     "068": {
       "status": "SKIP",
       "detail": "missing slots: containerId",
-      "at": "2026-11-14T03:14:18.959Z"
+      "at": "2026-12-07T07:11:55.374Z"
     },
     "069": {
       "status": "SKIP",
       "detail": "missing slots: containerId",
-      "at": "2026-11-14T03:14:18.960Z"
+      "at": "2026-12-07T07:11:55.374Z"
     },
     "070": {
       "status": "PASS",
       "detail": "",
-      "at": "2026-11-14T03:14:20.293Z"
+      "at": "2026-12-07T07:11:57.099Z"
     },
     "071": {
-      "status": "FAIL",
-      "detail": "TIMEOUT:job timeout",
-      "at": "2026-11-14T03:17:20.390Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:11:58.932Z"
     },
     "072": {
-      "status": "FAIL",
-      "detail": "-32001:MCP error -32001: Request timed out",
-      "at": "2026-11-14T03:18:50.401Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:11:59.671Z"
     },
     "073": {
       "status": "PASS",
       "detail": "",
-      "at": "2026-11-14T03:18:52.113Z"
+      "at": "2026-12-07T07:12:01.533Z"
     },
     "074": {
-      "status": "FAIL",
-      "detail": "TIMEOUT:job timeout",
-      "at": "2026-11-14T03:21:52.161Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:12:03.734Z"
     },
     "075": {
-      "status": "SKIP",
-      "detail": "missing slots: cacheId",
-      "at": "2026-11-14T03:21:52.166Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:12:03.799Z"
     },
     "076": {
       "status": "PASS",
       "detail": "",
-      "at": "2026-11-14T03:21:52.219Z"
+      "at": "2026-12-07T07:12:03.837Z"
     },
     "077": {
       "status": "PASS",
       "detail": "",
-      "at": "2026-11-14T03:21:54.399Z"
+      "at": "2026-12-07T07:12:03.885Z"
     },
     "078": {
       "status": "PASS",
       "detail": "",
-      "at": "2026-11-14T03:21:54.553Z"
+      "at": "2026-12-07T07:12:03.949Z"
     },
     "079": {
       "status": "PASS",
       "detail": "",
-      "at": "2026-11-14T03:21:54.600Z"
+      "at": "2026-12-07T07:12:04.007Z"
     },
     "080": {
-      "status": "FAIL",
-      "detail": "-32001:MCP error -32001: Request timed out",
-      "at": "2026-11-14T03:23:24.609Z"
+      "status": "PASS",
+      "detail": "",
+      "at": "2026-12-07T07:12:04.294Z"
     },
     "081": {
       "status": "FAIL",
-      "detail": "-32001:MCP error -32001: Request timed out",
-      "at": "2026-11-14T03:24:54.622Z"
+      "detail": "TIMEOUT:Grok X new chat timeout",
+      "at": "2026-12-07T07:12:29.447Z"
     },
     "082": {
       "status": "FAIL",
-      "detail": "-32001:MCP error -32001: Request timed out",
-      "at": "2026-11-14T03:26:24.638Z"
+      "detail": "missing slots: chatId",
+      "at": "2026-12-07T07:12:29.448Z"
     },
     "083": {
       "status": "FAIL",
-      "detail": "-32001:MCP error -32001: Request timed out",
-      "at": "2026-11-14T03:27:54.672Z"
+      "detail": "missing slots: chatId",
+      "at": "2026-12-07T07:12:29.449Z"
     },
     "084": {
       "status": "FAIL",
-      "detail": "-32001:MCP error -32001: Request timed out",
-      "at": "2026-11-14T03:29:24.677Z"
+      "detail": "missing slots: chatId",
+      "at": "2026-12-07T07:12:29.449Z"
     },
     "085": {
       "status": "FAIL",
-      "detail": "-32001:MCP error -32001: Request timed out",
-      "at": "2026-11-14T03:30:54.683Z"
+      "detail": "missing slots: chatId",
+      "at": "2026-12-07T07:12:29.449Z"
     },
     "086": {
       "status": "FAIL",
-      "detail": "NOT_FOUND:conversation not found or empty: c8553c19-d4ee-4c56-8778-fbe8fe230fcb",
-      "at": "2026-11-14T03:31:31.090Z"
+      "detail": "missing slots: chatId",
+      "at": "2026-12-07T07:12:29.450Z"
     },
     "087": {
-      "status": "PASS",
-      "detail": "",
-      "at": "2026-11-14T03:31:36.117Z"
+      "status": "FAIL",
+      "detail": "missing slots: chatId",
+      "at": "2026-12-07T07:12:29.451Z"
     },
     "088": {
-      "status": "PASS",
-      "detail": "",
-      "at": "2026-11-14T03:31:41.087Z"
+      "status": "FAIL",
+      "detail": "missing slots: chatId",
+      "at": "2026-12-07T07:12:29.453Z"
     },
     "089": {
-      "status": "PASS",
-      "detail": "",
-      "at": "2026-11-14T03:31:41.142Z"
+      "status": "FAIL",
+      "detail": "missing slots: cacheId",
+      "at": "2026-12-07T07:12:29.453Z"
     },
     "090": {
-      "status": "PASS",
-      "detail": "",
-      "at": "2026-11-14T03:31:41.178Z"
+      "status": "FAIL",
+      "detail": "missing slots: cacheId",
+      "at": "2026-12-07T07:12:29.454Z"
     },
     "091": {
       "status": "FAIL",
-      "detail": "NOT_FOUND:cache block not found at turnIndex 0",
-      "at": "2026-11-14T03:31:41.210Z"
+      "detail": "missing slots: cacheId",
+      "at": "2026-12-07T07:12:29.454Z"
     },
     "092": {
-      "status": "PASS",
-      "detail": "",
-      "at": "2026-11-14T03:31:41.241Z"
+      "status": "FAIL",
+      "detail": "missing slots: chatId",
+      "at": "2026-12-07T07:12:29.454Z"
     },
     "093": {
       "status": "PASS",
       "detail": "",
-      "at": "2026-11-14T03:31:41.277Z"
+      "at": "2026-12-07T07:12:29.507Z"
     },
     "094": {
       "status": "FAIL",
-      "detail": "TIMEOUT:job timeout",
-      "at": "2026-11-14T03:34:41.852Z"
+      "detail": "missing slots: chatId",
+      "at": "2026-12-07T07:12:29.508Z"
     },
     "095": {
       "status": "PASS",
       "detail": "",
-      "at": "2026-11-14T03:34:41.913Z"
+      "at": "2026-12-07T07:12:29.610Z"
     },
     "096": {
       "status": "PASS",
       "detail": "",
-      "at": "2026-11-14T03:34:41.979Z"
+      "at": "2026-12-07T07:12:29.653Z"
     },
     "097": {
       "status": "FAIL",
-      "detail": "TIMEOUT:job timeout",
-      "at": "2026-11-14T03:37:42.491Z"
+      "detail": "missing slots: chatId",
+      "at": "2026-12-07T07:12:29.654Z"
     },
     "098": {
       "status": "FAIL",
-      "detail": "TIMEOUT:job timeout",
-      "at": "2026-11-14T03:40:42.825Z"
+      "detail": "missing slots: chatId",
+      "at": "2026-12-07T07:12:29.655Z"
     },
     "099": {
       "status": "PASS",
       "detail": "",
-      "at": "2026-11-14T03:40:42.895Z"
+      "at": "2026-12-07T07:12:29.702Z"
     }
   }
 }

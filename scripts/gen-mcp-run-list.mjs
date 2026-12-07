@@ -134,7 +134,7 @@ for (const platform of PLATFORMS) {
     args: { platform, title, text: `${title}\n${needle}`, ensureTab: true },
     needs: [],
     destructive: false,
-    timeoutMs: RPC_FLOOR_MS,
+    timeoutMs: Math.max(RPC_FLOOR_MS, 250_000),
     slot: 'chatId'
   });
   add({
@@ -324,6 +324,17 @@ for (const platform of PLATFORMS) {
     timeoutMs: RPC_FLOOR_MS,
     softFail: 'unsupported'
   });
+  // Unmove before project delete so providers that cascade-delete project chats
+  // (e.g. ChatGPT) do not wipe {{chatId}} before later chats_delete.
+  add({
+    tool: 'projects_move_chat',
+    platform,
+    args: { platform, chatId: '{{chatId}}', containerId: null },
+    needs: ['chatId', 'containerId'],
+    destructive: false,
+    timeoutMs: RPC_FLOOR_MS,
+    softFail: 'unsupported'
+  });
   add({
     tool: 'projects_delete',
     platform,
@@ -344,7 +355,7 @@ for (const platform of PLATFORMS) {
     },
     needs: [],
     destructive: false,
-    timeoutMs: RPC_FLOOR_MS,
+    timeoutMs: Math.max(RPC_FLOOR_MS, 250_000),
     slot: 'chatId2'
   });
   add({
@@ -376,7 +387,7 @@ for (const platform of PLATFORMS) {
     },
     needs: [],
     destructive: false,
-    timeoutMs: RPC_FLOOR_MS,
+    timeoutMs: Math.max(RPC_FLOOR_MS, 250_000),
     slot: 'chatId3'
   });
   add({

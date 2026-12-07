@@ -387,11 +387,26 @@ function runLibraryIngest(core: RunnerCore, job: JobRecord, ctx: LaneContext) {
 
 async function assertTestChat(core: RunnerCore, platform: string, chatId: string, knownTitle?: string) {
   let title = knownTitle;
+  let payload: any;
   if (title === undefined) {
-    const payload = await core.chatsGet(platform, { chatId });
+    payload = await core.chatsGet(platform, { chatId });
     title = payload?.title || '';
   }
   if (String(title).trim().startsWith(TEST_PREFIX)) return title;
+
+  // Providers that auto-summarize titles: accept [ce-test] on the first user message.
+  if (!payload) {
+    try {
+      payload = await core.chatsGet(platform, { chatId });
+    } catch {
+      payload = null;
+    }
+  }
+  const msgs = Array.isArray(payload?.messages) ? payload.messages : [];
+  const firstUser = msgs.find((m: any) => m && m.role === 'user') || msgs[0];
+  const firstUserText = String(firstUser?.text || '').trim();
+  if (firstUserText.startsWith(TEST_PREFIX)) return String(title || firstUserText.slice(0, 80));
+
   core.audit({
     action: 'chats.delete',
     platform,

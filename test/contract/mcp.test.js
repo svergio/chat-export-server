@@ -309,6 +309,9 @@ describe('MCP contract (mock extension)', () => {
       'chats_export',
       'chats_create',
       'chats_send',
+      'chats_rename',
+      'chat_ask_selection',
+      'chat_side_ask',
       'chats_delete'
     ]) {
       assert.match(src, new RegExp("'" + name + "'"));

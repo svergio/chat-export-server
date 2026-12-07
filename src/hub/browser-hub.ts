@@ -51,6 +51,7 @@ interface PendingRpc {
   reject: (reason: unknown) => void;
   timer: NodeJS.Timeout;
   browserId: string;
+  op?: string;
 }
 
 const laneBrowserStorage = new AsyncLocalStorage<string>();
@@ -245,7 +246,7 @@ export class BrowserHub {
         reject(new ProtocolError(ERROR_CODES.TIMEOUT, 'rpc timeout after ' + timeoutMs + 'ms'));
       }, timeoutMs);
 
-      this.pending.set(id, { resolve, reject, timer, browserId: browser.browserId });
+      this.pending.set(id, { resolve, reject, timer, browserId: browser.browserId, op: req.op });
 
       try {
         if (browser.ws.readyState !== 1) {
@@ -443,12 +444,26 @@ export class BrowserHub {
     clearTimeout(pending.timer);
     this.pending.delete(msg.id);
 
-    const check = validateRpcResponse(msg);
-    if (!check.valid) {
+    // Envelope is hard-required. Result schema (when op is known) is best-effort:
+    // live hosts and mocks often omit optional-ish fields; audit drift instead of rejecting.
+    const envelope = validateRpcResponse(msg);
+    if (!envelope.valid) {
       pending.reject(
-        new ProtocolError(ERROR_CODES.BAD_REQUEST, check.errors[0]?.message || 'invalid rpc.result')
+        new ProtocolError(ERROR_CODES.BAD_REQUEST, envelope.errors[0]?.message || 'invalid rpc.result')
       );
       return;
+    }
+    if (pending.op && msg.ok) {
+      const withOp = validateRpcResponse(msg, pending.op);
+      if (!withOp.valid) {
+        this.onAudit({
+          action: 'rpc.result.schema',
+          op: pending.op,
+          browserId: pending.browserId,
+          ok: false,
+          errors: withOp.errors
+        });
+      }
     }
 
     if (msg.ok) {

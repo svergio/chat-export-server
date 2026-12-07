@@ -16,6 +16,7 @@ export const PLATFORMS = Object.freeze([
 ]);
 
 /** @typedef {'chats.list' | 'chats.get' | 'chats.export' | 'chats.create' | 'chats.delete' | 'chats.send' |
+ *   'chats.rename' | 'chats.ask_selection' | 'chats.side_ask' |
  *   'platform.capabilities' | 'platform.host_state' | 'tabs.ensure' |
  *   'containers.list' | 'containers.chats' | 'containers.create' | 'containers.delete' | 'containers.move_chat'} Op */
 export const OPS = Object.freeze([
@@ -25,6 +26,9 @@ export const OPS = Object.freeze([
   'chats.create',
   'chats.delete',
   'chats.send',
+  'chats.rename',
+  'chats.ask_selection',
+  'chats.side_ask',
   'platform.capabilities',
   'platform.host_state',
   'tabs.ensure',

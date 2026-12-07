@@ -278,5 +278,75 @@
         "created": true
       }
     }
+  },
+  {
+    "op": "chats.rename",
+    "request": {
+      "id": "r16",
+      "op": "chats.rename",
+      "platform": "chatgpt",
+      "args": { "chatId": "6912a4f0-1c2b-8003-9a7e-3f5d2c1b0a99", "title": "[ce-test] renamed" }
+    },
+    "response": {
+      "id": "r16",
+      "ok": true,
+      "data": {
+        "platform": "chatgpt",
+        "chatId": "6912a4f0-1c2b-8003-9a7e-3f5d2c1b0a99",
+        "title": "[ce-test] renamed",
+        "url": "https://chatgpt.com/c/6912a4f0-1c2b-8003-9a7e-3f5d2c1b0a99",
+        "updatedAt": "2026-11-09T15:30:00.000Z"
+      }
+    }
+  },
+  {
+    "op": "chats.ask_selection",
+    "request": {
+      "id": "r17",
+      "op": "chats.ask_selection",
+      "platform": "chatgpt",
+      "args": {
+        "chatId": "6912a4f0-1c2b-8003-9a7e-3f5d2c1b0a99",
+        "selection": "selected paragraph",
+        "prompt": "summarize this",
+        "timeoutMs": 180000
+      }
+    },
+    "response": {
+      "id": "r17",
+      "ok": true,
+      "data": {
+        "status": "done",
+        "platform": "chatgpt",
+        "chatId": "6912a4f0-1c2b-8003-9a7e-3f5d2c1b0a99",
+        "selection": "selected paragraph",
+        "reply": { "role": "assistant", "roleTag": "assistant", "text": "Summary." },
+        "after": 3,
+        "total": 4
+      }
+    }
+  },
+  {
+    "op": "chats.side_ask",
+    "request": {
+      "id": "r18",
+      "op": "chats.side_ask",
+      "platform": "grok",
+      "args": {
+        "chatId": "a3c1e2f4-9b8d-4e7f-8a6b-5c4d3e2f1a0b",
+        "prompt": "side question",
+        "selection": "optional quote"
+      }
+    },
+    "response": {
+      "id": "r18",
+      "ok": true,
+      "data": {
+        "status": "done",
+        "platform": "grok",
+        "chatId": "a3c1e2f4-9b8d-4e7f-8a6b-5c4d3e2f1a0b",
+        "mode": "side_panel"
+      }
+    }
   }
 ]

@@ -110,6 +110,32 @@ test('container ops are registered', () => {
   assert.ok(DESTRUCTIVE_OPS.includes('containers.delete'));
 });
 
+test('rename / ask_selection / side_ask ops are registered', () => {
+  for (const op of ['chats.rename', 'chats.ask_selection', 'chats.side_ask']) {
+    assert.ok(OPS.includes(op), op);
+    assert.equal(validateOpResult(op, op === 'chats.rename'
+      ? {
+          platform: 'chatgpt',
+          chatId: 'c1',
+          title: '[ce-test] t',
+          url: 'https://chatgpt.com/c/c1',
+          updatedAt: null
+        }
+      : op === 'chats.ask_selection'
+        ? {
+            status: 'done',
+            platform: 'chatgpt',
+            chatId: 'c1',
+            selection: 'sel',
+            reply: { role: 'assistant', text: 'ok' },
+            after: 1,
+            total: 2
+          }
+        : { status: 'done', platform: 'grok', chatId: 'c1', mode: 'side_panel' }
+    ).valid, true, op);
+  }
+});
+
 test('tabs.ensure rpc request/result validate', () => {
   assert.ok(OPS.includes('tabs.ensure'));
   const req = {

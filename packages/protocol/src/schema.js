@@ -56,6 +56,19 @@ function object(properties, required, extra) {
 /** @typedef {{ text: string, title?: string }} ChatsCreateArgs */
 /** @typedef {{ chatId: string }} ChatsDeleteArgs */
 /** @typedef {{ deleted: true, chatId?: string }} ChatsDeleteResult */
+/** @typedef {{ chatId: string, title: string }} ChatsRenameArgs */
+/**
+ * @typedef {{ chatId?: string, selection: string, prompt: string, timeoutMs?: number }} ChatsAskSelectionArgs
+ */
+/**
+ * @typedef {{ status: string, platform: import('./constants.js').Platform, chatId: string,
+ *   selection: string, reply: Message, after: number, total: number }} ChatsAskSelectionResult
+ */
+/** @typedef {{ chatId?: string, prompt: string, selection?: string, timeoutMs?: number }} ChatsSideAskArgs */
+/**
+ * @typedef {{ status: string, platform: import('./constants.js').Platform, chatId: string,
+ *   mode?: string }} ChatsSideAskResult
+ */
 /**
  * @typedef {{ tabId: number, platform: import('./constants.js').Platform, url: string,
  *   chatId: string, title: string, active: boolean }} BrowserTab
@@ -298,6 +311,7 @@ const defs = {
     {
       platform: ref('Platform'),
       plan: str,
+      projectsSupported: { type: 'boolean' },
       models: { type: 'array', items: ref('Option') },
       modes: { type: 'array', items: ref('Option') },
       toggles: { type: 'array', items: ref('Option') },
@@ -343,6 +357,56 @@ const defs = {
   ChatsCreateResult: ref('Chat'),
   ChatsDeleteArgs: object({ chatId: nonEmpty }, ['chatId']),
   ChatsDeleteResult: object({ deleted: { const: true }, chatId: str }, ['deleted']),
+  ChatsRenameArgs: object({ chatId: nonEmpty, title: nonEmpty }, ['chatId', 'title']),
+  ChatsRenameResult: ref('Chat'),
+  ChatsAskSelectionArgs: object(
+    {
+      chatId: str,
+      selection: nonEmpty,
+      prompt: nonEmpty,
+      timeoutMs: { type: 'integer', minimum: 1000 }
+    },
+    ['selection', 'prompt']
+  ),
+  ChatsAskSelectionResult: object(
+    {
+      status: nonEmpty,
+      platform: ref('Platform'),
+      chatId: str,
+      selection: str,
+      reply: object(
+        {
+          role: { type: 'string', enum: [...ROLES] },
+          roleTag: str,
+          text: str,
+          links: { type: 'array', items: ref('Link') },
+          sources: { type: 'array', items: ref('Source') }
+        },
+        ['role', 'text']
+      ),
+      after: { type: 'integer', minimum: 0 },
+      total: { type: 'integer', minimum: 0 }
+    },
+    ['status', 'platform', 'chatId', 'selection', 'reply', 'after', 'total']
+  ),
+  ChatsSideAskArgs: object(
+    {
+      chatId: str,
+      prompt: nonEmpty,
+      selection: str,
+      timeoutMs: { type: 'integer', minimum: 1000 }
+    },
+    ['prompt']
+  ),
+  ChatsSideAskResult: object(
+    {
+      status: nonEmpty,
+      platform: ref('Platform'),
+      chatId: str,
+      mode: str
+    },
+    ['status', 'platform', 'chatId']
+  ),
 
   ContainersListArgs: object({
     cursor: { type: ['string', 'null'] },
@@ -477,6 +541,9 @@ export const OP_SCHEMAS = Object.freeze({
   'chats.create': { args: 'ChatsCreateArgs', result: 'ChatsCreateResult' },
   'chats.delete': { args: 'ChatsDeleteArgs', result: 'ChatsDeleteResult' },
   'chats.send': { args: 'ChatsSendArgs', result: 'ChatsSendResult' },
+  'chats.rename': { args: 'ChatsRenameArgs', result: 'ChatsRenameResult' },
+  'chats.ask_selection': { args: 'ChatsAskSelectionArgs', result: 'ChatsAskSelectionResult' },
+  'chats.side_ask': { args: 'ChatsSideAskArgs', result: 'ChatsSideAskResult' },
   'platform.capabilities': { args: 'PlatformCapabilitiesArgs', result: 'Capabilities' },
   'platform.host_state': { args: 'PlatformHostStateArgs', result: 'PlatformHostStateResult' },
   'tabs.ensure': { args: 'TabsEnsureArgs', result: 'TabsEnsureResult' },

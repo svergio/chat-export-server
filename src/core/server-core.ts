@@ -986,6 +986,24 @@ export class ServerCore {
     return withHost(data, host);
   }
 
+  async chatsRename(platform: string, args?: OpArgs) {
+    const { wire, host } = await this.#prepareLiveMutate(platform, args || {});
+    const data = await this.callOp('chats.rename', platform, wire);
+    return withHost(data, host);
+  }
+
+  async chatsAskSelection(platform: string, args?: OpArgs) {
+    const { wire, host } = await this.#prepareLiveMutate(platform, args || {});
+    const data = await this.callOp('chats.ask_selection', platform, wire);
+    return withHost(data, host);
+  }
+
+  async chatsSideAsk(platform: string, args?: OpArgs) {
+    const { wire, host } = await this.#prepareLiveMutate(platform, args || {});
+    const data = await this.callOp('chats.side_ask', platform, wire);
+    return withHost(data, host);
+  }
+
   platformCapabilities(platform: string, args?: OpArgs) {
     return this.callOp('platform.capabilities', platform, args || {});
   }

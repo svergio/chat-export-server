@@ -1428,3 +1428,453 @@ Do **not** restart full 11× lifecycle after each RED. Fix → smoke that platfo
 - result: FAIL(NOT_FOUND:conversation not found or empty: 2121546549494796561)
 - actual: NOT_FOUND:conversation not found or empty: 2121546549494796561
 - at: 2026-11-14T10:11:29.752Z
+
+## 038 chats_delete / chatgpt
+
+- result: FAIL(NOT_FOUND:conversation not found: 6b165bcf-1560-83ed-9994-e049e2c62baa)
+- actual: NOT_FOUND:conversation not found: 6b165bcf-1560-83ed-9994-e049e2c62baa
+- at: 2026-12-07T07:10:56.580Z
+
+## 081 chats_create / grok-x
+
+- result: FAIL(TIMEOUT:Grok X new chat timeout)
+- actual: TIMEOUT:Grok X new chat timeout
+- at: 2026-12-07T07:12:29.448Z
+
+## 082 chats_send / grok-x
+
+- result: FAIL(missing slots: chatId)
+- actual: missing slots: chatId
+- at: 2026-12-07T07:12:29.448Z
+
+## 083 chat_ask / grok-x
+
+- result: FAIL(missing slots: chatId)
+- actual: missing slots: chatId
+- at: 2026-12-07T07:12:29.449Z
+
+## 084 chats_get / grok-x
+
+- result: FAIL(missing slots: chatId)
+- actual: missing slots: chatId
+- at: 2026-12-07T07:12:29.449Z
+
+## 085 chat_outline / grok-x
+
+- result: FAIL(missing slots: chatId)
+- actual: missing slots: chatId
+- at: 2026-12-07T07:12:29.449Z
+
+## 086 chat_read / grok-x
+
+- result: FAIL(missing slots: chatId)
+- actual: missing slots: chatId
+- at: 2026-12-07T07:12:29.450Z
+
+## 087 chats_export / grok-x
+
+- result: FAIL(missing slots: chatId)
+- actual: missing slots: chatId
+- at: 2026-12-07T07:12:29.453Z
+
+## 088 chat_cache_sync / grok-x
+
+- result: FAIL(missing slots: chatId)
+- actual: missing slots: chatId
+- at: 2026-12-07T07:12:29.453Z
+
+## 089 chat_cache_read / grok-x
+
+- result: FAIL(missing slots: cacheId)
+- actual: missing slots: cacheId
+- at: 2026-12-07T07:12:29.453Z
+
+## 090 chat_cache_append / grok-x
+
+- result: FAIL(missing slots: cacheId)
+- actual: missing slots: cacheId
+- at: 2026-12-07T07:12:29.454Z
+
+## 091 chat_cache_update_block / grok-x
+
+- result: FAIL(missing slots: cacheId)
+- actual: missing slots: cacheId
+- at: 2026-12-07T07:12:29.454Z
+
+## 092 chats_search / grok-x
+
+- result: FAIL(missing slots: chatId)
+- actual: missing slots: chatId
+- at: 2026-12-07T07:12:29.454Z
+
+## 094 jobs_enqueue / grok-x
+
+- result: FAIL(missing slots: chatId)
+- actual: missing slots: chatId
+- at: 2026-12-07T07:12:29.508Z
+
+## 097 jobs_enqueue / grok-x
+
+- result: FAIL(missing slots: chatId)
+- actual: missing slots: chatId
+- at: 2026-12-07T07:12:29.654Z
+
+## 098 jobs_enqueue / grok-x
+
+- result: FAIL(missing slots: chatId)
+- actual: missing slots: chatId
+- at: 2026-12-07T07:12:29.655Z
+
+## 104 chats_create / grok-x
+
+- result: FAIL(TIMEOUT:Grok X new chat timeout)
+- actual: TIMEOUT:Grok X new chat timeout
+- at: 2026-12-07T07:12:54.878Z
+
+## 105 jobs_enqueue / grok-x
+
+- result: FAIL(missing slots: chatId2)
+- actual: missing slots: chatId2
+- at: 2026-12-07T07:12:54.881Z
+
+## 106 chats_delete / grok-x
+
+- result: FAIL(missing slots: chatId)
+- actual: missing slots: chatId
+- at: 2026-12-07T07:12:54.881Z
+
+## 107 chats_create / grok-x
+
+- result: FAIL(TIMEOUT:Grok X new chat timeout)
+- actual: TIMEOUT:Grok X new chat timeout
+- at: 2026-12-07T07:13:20.132Z
+
+## 108 jobs_enqueue / grok-x
+
+- result: FAIL(missing slots: chatId3)
+- actual: missing slots: chatId3
+- at: 2026-12-07T07:13:20.133Z
+
+## 139 jobs_enqueue / copilot
+
+- result: FAIL(DESTRUCTIVE_DISABLED:testOnly: chat title does not start with [ce-test])
+- actual: DESTRUCTIVE_DISABLED:testOnly: chat title does not start with [ce-test]
+- at: 2026-12-07T07:14:24.341Z
+
+## 142 jobs_enqueue / copilot
+
+- result: FAIL(ok:0 failed:1 DESTRUCTIVE_DISABLED)
+- actual: ok:0 failed:1 DESTRUCTIVE_DISABLED
+- at: 2026-12-07T07:14:50.498Z
+
+## 181 platforms_capabilities / qwen
+
+- result: FAIL(HOST_ERROR:unauthorized: Token has expired, please log in again.)
+- actual: HOST_ERROR:unauthorized: Token has expired, please log in again.
+- at: 2026-12-07T07:15:35.447Z
+
+## 183 chats_create / qwen
+
+- result: FAIL(HOST_ERROR:Qwen reply timeout)
+- actual: HOST_ERROR:Qwen reply timeout
+- at: 2026-12-07T07:18:39.471Z
+
+## 184 chats_send / qwen
+
+- result: FAIL(missing slots: chatId)
+- actual: missing slots: chatId
+- at: 2026-12-07T07:18:39.504Z
+
+## 185 chat_ask / qwen
+
+- result: FAIL(missing slots: chatId)
+- actual: missing slots: chatId
+- at: 2026-12-07T07:18:39.506Z
+
+## 186 chats_get / qwen
+
+- result: FAIL(missing slots: chatId)
+- actual: missing slots: chatId
+- at: 2026-12-07T07:18:39.527Z
+
+## 187 chat_outline / qwen
+
+- result: FAIL(missing slots: chatId)
+- actual: missing slots: chatId
+- at: 2026-12-07T07:18:39.531Z
+
+## 188 chat_read / qwen
+
+- result: FAIL(missing slots: chatId)
+- actual: missing slots: chatId
+- at: 2026-12-07T07:18:39.535Z
+
+## 189 chats_export / qwen
+
+- result: FAIL(missing slots: chatId)
+- actual: missing slots: chatId
+- at: 2026-12-07T07:18:39.536Z
+
+## 190 chat_cache_sync / qwen
+
+- result: FAIL(missing slots: chatId)
+- actual: missing slots: chatId
+- at: 2026-12-07T07:18:39.538Z
+
+## 191 chat_cache_read / qwen
+
+- result: FAIL(missing slots: cacheId)
+- actual: missing slots: cacheId
+- at: 2026-12-07T07:18:39.539Z
+
+## 192 chat_cache_append / qwen
+
+- result: FAIL(missing slots: cacheId)
+- actual: missing slots: cacheId
+- at: 2026-12-07T07:18:39.565Z
+
+## 193 chat_cache_update_block / qwen
+
+- result: FAIL(missing slots: cacheId)
+- actual: missing slots: cacheId
+- at: 2026-12-07T07:18:39.572Z
+
+## 194 chats_search / qwen
+
+- result: FAIL(missing slots: chatId)
+- actual: missing slots: chatId
+- at: 2026-12-07T07:18:39.572Z
+
+## 196 jobs_enqueue / qwen
+
+- result: FAIL(missing slots: chatId)
+- actual: missing slots: chatId
+- at: 2026-12-07T07:18:40.083Z
+
+## 199 jobs_enqueue / qwen
+
+- result: FAIL(missing slots: chatId)
+- actual: missing slots: chatId
+- at: 2026-12-07T07:18:40.213Z
+
+## 200 jobs_enqueue / qwen
+
+- result: FAIL(missing slots: chatId)
+- actual: missing slots: chatId
+- at: 2026-12-07T07:18:40.214Z
+
+## 207 jobs_enqueue / qwen
+
+- result: FAIL(DESTRUCTIVE_DISABLED:testOnly: chat title does not start with [ce-test])
+- actual: DESTRUCTIVE_DISABLED:testOnly: chat title does not start with [ce-test]
+- at: 2026-12-07T07:18:43.258Z
+
+## 208 chats_delete / qwen
+
+- result: FAIL(missing slots: chatId)
+- actual: missing slots: chatId
+- at: 2026-12-07T07:18:43.262Z
+
+## 210 jobs_enqueue / qwen
+
+- result: FAIL(ok:0 failed:1 DESTRUCTIVE_DISABLED)
+- actual: ok:0 failed:1 DESTRUCTIVE_DISABLED
+- at: 2026-12-07T07:18:45.545Z
+
+## 218 chats_send / deepseek
+
+- result: FAIL(HOST_ERROR:DeepSeek reply timeout)
+- actual: HOST_ERROR:DeepSeek reply timeout
+- at: 2026-12-07T07:21:48.670Z
+
+## 241 jobs_enqueue / deepseek
+
+- result: FAIL(DESTRUCTIVE_DISABLED:testOnly: chat title does not start with [ce-test])
+- actual: DESTRUCTIVE_DISABLED:testOnly: chat title does not start with [ce-test]
+- at: 2026-12-07T07:22:07.743Z
+
+## 244 jobs_enqueue / deepseek
+
+- result: FAIL(ok:0 failed:1 DESTRUCTIVE_DISABLED)
+- actual: ok:0 failed:1 DESTRUCTIVE_DISABLED
+- at: 2026-12-07T07:22:09.511Z
+
+## 252 chats_send / perplexity
+
+- result: FAIL(HOST_ERROR:perplexity upgrade banner is not exhausted quota (send may still work))
+- actual: HOST_ERROR:perplexity upgrade banner is not exhausted quota (send may still work)
+- at: 2026-12-07T07:22:16.868Z
+
+## 285 chats_create / kimi
+
+- result: FAIL(HOST_ERROR:Kimi chatId timeout)
+- actual: HOST_ERROR:Kimi chatId timeout
+- at: 2026-12-07T07:24:43.614Z
+
+## 286 chats_send / kimi
+
+- result: FAIL(missing slots: chatId)
+- actual: missing slots: chatId
+- at: 2026-12-07T07:24:43.619Z
+
+## 287 chat_ask / kimi
+
+- result: FAIL(missing slots: chatId)
+- actual: missing slots: chatId
+- at: 2026-12-07T07:24:43.620Z
+
+## 288 chats_get / kimi
+
+- result: FAIL(missing slots: chatId)
+- actual: missing slots: chatId
+- at: 2026-12-07T07:24:43.626Z
+
+## 289 chat_outline / kimi
+
+- result: FAIL(missing slots: chatId)
+- actual: missing slots: chatId
+- at: 2026-12-07T07:24:43.627Z
+
+## 290 chat_read / kimi
+
+- result: FAIL(missing slots: chatId)
+- actual: missing slots: chatId
+- at: 2026-12-07T07:24:43.628Z
+
+## 291 chats_export / kimi
+
+- result: FAIL(missing slots: chatId)
+- actual: missing slots: chatId
+- at: 2026-12-07T07:24:43.631Z
+
+## 292 chat_cache_sync / kimi
+
+- result: FAIL(missing slots: chatId)
+- actual: missing slots: chatId
+- at: 2026-12-07T07:24:43.634Z
+
+## 293 chat_cache_read / kimi
+
+- result: FAIL(missing slots: cacheId)
+- actual: missing slots: cacheId
+- at: 2026-12-07T07:24:43.634Z
+
+## 294 chat_cache_append / kimi
+
+- result: FAIL(missing slots: cacheId)
+- actual: missing slots: cacheId
+- at: 2026-12-07T07:24:43.634Z
+
+## 295 chat_cache_update_block / kimi
+
+- result: FAIL(missing slots: cacheId)
+- actual: missing slots: cacheId
+- at: 2026-12-07T07:24:43.635Z
+
+## 296 chats_search / kimi
+
+- result: FAIL(missing slots: chatId)
+- actual: missing slots: chatId
+- at: 2026-12-07T07:24:43.635Z
+
+## 298 jobs_enqueue / kimi
+
+- result: FAIL(missing slots: chatId)
+- actual: missing slots: chatId
+- at: 2026-12-07T07:24:43.699Z
+
+## 301 jobs_enqueue / kimi
+
+- result: FAIL(missing slots: chatId)
+- actual: missing slots: chatId
+- at: 2026-12-07T07:24:43.810Z
+
+## 302 jobs_enqueue / kimi
+
+- result: FAIL(missing slots: chatId)
+- actual: missing slots: chatId
+- at: 2026-12-07T07:24:43.811Z
+
+## 308 chats_create / kimi
+
+- result: FAIL(HOST_ERROR:Kimi chatId timeout)
+- actual: HOST_ERROR:Kimi chatId timeout
+- at: 2026-12-07T07:26:44.222Z
+
+## 309 jobs_enqueue / kimi
+
+- result: FAIL(missing slots: chatId2)
+- actual: missing slots: chatId2
+- at: 2026-12-07T07:26:44.224Z
+
+## 310 chats_delete / kimi
+
+- result: FAIL(missing slots: chatId)
+- actual: missing slots: chatId
+- at: 2026-12-07T07:26:44.225Z
+
+## 311 chats_create / kimi
+
+- result: FAIL(HOST_ERROR:Kimi chatId timeout)
+- actual: HOST_ERROR:Kimi chatId timeout
+- at: 2026-12-07T07:28:44.497Z
+
+## 312 jobs_enqueue / kimi
+
+- result: FAIL(missing slots: chatId3)
+- actual: missing slots: chatId3
+- at: 2026-12-07T07:28:44.500Z
+
+## 321 chat_ask / zai
+
+- result: FAIL(TIMEOUT:chat_ask wait timed out)
+- actual: TIMEOUT:chat_ask wait timed out
+- at: 2026-12-07T07:31:56.754Z
+
+## 342 chats_create / zai
+
+- result: FAIL(HOST_ERROR:Z.ai chatId timeout)
+- actual: HOST_ERROR:Z.ai chatId timeout
+- at: 2026-12-07T07:34:16.893Z
+
+## 343 jobs_enqueue / zai
+
+- result: FAIL(missing slots: chatId2)
+- actual: missing slots: chatId2
+- at: 2026-12-07T07:34:17.109Z
+
+## 345 chats_create / zai
+
+- result: FAIL(HOST_ERROR:Z.ai chatId timeout)
+- actual: HOST_ERROR:Z.ai chatId timeout
+- at: 2026-12-07T07:36:27.718Z
+
+## 346 jobs_enqueue / zai
+
+- result: FAIL(missing slots: chatId3)
+- actual: missing slots: chatId3
+- at: 2026-12-07T07:36:27.742Z
+
+## 376 chats_create / minimax
+
+- result: FAIL(-32001:MCP error -32001: Request timed out)
+- actual: -32001:MCP error -32001: Request timed out
+- at: 2026-12-07T07:42:02.930Z
+
+## 377 jobs_enqueue / minimax
+
+- result: FAIL(missing slots: chatId2)
+- actual: missing slots: chatId2
+- at: 2026-12-07T07:42:02.945Z
+
+## 379 chats_create / minimax
+
+- result: FAIL(-32001:MCP error -32001: Request timed out)
+- actual: -32001:MCP error -32001: Request timed out
+- at: 2026-12-07T07:45:16.630Z
+
+## 380 jobs_enqueue / minimax
+
+- result: FAIL(missing slots: chatId3)
+- actual: missing slots: chatId3
+- at: 2026-12-07T07:45:16.635Z

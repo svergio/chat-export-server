@@ -22,6 +22,8 @@ describe('PLATFORMS + send RPC timeout', () => {
   it('floors chats.send / chats.create timeout', () => {
     assert.equal(rpcTimeoutForArgs(60_000, {}, 'chats.send'), SEND_RPC_TIMEOUT_MS);
     assert.equal(rpcTimeoutForArgs(60_000, {}, 'chats.create'), SEND_RPC_TIMEOUT_MS);
+    assert.equal(rpcTimeoutForArgs(60_000, {}, 'chats.ask_selection'), SEND_RPC_TIMEOUT_MS);
+    assert.equal(rpcTimeoutForArgs(60_000, {}, 'chats.side_ask'), SEND_RPC_TIMEOUT_MS);
     assert.equal(rpcTimeoutForArgs(60_000, { timeout_s: 180 }, 'chats.send'), 180_000);
     assert.equal(rpcTimeoutForArgs(60_000, { timeout_s: 400 }, 'chats.send'), SEND_RPC_TIMEOUT_MAX_MS);
   });

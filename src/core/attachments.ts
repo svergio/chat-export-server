@@ -187,7 +187,12 @@ export function rpcTimeoutForArgs(baseMs: number, args: Record<string, any> | un
     }
     return Math.min(Math.max(base, floor), SEND_RPC_TIMEOUT_MAX_MS);
   };
-  if (op === 'chats.send' || op === 'chats.create') {
+  if (
+    op === 'chats.send' ||
+    op === 'chats.create' ||
+    op === 'chats.ask_selection' ||
+    op === 'chats.side_ask'
+  ) {
     return sendRpcTimeout();
   }
   const bytes = attachmentBytes();

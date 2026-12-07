@@ -552,4 +552,48 @@ describe('jobs contract (mock extension)', () => {
       assert.ok(audit.some((e) => e.action === 'chats.delete' && e.reason === 'test_only'));
     }, FAST_JOBS);
   });
+
+  it('delete: accepts [ce-test] on first user message when title was auto-summarized', async () => {
+    await withServer(async (server) => {
+      const { core, port } = server;
+      const { key } = core.keyNew();
+      const deleted = [];
+      await connectMockBrowser(port, {
+        core,
+        key,
+        browserId: 'b-del-msg',
+        allowDestructive: true,
+        onRpc: (msg) => {
+          if (msg.op === 'chats.get') {
+            return {
+              data: {
+                platform: 'qwen',
+                chatId: msg.args.chatId,
+                title: 'Auto summary without prefix',
+                messages: [
+                  { role: 'user', text: '[ce-test] seed body for delete gate' },
+                  { role: 'assistant', text: 'ok' }
+                ]
+              }
+            };
+          }
+          if (msg.op === 'chats.delete') {
+            deleted.push(msg.args.chatId);
+            return { data: { deleted: true, chatId: msg.args.chatId } };
+          }
+          return { data: {} };
+        }
+      });
+      core.updateServerSettings({ allowDestructive: true });
+      const job = core.jobs.enqueue({
+        kind: 'delete',
+        platform: 'qwen',
+        chatId: 'auto-titled',
+        confirm: true
+      });
+      const done = await waitJob(core, job.job_id);
+      assert.equal(done.status, 'done', JSON.stringify(done.error || done));
+      assert.deepEqual(deleted, ['auto-titled']);
+    }, FAST_JOBS);
+  });
 });

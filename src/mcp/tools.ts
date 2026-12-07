@@ -622,6 +622,97 @@ export function registerTools(server: McpServer, core: ServerCore): void {
   registerDetailedTool(
     server,
     core,
+    'chats_rename',
+    {
+      description:
+        'Rename an existing chat title on the provider UI. Prefer when fixing [ce-test] titles after auto-summary. Requires browsers_bind; provider must implement chats.rename.',
+      inputSchema: {
+        platform: Platform,
+        chatId: z.string().min(1).describe('Existing chat id to rename'),
+        title: z.string().min(1).describe('New chat title'),
+        onCaptcha: OnCaptcha.optional(),
+        ensureTab: EnsureTab
+      },
+      annotations: annMutateUi
+    },
+    async ({ platform, chatId, title, onCaptcha, ensureTab }) => {
+      const args: ToolArgs = { chatId, title };
+      if (onCaptcha !== undefined) args.onCaptcha = onCaptcha;
+      if (ensureTab !== undefined) args.ensureTab = ensureTab;
+      return core.chatsRename(platform, args);
+    }
+  );
+
+  registerDetailedTool(
+    server,
+    core,
+    'chat_ask_selection',
+    {
+      description:
+        'Quote a text selection into an existing chat, send a prompt about it, and wait for the assistant reply. Prefer over chats_send when the agent selected in-page text. Wire op chats.ask_selection (args.selection). Requires browsers_bind and allowCreate. Captcha is never auto-solved.',
+      inputSchema: {
+        platform: Platform,
+        selection: z.string().min(1).describe('Selected text to quote into the prompt'),
+        prompt: z.string().min(1).describe('Question or instruction about the selection'),
+        chatId: z.string().optional().describe('Existing chat id; required by most providers'),
+        timeoutMs: z
+          .number()
+          .int()
+          .min(1000)
+          .optional()
+          .describe('Optional client/RPC wait budget in milliseconds'),
+        onCaptcha: OnCaptcha.optional(),
+        ensureTab: EnsureTab
+      },
+      annotations: annMutateUi
+    },
+    async ({ platform, selection, prompt, chatId, timeoutMs, onCaptcha, ensureTab }) => {
+      const args: ToolArgs = { selection, prompt };
+      if (chatId !== undefined) args.chatId = chatId;
+      if (timeoutMs !== undefined) args.timeoutMs = timeoutMs;
+      if (onCaptcha !== undefined) args.onCaptcha = onCaptcha;
+      if (ensureTab !== undefined) args.ensureTab = ensureTab;
+      return core.chatsAskSelection(platform, args);
+    }
+  );
+
+  registerDetailedTool(
+    server,
+    core,
+    'chat_side_ask',
+    {
+      description:
+        'Send a prompt into a provider side-chat panel when available (Grok/Grok-X), otherwise fall back to the main thread. Wire op chats.side_ask. Requires browsers_bind and allowCreate. Captcha is never auto-solved.',
+      inputSchema: {
+        platform: Platform,
+        prompt: z.string().min(1).describe('Prompt for the side panel (or main fallback)'),
+        chatId: z.string().optional().describe('Existing chat id; required by most providers'),
+        selection: z.string().optional().describe('Optional quoted selection prepended to the prompt'),
+        timeoutMs: z
+          .number()
+          .int()
+          .min(1000)
+          .optional()
+          .describe('Optional client/RPC wait budget in milliseconds'),
+        onCaptcha: OnCaptcha.optional(),
+        ensureTab: EnsureTab
+      },
+      annotations: annMutateUi
+    },
+    async ({ platform, prompt, chatId, selection, timeoutMs, onCaptcha, ensureTab }) => {
+      const args: ToolArgs = { prompt };
+      if (chatId !== undefined) args.chatId = chatId;
+      if (selection !== undefined) args.selection = selection;
+      if (timeoutMs !== undefined) args.timeoutMs = timeoutMs;
+      if (onCaptcha !== undefined) args.onCaptcha = onCaptcha;
+      if (ensureTab !== undefined) args.ensureTab = ensureTab;
+      return core.chatsSideAsk(platform, args);
+    }
+  );
+
+  registerDetailedTool(
+    server,
+    core,
     'chat_ask',
     {
       description:

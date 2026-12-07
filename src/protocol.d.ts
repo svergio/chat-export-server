@@ -14,7 +14,25 @@ declare module '@chat-export/protocol' {
     'zai',
     'minimax'
   ];
-  export const OPS: readonly string[];
+  export const OPS: readonly [
+    'chats.list',
+    'chats.get',
+    'chats.export',
+    'chats.create',
+    'chats.delete',
+    'chats.send',
+    'chats.rename',
+    'chats.ask_selection',
+    'chats.side_ask',
+    'platform.capabilities',
+    'platform.host_state',
+    'tabs.ensure',
+    'containers.list',
+    'containers.chats',
+    'containers.create',
+    'containers.delete',
+    'containers.move_chat'
+  ];
   export const DESTRUCTIVE_OPS: readonly string[];
   export const EXPORT_FORMATS: readonly ['md', 'yaml', 'json', 'html', 'pdf'];
   export const EXPORT_SCHEMAS: readonly ['chat-export/1', 'sharegpt/1'];
@@ -40,6 +58,12 @@ declare module '@chat-export/protocol' {
     PLATFORM_BUSY: 'PLATFORM_BUSY';
     RATE_LIMIT: 'RATE_LIMIT';
     CAPTCHA: 'CAPTCHA';
+    OPTION_NOT_FOUND: 'OPTION_NOT_FOUND';
+    OPTION_LOCKED: 'OPTION_LOCKED';
+    ATTACH_UNSUPPORTED: 'ATTACH_UNSUPPORTED';
+    FILE_NOT_ALLOWED: 'FILE_NOT_ALLOWED';
+    FILE_TOO_LARGE: 'FILE_TOO_LARGE';
+    ATTACH_TIMEOUT: 'ATTACH_TIMEOUT';
     [extra: string]: string;
   }>;
 

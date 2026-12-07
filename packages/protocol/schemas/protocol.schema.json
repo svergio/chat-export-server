@@ -28,6 +28,18 @@
       "args": "ChatsSendArgs",
       "result": "ChatsSendResult"
     },
+    "chats.rename": {
+      "args": "ChatsRenameArgs",
+      "result": "ChatsRenameResult"
+    },
+    "chats.ask_selection": {
+      "args": "ChatsAskSelectionArgs",
+      "result": "ChatsAskSelectionResult"
+    },
+    "chats.side_ask": {
+      "args": "ChatsSideAskArgs",
+      "result": "ChatsSideAskResult"
+    },
     "platform.capabilities": {
       "args": "PlatformCapabilitiesArgs",
       "result": "Capabilities"
@@ -87,6 +99,9 @@
         "chats.create",
         "chats.delete",
         "chats.send",
+        "chats.rename",
+        "chats.ask_selection",
+        "chats.side_ask",
         "platform.capabilities",
         "platform.host_state",
         "tabs.ensure",
@@ -1016,6 +1031,9 @@
         "plan": {
           "type": "string"
         },
+        "projectsSupported": {
+          "type": "boolean"
+        },
         "models": {
           "type": "array",
           "items": {
@@ -1202,6 +1220,171 @@
       },
       "required": [
         "deleted"
+      ],
+      "additionalProperties": false
+    },
+    "ChatsRenameArgs": {
+      "type": "object",
+      "properties": {
+        "chatId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "chatId",
+        "title"
+      ],
+      "additionalProperties": false
+    },
+    "ChatsRenameResult": {
+      "$ref": "#/$defs/Chat"
+    },
+    "ChatsAskSelectionArgs": {
+      "type": "object",
+      "properties": {
+        "chatId": {
+          "type": "string"
+        },
+        "selection": {
+          "type": "string",
+          "minLength": 1
+        },
+        "prompt": {
+          "type": "string",
+          "minLength": 1
+        },
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000
+        }
+      },
+      "required": [
+        "selection",
+        "prompt"
+      ],
+      "additionalProperties": false
+    },
+    "ChatsAskSelectionResult": {
+      "type": "object",
+      "properties": {
+        "status": {
+          "type": "string",
+          "minLength": 1
+        },
+        "platform": {
+          "$ref": "#/$defs/Platform"
+        },
+        "chatId": {
+          "type": "string"
+        },
+        "selection": {
+          "type": "string"
+        },
+        "reply": {
+          "type": "object",
+          "properties": {
+            "role": {
+              "type": "string",
+              "enum": [
+                "user",
+                "assistant",
+                "system"
+              ]
+            },
+            "roleTag": {
+              "type": "string"
+            },
+            "text": {
+              "type": "string"
+            },
+            "links": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/Link"
+              }
+            },
+            "sources": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/Source"
+              }
+            }
+          },
+          "required": [
+            "role",
+            "text"
+          ],
+          "additionalProperties": false
+        },
+        "after": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "total": {
+          "type": "integer",
+          "minimum": 0
+        }
+      },
+      "required": [
+        "status",
+        "platform",
+        "chatId",
+        "selection",
+        "reply",
+        "after",
+        "total"
+      ],
+      "additionalProperties": false
+    },
+    "ChatsSideAskArgs": {
+      "type": "object",
+      "properties": {
+        "chatId": {
+          "type": "string"
+        },
+        "prompt": {
+          "type": "string",
+          "minLength": 1
+        },
+        "selection": {
+          "type": "string"
+        },
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000
+        }
+      },
+      "required": [
+        "prompt"
+      ],
+      "additionalProperties": false
+    },
+    "ChatsSideAskResult": {
+      "type": "object",
+      "properties": {
+        "status": {
+          "type": "string",
+          "minLength": 1
+        },
+        "platform": {
+          "$ref": "#/$defs/Platform"
+        },
+        "chatId": {
+          "type": "string"
+        },
+        "mode": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "status",
+        "platform",
+        "chatId"
       ],
       "additionalProperties": false
     },
