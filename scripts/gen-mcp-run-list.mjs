@@ -299,6 +299,19 @@ for (const platform of PLATFORMS) {
     slot: 'containerId'
   });
   add({
+    tool: 'projects_update',
+    platform,
+    args: {
+      platform,
+      containerId: '{{containerId}}',
+      name: `[ce-test] runlist-proj-renamed ${platform} {{ts}}`
+    },
+    needs: ['containerId'],
+    destructive: false,
+    timeoutMs: RPC_FLOOR_MS,
+    softFail: 'unsupported'
+  });
+  add({
     tool: 'projects_chats',
     platform,
     args: { platform, containerId: '{{containerId}}', limit: 5 },
